@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="450" viewBox="0 0 760 450" font-family="Segoe UI, Arial, sans-serif" font-size="14">
+  <rect x="0" y="0" width="760" height="450" fill="#ffffff"/>
+  <text x="380" y="28" text-anchor="middle" fill="#111" font-size="16" font-weight="700">Operations needed when n = 100,000</text>
+
+  <line x1="266" y1="70" x2="266" y2="388" stroke="#9ca3af" stroke-width="1" stroke-dasharray="4 4"/>
+  <line x1="362" y1="70" x2="362" y2="388" stroke="#9ca3af" stroke-width="1" stroke-dasharray="4 4"/>
+  <line x1="458" y1="70" x2="458" y2="388" stroke="#9ca3af" stroke-width="1" stroke-dasharray="4 4"/>
+  <line x1="650" y1="70" x2="650" y2="388" stroke="#9ca3af" stroke-width="1" stroke-dasharray="4 4"/>
+  <line x1="554" y1="66" x2="554" y2="388" stroke="#c2410c" stroke-width="2" stroke-dasharray="6 4"/>
+  <text x="554" y="56" text-anchor="middle" fill="#c2410c" font-size="13" font-weight="700">about 1 second in C++ (10^8 simple operations)</text>
+
+  <text x="20" y="98" text-anchor="start" fill="#111" font-weight="700">O(1)</text>
+  <rect x="170" y="80" width="4" height="26" fill="#dcfce7" stroke="#15803d" stroke-width="1.5"/>
+  <text x="182" y="98" text-anchor="start" fill="#374151">1</text>
+
+  <text x="20" y="142" text-anchor="start" fill="#111" font-weight="700">O(log n)</text>
+  <rect x="170" y="124" width="59" height="26" fill="#dcfce7" stroke="#15803d" stroke-width="1.5"/>
+  <text x="237" y="142" text-anchor="start" fill="#374151">17</text>
+
+  <text x="20" y="186" text-anchor="start" fill="#111" font-weight="700">O(sqrt n)</text>
+  <rect x="170" y="168" width="120" height="26" fill="#dcfce7" stroke="#15803d" stroke-width="1.5"/>
+  <text x="298" y="186" text-anchor="start" fill="#374151">316</text>
+
+  <text x="20" y="230" text-anchor="start" fill="#111" font-weight="700">O(n)</text>
+  <rect x="170" y="212" width="240" height="26" fill="#dcfce7" stroke="#15803d" stroke-width="1.5"/>
+  <text x="418" y="230" text-anchor="start" fill="#374151">10^5</text>
+
+  <text x="20" y="274" text-anchor="start" fill="#111" font-weight="700">O(n log n)</text>
+  <rect x="170" y="256" width="299" height="26" fill="#dcfce7" stroke="#15803d" stroke-width="1.5"/>
+  <text x="477" y="274" text-anchor="start" fill="#374151">1.7 x 10^6</text>
+
+  <text x="20" y="318" text-anchor="start" fill="#111" font-weight="700">O(n^2)</text>
+  <rect x="170" y="300" width="480" height="26" fill="#fecaca" stroke="#b91c1c" stroke-width="1.5"/>
+  <text x="658" y="318" text-anchor="start" fill="#b91c1c" font-weight="700">10^10</text>
+
+  <text x="20" y="362" text-anchor="start" fill="#111" font-weight="700">O(2^n)</text>
+  <rect x="170" y="344" width="530" height="26" fill="#fecaca" stroke="#b91c1c" stroke-width="1.5"/>
+  <text x="180" y="362" text-anchor="start" fill="#b91c1c" font-weight="700">2^100000: never finishes</text>
+
+  <line x1="170" y1="388" x2="700" y2="388" stroke="#4b5563" stroke-width="1.5"/>
+  <text x="170" y="406" text-anchor="middle" fill="#374151" font-size="12">1</text>
+  <text x="266" y="406" text-anchor="middle" fill="#374151" font-size="12">10^2</text>
+  <text x="362" y="406" text-anchor="middle" fill="#374151" font-size="12">10^4</text>
+  <text x="458" y="406" text-anchor="middle" fill="#374151" font-size="12">10^6</text>
+  <text x="554" y="406" text-anchor="middle" fill="#374151" font-size="12">10^8</text>
+  <text x="650" y="406" text-anchor="middle" fill="#374151" font-size="12">10^10</text>
+  <text x="380" y="436" text-anchor="middle" fill="#374151" font-size="13">The axis is logarithmic: each gridline means 100 times more work.</text>
+</svg>

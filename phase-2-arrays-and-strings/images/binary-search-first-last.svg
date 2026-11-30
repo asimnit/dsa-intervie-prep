@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="270" viewBox="0 0 760 270" font-family="Segoe UI, Arial, sans-serif" font-size="14">
+  <rect x="0" y="0" width="760" height="270" fill="#ffffff"/>
+  <text x="380" y="28" text-anchor="middle" fill="#111" font-size="16" font-weight="700">First and last position of 8 in [5, 7, 7, 8, 8, 10]: two boundary searches</text>
+
+  <g fill="#6b7280" font-size="11" text-anchor="middle">
+    <text x="198" y="62">0</text><text x="258" y="62">1</text><text x="318" y="62">2</text><text x="378" y="62">3</text><text x="438" y="62">4</text><text x="498" y="62">5</text>
+  </g>
+  <text x="150" y="95" text-anchor="end" fill="#374151" font-size="13">nums</text>
+  <rect x="170" y="70" width="56" height="40" fill="#ffffff" stroke="#4b5563" stroke-width="1.5"/>
+  <rect x="230" y="70" width="56" height="40" fill="#ffffff" stroke="#4b5563" stroke-width="1.5"/>
+  <rect x="290" y="70" width="56" height="40" fill="#ffffff" stroke="#4b5563" stroke-width="1.5"/>
+  <rect x="350" y="70" width="56" height="40" fill="#dbeafe" stroke="#1d4ed8" stroke-width="2"/>
+  <rect x="410" y="70" width="56" height="40" fill="#dbeafe" stroke="#1d4ed8" stroke-width="2"/>
+  <rect x="470" y="70" width="56" height="40" fill="#ffffff" stroke="#4b5563" stroke-width="1.5"/>
+  <g fill="#111" font-size="15" font-weight="700" text-anchor="middle">
+    <text x="198" y="96">5</text><text x="258" y="96">7</text><text x="318" y="96">7</text><text x="378" y="96">8</text><text x="438" y="96">8</text><text x="498" y="96">10</text>
+  </g>
+
+  <text x="150" y="145" text-anchor="end" fill="#374151" font-size="13">nums[i] &gt;= 8 ?</text>
+  <rect x="170" y="126" width="176" height="28" fill="#fecaca" stroke="#b91c1c" stroke-width="1.5"/>
+  <rect x="350" y="126" width="176" height="28" fill="#dcfce7" stroke="#15803d" stroke-width="1.5"/>
+  <rect x="350" y="126" width="56" height="28" fill="none" stroke="#15803d" stroke-width="3"/>
+  <g font-size="14" font-weight="700" text-anchor="middle">
+    <text x="198" y="145" fill="#b91c1c">F</text><text x="258" y="145" fill="#b91c1c">F</text><text x="318" y="145" fill="#b91c1c">F</text>
+    <text x="378" y="145" fill="#15803d">T</text><text x="438" y="145" fill="#15803d">T</text><text x="498" y="145" fill="#15803d">T</text>
+  </g>
+  <text x="550" y="138" text-anchor="start" fill="#111" font-weight="700">first T = 3</text>
+  <text x="550" y="156" text-anchor="start" fill="#374151" font-size="13">so the first 8 is at 3</text>
+
+  <text x="150" y="195" text-anchor="end" fill="#374151" font-size="13">nums[i] &gt;= 9 ?</text>
+  <rect x="170" y="176" width="296" height="28" fill="#fecaca" stroke="#b91c1c" stroke-width="1.5"/>
+  <rect x="470" y="176" width="56" height="28" fill="#dcfce7" stroke="#15803d" stroke-width="1.5"/>
+  <rect x="470" y="176" width="56" height="28" fill="none" stroke="#15803d" stroke-width="3"/>
+  <g font-size="14" font-weight="700" text-anchor="middle">
+    <text x="198" y="195" fill="#b91c1c">F</text><text x="258" y="195" fill="#b91c1c">F</text><text x="318" y="195" fill="#b91c1c">F</text><text x="378" y="195" fill="#b91c1c">F</text><text x="438" y="195" fill="#b91c1c">F</text>
+    <text x="498" y="195" fill="#15803d">T</text>
+  </g>
+  <text x="550" y="188" text-anchor="start" fill="#111" font-weight="700">first T = 5</text>
+  <text x="550" y="206" text-anchor="start" fill="#374151" font-size="13">so the last 8 is at 5 - 1 = 4</text>
+
+  <text x="380" y="250" text-anchor="middle" fill="#111" font-weight="700">Answer [3, 4]. If nums[first] is not 8, the target is missing: return [-1, -1].</text>
+</svg>

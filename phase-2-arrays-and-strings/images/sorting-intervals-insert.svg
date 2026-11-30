@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="320" viewBox="0 0 760 320" font-family="Segoe UI, Arial, sans-serif" font-size="14">
+  <style>
+    .g { fill: #dcfce7; stroke: #15803d; stroke-width: 1.5; }
+    .o { fill: #ffedd5; stroke: #c2410c; stroke-width: 1.5; }
+    .b { fill: #dbeafe; stroke: #1d4ed8; stroke-width: 1.5; }
+    .p { fill: #f3e8ff; stroke: #7e22ce; stroke-width: 2; stroke-dasharray: 6 3; }
+    .t { fill: #111; font-size: 12px; font-weight: 700; text-anchor: middle; }
+    .lab { fill: #111; font-weight: 700; font-size: 13px; }
+    .grid { stroke: #e5e7eb; stroke-width: 1; }
+  </style>
+  <rect x="0" y="0" width="760" height="320" fill="#ffffff"/>
+  <text x="380" y="28" text-anchor="middle" fill="#111" font-size="16" font-weight="700">Insert Interval: insert [4,8] into [1,2] [3,5] [6,7] [8,10] [12,16]</text>
+
+  <g class="grid">
+    <line x1="60" y1="46" x2="60" y2="200"/><line x1="98" y1="46" x2="98" y2="200"/><line x1="136" y1="46" x2="136" y2="200"/><line x1="174" y1="46" x2="174" y2="200"/><line x1="212" y1="46" x2="212" y2="200"/><line x1="250" y1="46" x2="250" y2="200"/><line x1="288" y1="46" x2="288" y2="200"/><line x1="326" y1="46" x2="326" y2="200"/><line x1="364" y1="46" x2="364" y2="200"/><line x1="402" y1="46" x2="402" y2="200"/><line x1="440" y1="46" x2="440" y2="200"/><line x1="478" y1="46" x2="478" y2="200"/><line x1="516" y1="46" x2="516" y2="200"/><line x1="554" y1="46" x2="554" y2="200"/><line x1="592" y1="46" x2="592" y2="200"/><line x1="630" y1="46" x2="630" y2="200"/><line x1="668" y1="46" x2="668" y2="200"/><line x1="706" y1="46" x2="706" y2="200"/>
+  </g>
+
+  <text x="10" y="74" class="lab">old</text>
+  <rect x="98" y="56" width="38" height="26" rx="4" class="g"/><text x="117" y="74" class="t">[1,2]</text>
+  <rect x="174" y="56" width="76" height="26" rx="4" class="o"/><text x="212" y="74" class="t">[3,5]</text>
+  <rect x="288" y="56" width="38" height="26" rx="4" class="o"/><text x="307" y="74" class="t">[6,7]</text>
+  <rect x="364" y="56" width="76" height="26" rx="4" class="o"/><text x="402" y="74" class="t">[8,10]</text>
+  <rect x="516" y="56" width="152" height="26" rx="4" class="b"/><text x="592" y="74" class="t">[12,16]</text>
+
+  <text x="10" y="120" class="lab">new</text>
+  <rect x="212" y="102" width="152" height="26" rx="4" class="p"/><text x="288" y="120" class="t">[4,8]</text>
+
+  <text x="10" y="170" class="lab">result</text>
+  <rect x="98" y="152" width="38" height="26" rx="4" class="g"/><text x="117" y="170" class="t">[1,2]</text>
+  <rect x="174" y="152" width="266" height="26" rx="4" class="o"/><text x="307" y="170" class="t">[3,10]</text>
+  <rect x="516" y="152" width="152" height="26" rx="4" class="b"/><text x="592" y="170" class="t">[12,16]</text>
+
+  <line x1="60" y1="200" x2="706" y2="200" stroke="#4b5563" stroke-width="1.5"/>
+  <g fill="#6b7280" font-size="11" text-anchor="middle">
+    <text x="60" y="215">0</text><text x="98" y="215">1</text><text x="136" y="215">2</text><text x="174" y="215">3</text><text x="212" y="215">4</text><text x="250" y="215">5</text><text x="288" y="215">6</text><text x="326" y="215">7</text><text x="364" y="215">8</text><text x="402" y="215">9</text><text x="440" y="215">10</text><text x="478" y="215">11</text><text x="516" y="215">12</text><text x="554" y="215">13</text><text x="592" y="215">14</text><text x="630" y="215">15</text><text x="668" y="215">16</text><text x="706" y="215">17</text>
+  </g>
+
+  <rect x="60" y="238" width="16" height="16" class="g"/>
+  <text x="84" y="251" fill="#374151" font-size="13">phase 1: ends before 4 (end &lt; 4): copy as is</text>
+  <rect x="60" y="262" width="16" height="16" class="o"/>
+  <text x="84" y="275" fill="#374151" font-size="13">phase 2: overlaps [4,8] (start &lt;= 8): merge into [min start, max end] = [3,10]</text>
+  <rect x="60" y="286" width="16" height="16" class="b"/>
+  <text x="84" y="299" fill="#374151" font-size="13">phase 3: starts after 8: copy as is</text>
+</svg>

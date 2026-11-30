@@ -4,7 +4,7 @@ Study material for the coding / DSA rounds of Software Engineer interviews, orga
 
 Content targets both mid-level (SDE II) and senior (SDE III / Staff) bars. Senior-leaning material is marked with **[Senior]**. All code is **C++17**, written the way you would write it in an interview (`class Solution`, STL only).
 
-**Status:** 3 of 37 topics written. Topics marked *Planned* are linked as soon as they are written.
+**Status:** 11 of 37 topics written. Topics marked *Planned* are linked as soon as they are written.
 
 ## What is a DSA round?
 
@@ -47,7 +47,7 @@ There are thousands of practice problems but only a few dozen underlying techniq
 | 4. C++ templates | Reusable skeletons, one per variant |
 | 5. Complexity | Time and space per variant, with the reason |
 | 6. Variations | Sub-patterns and a decision flowchart |
-| 7. Interview problems with solutions | Six real problems, easy to hard: brute force, key insight, approach, dry run, full C++ solution, complexity, follow-ups |
+| 7. Interview problems with solutions | Six real problems, easy to hard. Each solution is collapsed so you can attempt the problem first: brute force, key insight, approach, dry run, full C++ solution, complexity, follow-ups |
 | 8. Common pitfalls | The bugs people actually write |
 | 9. Interview questions with model answers | Conceptual and follow-up questions |
 | 10. More practice | Extra problems with one-line hints |
@@ -70,7 +70,7 @@ Concept docs 1.1 to 1.3 skip the problem sections and focus on reference tables,
 
 | # | Topic | Priority | Key concepts | Section 7 problems (LeetCode #) | Status |
 | --- | --- | --- | --- | --- | --- |
-| 1.1 | Complexity analysis | P0 | Big-O / Theta, amortized cost, recursion cost (recursion tree, Master theorem), call-stack space, reading constraints to pick the target complexity | Concept doc | Planned |
+| 1.1 | [Complexity analysis](phase-1-foundations/1.1-complexity-analysis.md) | P0 | Big-O / Theta, amortized cost, recursion cost (recursion tree, Master theorem), call-stack space, reading constraints to pick the target complexity | Concept doc | Ready |
 | 1.2 | C++ STL for interviews | P1 | container costs, iterator invalidation, comparators and strict weak ordering, `lower_bound`, `priority_queue` comparators, custom hash for `pair`, `int` vs `long long`, `size_t` underflow | Concept doc | Planned |
 | 1.3 | How to approach a coding round | P0 | the 6-step framework, time budget for 45 and 60 minutes, pattern-recognition flowchart, what to say out loud, testing your own code, using hints, getting unstuck | Concept doc | Planned |
 | 1.4 | Recursion & divide and conquer | P1 | base case, trusting the recursive call, recursion trees, merge sort, quicksort partition, combine step | Fibonacci Number (509), Pow(x, n) (50), K-th Symbol in Grammar (779), Sort an Array (912), Different Ways to Add Parentheses (241), Construct Quad Tree (427) | Planned |
@@ -82,11 +82,11 @@ Concept docs 1.1 to 1.3 skip the problem sections and focus on reference tables,
 | # | Pattern | Priority | Key concepts | Section 7 problems (LeetCode #) | Status |
 | --- | --- | --- | --- | --- | --- |
 | 2.1 | [Two pointers](phase-2-arrays-and-strings/2.1-two-pointers.md) | P0 | opposite ends, read / write pointers, three pointers (Dutch flag) | Valid Palindrome (125), Remove Duplicates from Sorted Array (26), Two Sum II (167), 3Sum (15), Container With Most Water (11), Trapping Rain Water (42) | Ready |
-| 2.2 | Sliding window | P0 | fixed window, longest / shortest valid window, frequency maps, at-most-K counting | Maximum Average Subarray I (643), Best Time to Buy and Sell Stock (121), Longest Substring Without Repeating Characters (3), Longest Repeating Character Replacement (424), Permutation in String (567), Minimum Window Substring (76) | Planned |
-| 2.3 | Prefix sum | P0 | range queries, prefix sum + hash map, 2D prefix, difference array | Range Sum Query - Immutable (303), Find Pivot Index (724), Subarray Sum Equals K (560), Product of Array Except Self (238), Range Sum Query 2D - Immutable (304), Car Pooling (1094) | Planned |
-| 2.4 | Hashing | P0 | `unordered_map` internals, complement lookup, frequency counting, grouping keys, hash map + linked list | Two Sum (1), Valid Anagram (242), Group Anagrams (49), Longest Consecutive Sequence (128), Valid Sudoku (36), LRU Cache (146) | Planned |
-| 2.5 | Binary search | P0 | lower / upper bound template, rotated arrays, binary search on the answer, partitioning two arrays | Binary Search (704), Search Insert Position (35), Find First and Last Position (34), Search in Rotated Sorted Array (33), Koko Eating Bananas (875), Median of Two Sorted Arrays (4) | Planned |
-| 2.6 | Sorting & intervals | P0 | `sort` and comparators, stable sort, counting / bucket sort, quickselect, merge intervals, sweep line | Meeting Rooms (252*), Merge Intervals (56), Insert Interval (57), Non-overlapping Intervals (435), Meeting Rooms II (253*), Kth Largest Element in an Array (215) | Planned |
+| 2.2 | [Sliding window](phase-2-arrays-and-strings/2.2-sliding-window.md) | P0 | fixed window, longest / shortest valid window, frequency maps, at-most-K counting | Maximum Average Subarray I (643), Best Time to Buy and Sell Stock (121), Longest Substring Without Repeating Characters (3), Longest Repeating Character Replacement (424), Permutation in String (567), Minimum Window Substring (76) | Ready |
+| 2.3 | [Prefix sum](phase-2-arrays-and-strings/2.3-prefix-sum.md) | P0 | range queries, prefix sum + hash map, 2D prefix, difference array | Range Sum Query - Immutable (303), Find Pivot Index (724), Subarray Sum Equals K (560), Product of Array Except Self (238), Range Sum Query 2D - Immutable (304), Car Pooling (1094) | Ready |
+| 2.4 | [Hashing](phase-2-arrays-and-strings/2.4-hashing.md) | P0 | `unordered_map` internals, complement lookup, frequency counting, grouping keys, hash map + linked list | Two Sum (1), Valid Anagram (242), Group Anagrams (49), Longest Consecutive Sequence (128), Valid Sudoku (36), LRU Cache (146) | Ready |
+| 2.5 | [Binary search](phase-2-arrays-and-strings/2.5-binary-search.md) | P0 | lower / upper bound template, rotated arrays, binary search on the answer, partitioning two arrays | Binary Search (704), Search Insert Position (35), Find First and Last Position (34), Search in Rotated Sorted Array (33), Koko Eating Bananas (875), Median of Two Sorted Arrays (4) | Ready |
+| 2.6 | [Sorting & intervals](phase-2-arrays-and-strings/2.6-sorting-and-intervals.md) | P0 | `sort` and comparators, stable sort, counting / bucket sort, quickselect, merge intervals, sweep line | Meeting Rooms (252*), Merge Intervals (56), Insert Interval (57), Non-overlapping Intervals (435), Meeting Rooms II (253*), Kth Largest Element in an Array (215) | Ready |
 | 2.7 | Matrix traversal | P1 | row / column index maths, layer-by-layer spiral, in-place rotation, in-place markers, simulation | Toeplitz Matrix (766), Spiral Matrix (54), Rotate Image (48), Set Matrix Zeroes (73), Search a 2D Matrix II (240), Game of Life (289) | Planned |
 | 2.8 | Cyclic sort & in-place array tricks | P2 | values in range 1..n, cyclic placement, index-as-hash marking, Boyer-Moore voting, next permutation | Missing Number (268), Majority Element (169), Find All Numbers Disappeared in an Array (448), Find the Duplicate Number (287), Next Permutation (31), First Missing Positive (41) | Planned |
 | 2.9 | String techniques | P1 | expand around centre, reverse-in-place tricks, parsing with overflow checks, `string` costs, building output efficiently | Longest Common Prefix (14), Reverse Words in a String (151), Longest Palindromic Substring (5), Palindromic Substrings (647), String to Integer (atoi) (8), Text Justification (68) | Planned |
@@ -97,8 +97,8 @@ Concept docs 1.1 to 1.3 skip the problem sections and focus on reference tables,
 
 | # | Pattern | Priority | Key concepts | Section 7 problems (LeetCode #) | Status |
 | --- | --- | --- | --- | --- | --- |
-| 3.1 | Linked list | P0 | dummy head, in-place reversal, fast and slow pointers, splitting and merging lists | Reverse Linked List (206), Merge Two Sorted Lists (21), Linked List Cycle II (142), Remove Nth Node From End of List (19), Reorder List (143), Reverse Nodes in k-Group (25) | Planned |
-| 3.2 | Stack & monotonic stack | P0 | matching and nesting, expression evaluation, min stack, next greater / smaller element | Valid Parentheses (20), Min Stack (155), Evaluate Reverse Polish Notation (150), Daily Temperatures (739), Decode String (394), Largest Rectangle in Histogram (84) | Planned |
+| 3.1 | [Linked list](phase-3-linear-data-structures/3.1-linked-list.md) | P0 | dummy head, in-place reversal, fast and slow pointers, splitting and merging lists | Reverse Linked List (206), Merge Two Sorted Lists (21), Linked List Cycle II (142), Remove Nth Node From End of List (19), Reorder List (143), Reverse Nodes in k-Group (25) | Ready |
+| 3.2 | [Stack & monotonic stack](phase-3-linear-data-structures/3.2-stack-and-monotonic-stack.md) | P0 | matching and nesting, expression evaluation, min stack, next greater / smaller element | Valid Parentheses (20), Min Stack (155), Evaluate Reverse Polish Notation (150), Daily Temperatures (739), Decode String (394), Largest Rectangle in Histogram (84) | Ready |
 | 3.3 | Queue & deque | P1 | queue from stacks, circular buffer, monotonic deque, deque-optimised DP | Implement Queue using Stacks (232), Number of Recent Calls (933), Design Circular Queue (622), Jump Game VI (1696), Sliding Window Maximum (239), Shortest Subarray with Sum at Least K (862) | Planned |
 | 3.4 | Heap & top-K | P0 | binary heap, `priority_queue`, size-K heap, K-way merge, two heaps | Kth Largest Element in a Stream (703), Last Stone Weight (1046), K Closest Points to Origin (973), Top K Frequent Elements (347), Merge k Sorted Lists (23), Find Median from Data Stream (295) | Planned |
 
@@ -162,16 +162,16 @@ The fastest way to find the right doc from a phrase in the problem statement.
 | --- | --- | --- |
 | "split in half", "combine answers of subproblems" | Divide and conquer | 1.4 |
 | "sorted array", "pair / triplet with sum", "in-place" | Two pointers | [2.1](phase-2-arrays-and-strings/2.1-two-pointers.md) |
-| "longest / shortest **contiguous** subarray or substring with ..." | Sliding window | 2.2 |
-| "sum of a range", "subarray sum equals K", negatives allowed | Prefix sum (+ hash map) | 2.3 |
-| "have we seen this before", "count occurrences", "group by" | Hashing | 2.4 |
-| "sorted", "O(log n)", "minimum value such that ... is possible" | Binary search | 2.5 |
-| "intervals", "overlap", "meetings", "Kth largest" | Sorting & intervals | 2.6 |
+| "longest / shortest **contiguous** subarray or substring with ..." | Sliding window | [2.2](phase-2-arrays-and-strings/2.2-sliding-window.md) |
+| "sum of a range", "subarray sum equals K", negatives allowed | Prefix sum (+ hash map) | [2.3](phase-2-arrays-and-strings/2.3-prefix-sum.md) |
+| "have we seen this before", "count occurrences", "group by" | Hashing | [2.4](phase-2-arrays-and-strings/2.4-hashing.md) |
+| "sorted", "O(log n)", "minimum value such that ... is possible" | Binary search | [2.5](phase-2-arrays-and-strings/2.5-binary-search.md) |
+| "intervals", "overlap", "meetings", "Kth largest" | Sorting & intervals | [2.6](phase-2-arrays-and-strings/2.6-sorting-and-intervals.md) |
 | "matrix", "spiral", "rotate in place", "simulate the board" | Matrix traversal | 2.7 |
 | "numbers in range 1..n", "missing / duplicate", "O(1) extra space" | Cyclic sort | 2.8 |
 | "palindromic substring", "parse", "reverse the words" | String techniques | 2.9 |
-| "linked list", "cycle", "middle", "reverse" | Linked list | 3.1 |
-| "matching brackets", "next greater / smaller element" | Stack / monotonic stack | 3.2 |
+| "linked list", "cycle", "middle", "reverse" | Linked list | [3.1](phase-3-linear-data-structures/3.1-linked-list.md) |
+| "matching brackets", "next greater / smaller element" | Stack / monotonic stack | [3.2](phase-3-linear-data-structures/3.2-stack-and-monotonic-stack.md) |
 | "maximum of every window of size K" | Monotonic deque | 3.3 |
 | "top K", "K closest", "median of a stream", "merge K sorted" | Heap | 3.4 |
 | "binary tree", "depth", "path", "ancestor" | Tree DFS / BFS | 4.1 |
@@ -339,7 +339,7 @@ Follow-ups asked after almost any DSA problem:
 
 ### Phase 1 - Foundations
 
-- [ ] 1.1 Complexity analysis
+- [ ] [1.1 Complexity analysis](phase-1-foundations/1.1-complexity-analysis.md)
 - [ ] 1.2 C++ STL for interviews
 - [ ] 1.3 How to approach a coding round
 - [ ] 1.4 Recursion & divide and conquer
@@ -347,11 +347,11 @@ Follow-ups asked after almost any DSA problem:
 ### Phase 2 - Arrays & Strings
 
 - [ ] [2.1 Two pointers](phase-2-arrays-and-strings/2.1-two-pointers.md)
-- [ ] 2.2 Sliding window
-- [ ] 2.3 Prefix sum
-- [ ] 2.4 Hashing
-- [ ] 2.5 Binary search
-- [ ] 2.6 Sorting & intervals
+- [ ] [2.2 Sliding window](phase-2-arrays-and-strings/2.2-sliding-window.md)
+- [ ] [2.3 Prefix sum](phase-2-arrays-and-strings/2.3-prefix-sum.md)
+- [ ] [2.4 Hashing](phase-2-arrays-and-strings/2.4-hashing.md)
+- [ ] [2.5 Binary search](phase-2-arrays-and-strings/2.5-binary-search.md)
+- [ ] [2.6 Sorting & intervals](phase-2-arrays-and-strings/2.6-sorting-and-intervals.md)
 - [ ] 2.7 Matrix traversal
 - [ ] 2.8 Cyclic sort & in-place array tricks
 - [ ] 2.9 String techniques
@@ -359,8 +359,8 @@ Follow-ups asked after almost any DSA problem:
 
 ### Phase 3 - Linear Data Structures
 
-- [ ] 3.1 Linked list
-- [ ] 3.2 Stack & monotonic stack
+- [ ] [3.1 Linked list](phase-3-linear-data-structures/3.1-linked-list.md)
+- [ ] [3.2 Stack & monotonic stack](phase-3-linear-data-structures/3.2-stack-and-monotonic-stack.md)
 - [ ] 3.3 Queue & deque
 - [ ] 3.4 Heap & top-K
 - [ ] Checkpoint 3

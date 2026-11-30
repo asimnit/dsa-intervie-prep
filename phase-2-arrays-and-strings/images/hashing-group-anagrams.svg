@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="370" viewBox="0 0 760 370" font-family="Segoe UI, Arial, sans-serif" font-size="14">
+  <defs>
+    <marker id="ag" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#4b5563"/></marker>
+  </defs>
+  <rect x="0" y="0" width="760" height="370" fill="#ffffff"/>
+  <text x="380" y="28" text-anchor="middle" fill="#111" font-size="16" font-weight="700">Group Anagrams: sort each word, use the sorted word as the map key</text>
+
+  <text x="80" y="58" text-anchor="middle" fill="#374151" font-size="13" font-weight="700">word</text>
+  <text x="220" y="58" text-anchor="middle" fill="#374151" font-size="13" font-weight="700">sorted = key</text>
+  <text x="540" y="58" text-anchor="middle" fill="#374151" font-size="13" font-weight="700">map: key -&gt; group</text>
+
+  <rect x="40" y="70" width="80" height="32" rx="4" fill="#ffffff" stroke="#4b5563" stroke-width="1.5"/>
+  <text x="80" y="91" text-anchor="middle" fill="#111" font-weight="700">eat</text>
+  <line x1="120" y1="86" x2="178" y2="86" stroke="#4b5563" stroke-width="1.5" marker-end="url(#ag)"/>
+  <rect x="180" y="70" width="80" height="32" rx="4" fill="#dcfce7" stroke="#15803d" stroke-width="1.5"/>
+  <text x="220" y="91" text-anchor="middle" fill="#111" font-weight="700">aet</text>
+
+  <rect x="40" y="110" width="80" height="32" rx="4" fill="#ffffff" stroke="#4b5563" stroke-width="1.5"/>
+  <text x="80" y="131" text-anchor="middle" fill="#111" font-weight="700">tea</text>
+  <line x1="120" y1="126" x2="178" y2="126" stroke="#4b5563" stroke-width="1.5" marker-end="url(#ag)"/>
+  <rect x="180" y="110" width="80" height="32" rx="4" fill="#dcfce7" stroke="#15803d" stroke-width="1.5"/>
+  <text x="220" y="131" text-anchor="middle" fill="#111" font-weight="700">aet</text>
+
+  <rect x="40" y="150" width="80" height="32" rx="4" fill="#ffffff" stroke="#4b5563" stroke-width="1.5"/>
+  <text x="80" y="171" text-anchor="middle" fill="#111" font-weight="700">tan</text>
+  <line x1="120" y1="166" x2="178" y2="166" stroke="#4b5563" stroke-width="1.5" marker-end="url(#ag)"/>
+  <rect x="180" y="150" width="80" height="32" rx="4" fill="#dbeafe" stroke="#1d4ed8" stroke-width="1.5"/>
+  <text x="220" y="171" text-anchor="middle" fill="#111" font-weight="700">ant</text>
+
+  <rect x="40" y="190" width="80" height="32" rx="4" fill="#ffffff" stroke="#4b5563" stroke-width="1.5"/>
+  <text x="80" y="211" text-anchor="middle" fill="#111" font-weight="700">ate</text>
+  <line x1="120" y1="206" x2="178" y2="206" stroke="#4b5563" stroke-width="1.5" marker-end="url(#ag)"/>
+  <rect x="180" y="190" width="80" height="32" rx="4" fill="#dcfce7" stroke="#15803d" stroke-width="1.5"/>
+  <text x="220" y="211" text-anchor="middle" fill="#111" font-weight="700">aet</text>
+
+  <rect x="40" y="230" width="80" height="32" rx="4" fill="#ffffff" stroke="#4b5563" stroke-width="1.5"/>
+  <text x="80" y="251" text-anchor="middle" fill="#111" font-weight="700">nat</text>
+  <line x1="120" y1="246" x2="178" y2="246" stroke="#4b5563" stroke-width="1.5" marker-end="url(#ag)"/>
+  <rect x="180" y="230" width="80" height="32" rx="4" fill="#dbeafe" stroke="#1d4ed8" stroke-width="1.5"/>
+  <text x="220" y="251" text-anchor="middle" fill="#111" font-weight="700">ant</text>
+
+  <rect x="40" y="270" width="80" height="32" rx="4" fill="#ffffff" stroke="#4b5563" stroke-width="1.5"/>
+  <text x="80" y="291" text-anchor="middle" fill="#111" font-weight="700">bat</text>
+  <line x1="120" y1="286" x2="178" y2="286" stroke="#4b5563" stroke-width="1.5" marker-end="url(#ag)"/>
+  <rect x="180" y="270" width="80" height="32" rx="4" fill="#ffedd5" stroke="#c2410c" stroke-width="1.5"/>
+  <text x="220" y="291" text-anchor="middle" fill="#111" font-weight="700">abt</text>
+
+  <rect x="360" y="100" width="80" height="36" rx="4" fill="#dcfce7" stroke="#15803d" stroke-width="1.5"/>
+  <text x="400" y="123" text-anchor="middle" fill="#111" font-weight="700">"aet"</text>
+  <line x1="440" y1="118" x2="478" y2="118" stroke="#4b5563" stroke-width="1.5" marker-end="url(#ag)"/>
+  <rect x="480" y="100" width="240" height="36" rx="4" fill="#ffffff" stroke="#15803d" stroke-width="1.5"/>
+  <text x="600" y="123" text-anchor="middle" fill="#111">[eat, tea, ate]</text>
+
+  <rect x="360" y="170" width="80" height="36" rx="4" fill="#dbeafe" stroke="#1d4ed8" stroke-width="1.5"/>
+  <text x="400" y="193" text-anchor="middle" fill="#111" font-weight="700">"ant"</text>
+  <line x1="440" y1="188" x2="478" y2="188" stroke="#4b5563" stroke-width="1.5" marker-end="url(#ag)"/>
+  <rect x="480" y="170" width="240" height="36" rx="4" fill="#ffffff" stroke="#1d4ed8" stroke-width="1.5"/>
+  <text x="600" y="193" text-anchor="middle" fill="#111">[tan, nat]</text>
+
+  <rect x="360" y="240" width="80" height="36" rx="4" fill="#ffedd5" stroke="#c2410c" stroke-width="1.5"/>
+  <text x="400" y="263" text-anchor="middle" fill="#111" font-weight="700">"abt"</text>
+  <line x1="440" y1="258" x2="478" y2="258" stroke="#4b5563" stroke-width="1.5" marker-end="url(#ag)"/>
+  <rect x="480" y="240" width="240" height="36" rx="4" fill="#ffffff" stroke="#c2410c" stroke-width="1.5"/>
+  <text x="600" y="263" text-anchor="middle" fill="#111">[bat]</text>
+
+  <text x="380" y="345" text-anchor="middle" fill="#111" font-weight="700">Anagrams have the same letters, so sorting them gives the same key.</text>
+</svg>

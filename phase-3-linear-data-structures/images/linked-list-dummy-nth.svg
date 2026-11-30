@@ -54,7 +54,7 @@
   <text x="80" y="257" text-anchor="middle" fill="#1d4ed8" font-size="13" font-weight="700">slow</text>
   <line x1="380" y1="240" x2="380" y2="221" stroke="#c2410c" stroke-width="2" marker-end="url(#m-orange)"/>
   <text x="380" y="257" text-anchor="middle" fill="#c2410c" font-size="13" font-weight="700">fast</text>
-  <text x="20" y="270" text-anchor="start" fill="#374151" font-weight="700">move both one step at a time until fast is null (3 more steps)</text>
+  <text x="20" y="270" text-anchor="start" fill="#374151" font-weight="700">move both one step at a time until fast is nullptr (3 more steps)</text>
   <rect x="50" y="300" width="60" height="36" rx="4" fill="#f3e8ff" stroke="#7e22ce" stroke-width="2"/>
   <text x="80" y="323" text-anchor="middle" fill="#111" font-weight="700">D</text>
   <rect x="150" y="300" width="60" height="36" rx="4" fill="#f9fafb" stroke="#4b5563" stroke-width="2"/>
@@ -78,7 +78,7 @@
   <text x="380" y="377" text-anchor="middle" fill="#1d4ed8" font-size="13" font-weight="700">slow</text>
   <line x1="672" y1="360" x2="672" y2="341" stroke="#c2410c" stroke-width="2" marker-end="url(#m-orange)"/>
   <text x="672" y="377" text-anchor="middle" fill="#c2410c" font-size="13" font-weight="700">fast</text>
-  <text x="20" y="390" text-anchor="start" fill="#374151" font-weight="700">slow.next = slow.next.next: node 4 is unlinked. return dummy.next</text>
+  <text x="20" y="390" text-anchor="start" fill="#374151" font-weight="700">slow-&gt;next = slow-&gt;next-&gt;next: node 4 is unlinked. return dummy-&gt;next</text>
   <rect x="50" y="420" width="60" height="36" rx="4" fill="#f3e8ff" stroke="#7e22ce" stroke-width="2"/>
   <text x="80" y="443" text-anchor="middle" fill="#111" font-weight="700">D</text>
   <rect x="150" y="420" width="60" height="36" rx="4" fill="#f9fafb" stroke="#4b5563" stroke-width="2"/>

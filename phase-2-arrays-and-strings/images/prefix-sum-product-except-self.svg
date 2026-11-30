@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="395" viewBox="0 0 760 395" font-family="Segoe UI, Arial, sans-serif" font-size="14">
+  <style>
+    .o { fill: #ffffff; stroke: #4b5563; stroke-width: 1.5; }
+    .w { fill: #dbeafe; stroke: #1d4ed8; stroke-width: 1.5; }
+    .p { fill: #f3e8ff; stroke: #7e22ce; stroke-width: 1.5; }
+    .d { fill: #f9fafb; stroke: #9ca3af; stroke-width: 1.5; }
+    .k { fill: #dcfce7; stroke: #15803d; stroke-width: 1.5; }
+    .c { fill: #111; font-weight: 700; font-size: 15px; text-anchor: middle; }
+    .cg { fill: #9ca3af; font-weight: 700; font-size: 15px; text-anchor: middle; }
+    .lab { fill: #374151; font-size: 13px; text-anchor: end; }
+    .n { fill: #374151; font-size: 13px; }
+    .nb { fill: #111; font-size: 13px; font-weight: 700; }
+    .i { fill: #374151; font-size: 12px; text-anchor: middle; }
+  </style>
+  <rect x="0" y="0" width="760" height="395" fill="#ffffff"/>
+  <text x="380" y="26" text-anchor="middle" fill="#111" font-size="16" font-weight="700">Product Except Self: left product x right product</text>
+  <text x="380" y="48" text-anchor="middle" fill="#374151" font-size="13">nums = [1, 2, 3, 4]. Every row is filled for all i; the colours follow i = 2.</text>
+
+  <text x="232" y="76" class="i">0</text>
+  <text x="296" y="76" class="i">1</text>
+  <text x="360" y="76" class="i">2</text>
+  <text x="424" y="76" class="i">3</text>
+
+  <text x="185" y="109" class="lab">nums</text>
+  <rect x="200" y="84" width="64" height="40" class="w"/><text x="232" y="110" class="c">1</text>
+  <rect x="264" y="84" width="64" height="40" class="w"/><text x="296" y="110" class="c">2</text>
+  <rect x="328" y="84" width="64" height="40" class="d"/><text x="360" y="110" class="cg">3</text>
+  <rect x="392" y="84" width="64" height="40" class="p"/><text x="424" y="110" class="c">4</text>
+  <text x="480" y="109" class="n">i = 2: leave out nums[2] = 3</text>
+
+  <text x="185" y="169" class="lab">left product</text>
+  <rect x="200" y="144" width="64" height="40" class="o"/><text x="232" y="170" class="c">1</text>
+  <rect x="264" y="144" width="64" height="40" class="o"/><text x="296" y="170" class="c">1</text>
+  <rect x="328" y="144" width="64" height="40" class="w"/><text x="360" y="170" class="c">2</text>
+  <rect x="392" y="144" width="64" height="40" class="o"/><text x="424" y="170" class="c">6</text>
+  <text x="480" y="169" class="n">left[2] = 1 x 2 = 2</text>
+
+  <text x="185" y="229" class="lab">right product</text>
+  <rect x="200" y="204" width="64" height="40" class="o"/><text x="232" y="230" class="c">24</text>
+  <rect x="264" y="204" width="64" height="40" class="o"/><text x="296" y="230" class="c">12</text>
+  <rect x="328" y="204" width="64" height="40" class="p"/><text x="360" y="230" class="c">4</text>
+  <rect x="392" y="204" width="64" height="40" class="o"/><text x="424" y="230" class="c">1</text>
+  <text x="480" y="229" class="n">right[2] = 4</text>
+
+  <text x="185" y="289" class="lab" font-weight="700">answer</text>
+  <rect x="200" y="264" width="64" height="40" class="o"/><text x="232" y="290" class="c">24</text>
+  <rect x="264" y="264" width="64" height="40" class="o"/><text x="296" y="290" class="c">12</text>
+  <rect x="328" y="264" width="64" height="40" class="k"/><text x="360" y="290" class="c">8</text>
+  <rect x="392" y="264" width="64" height="40" class="o"/><text x="424" y="290" class="c">6</text>
+  <text x="480" y="289" class="nb">answer[2] = 2 x 4 = 8</text>
+
+  <text x="380" y="334" text-anchor="middle" fill="#374151" font-size="13">left[i] = left[i - 1] x nums[i - 1]        right[i] = right[i + 1] x nums[i + 1]</text>
+
+  <rect x="140" y="354" width="16" height="16" class="w"/><text x="162" y="367" class="n">left of i</text>
+  <rect x="270" y="354" width="16" height="16" class="p"/><text x="292" y="367" class="n">right of i</text>
+  <rect x="410" y="354" width="16" height="16" class="d"/><text x="432" y="367" class="n">left out</text>
+  <rect x="540" y="354" width="16" height="16" class="k"/><text x="562" y="367" class="n">answer</text>
+</svg>

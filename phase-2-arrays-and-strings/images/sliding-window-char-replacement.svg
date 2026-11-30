@@ -1,0 +1,70 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="340" viewBox="0 0 760 340" font-family="Segoe UI, Arial, sans-serif" font-size="14">
+  <rect x="0" y="0" width="760" height="340" fill="#ffffff"/>
+  <text x="380" y="28" text-anchor="middle" fill="#111" font-size="16" font-weight="700">Longest Repeating Character Replacement: s = "AABABBA", k = 1</text>
+  <text x="380" y="52" text-anchor="middle" fill="#374151" font-size="13">changes needed = window length - count of the most common letter. Valid if changes &lt;= k.</text>
+
+  <text x="20" y="105" text-anchor="start" fill="#374151">R = 3</text>
+  <rect x="110" y="80" width="48" height="40" fill="#dcfce7" stroke="#15803d" stroke-width="1.5"/>
+  <text x="134" y="106" text-anchor="middle" fill="#111" font-size="16" font-weight="700">A</text>
+  <rect x="158" y="80" width="48" height="40" fill="#dcfce7" stroke="#15803d" stroke-width="1.5"/>
+  <text x="182" y="106" text-anchor="middle" fill="#111" font-size="16" font-weight="700">A</text>
+  <rect x="206" y="80" width="48" height="40" fill="#ffedd5" stroke="#c2410c" stroke-width="1.5"/>
+  <text x="230" y="106" text-anchor="middle" fill="#111" font-size="16" font-weight="700">B</text>
+  <rect x="254" y="80" width="48" height="40" fill="#dcfce7" stroke="#15803d" stroke-width="1.5"/>
+  <text x="278" y="106" text-anchor="middle" fill="#111" font-size="16" font-weight="700">A</text>
+  <rect x="302" y="80" width="48" height="40" fill="#ffffff" stroke="#4b5563" stroke-width="1.5"/>
+  <text x="326" y="106" text-anchor="middle" fill="#111" font-size="16" font-weight="700">B</text>
+  <rect x="350" y="80" width="48" height="40" fill="#ffffff" stroke="#4b5563" stroke-width="1.5"/>
+  <text x="374" y="106" text-anchor="middle" fill="#111" font-size="16" font-weight="700">B</text>
+  <rect x="398" y="80" width="48" height="40" fill="#ffffff" stroke="#4b5563" stroke-width="1.5"/>
+  <text x="422" y="106" text-anchor="middle" fill="#111" font-size="16" font-weight="700">A</text>
+  <rect x="106" y="76" width="200" height="48" rx="4" fill="none" stroke="#1d4ed8" stroke-width="3"/>
+  <text x="470" y="96" text-anchor="start" fill="#111" font-weight="700">AABA: A = 3, B = 1</text>
+  <text x="470" y="116" text-anchor="start" fill="#15803d" font-weight="700">4 - 3 = 1 change: valid, best = 4</text>
+
+  <text x="20" y="185" text-anchor="start" fill="#374151">R = 4</text>
+  <rect x="110" y="160" width="48" height="40" fill="#dcfce7" stroke="#15803d" stroke-width="1.5"/>
+  <text x="134" y="186" text-anchor="middle" fill="#111" font-size="16" font-weight="700">A</text>
+  <rect x="158" y="160" width="48" height="40" fill="#dcfce7" stroke="#15803d" stroke-width="1.5"/>
+  <text x="182" y="186" text-anchor="middle" fill="#111" font-size="16" font-weight="700">A</text>
+  <rect x="206" y="160" width="48" height="40" fill="#ffedd5" stroke="#c2410c" stroke-width="1.5"/>
+  <text x="230" y="186" text-anchor="middle" fill="#111" font-size="16" font-weight="700">B</text>
+  <rect x="254" y="160" width="48" height="40" fill="#dcfce7" stroke="#15803d" stroke-width="1.5"/>
+  <text x="278" y="186" text-anchor="middle" fill="#111" font-size="16" font-weight="700">A</text>
+  <rect x="302" y="160" width="48" height="40" fill="#ffedd5" stroke="#c2410c" stroke-width="1.5"/>
+  <text x="326" y="186" text-anchor="middle" fill="#111" font-size="16" font-weight="700">B</text>
+  <rect x="350" y="160" width="48" height="40" fill="#ffffff" stroke="#4b5563" stroke-width="1.5"/>
+  <text x="374" y="186" text-anchor="middle" fill="#111" font-size="16" font-weight="700">B</text>
+  <rect x="398" y="160" width="48" height="40" fill="#ffffff" stroke="#4b5563" stroke-width="1.5"/>
+  <text x="422" y="186" text-anchor="middle" fill="#111" font-size="16" font-weight="700">A</text>
+  <rect x="106" y="156" width="248" height="48" rx="4" fill="none" stroke="#b91c1c" stroke-width="3"/>
+  <text x="470" y="176" text-anchor="start" fill="#111" font-weight="700">AABAB: A = 3, B = 2</text>
+  <text x="470" y="196" text-anchor="start" fill="#b91c1c" font-weight="700">5 - 3 = 2 changes &gt; 1: shrink L</text>
+
+  <text x="20" y="265" text-anchor="start" fill="#374151">after</text>
+  <text x="20" y="281" text-anchor="start" fill="#374151">shrinking</text>
+  <rect x="110" y="240" width="48" height="40" fill="#f9fafb" stroke="#9ca3af" stroke-width="1.5"/>
+  <text x="134" y="266" text-anchor="middle" fill="#9ca3af" font-size="16" font-weight="700">A</text>
+  <rect x="158" y="240" width="48" height="40" fill="#f9fafb" stroke="#9ca3af" stroke-width="1.5"/>
+  <text x="182" y="266" text-anchor="middle" fill="#9ca3af" font-size="16" font-weight="700">A</text>
+  <rect x="206" y="240" width="48" height="40" fill="#dcfce7" stroke="#15803d" stroke-width="1.5"/>
+  <text x="230" y="266" text-anchor="middle" fill="#111" font-size="16" font-weight="700">B</text>
+  <rect x="254" y="240" width="48" height="40" fill="#ffedd5" stroke="#c2410c" stroke-width="1.5"/>
+  <text x="278" y="266" text-anchor="middle" fill="#111" font-size="16" font-weight="700">A</text>
+  <rect x="302" y="240" width="48" height="40" fill="#dcfce7" stroke="#15803d" stroke-width="1.5"/>
+  <text x="326" y="266" text-anchor="middle" fill="#111" font-size="16" font-weight="700">B</text>
+  <rect x="350" y="240" width="48" height="40" fill="#ffffff" stroke="#4b5563" stroke-width="1.5"/>
+  <text x="374" y="266" text-anchor="middle" fill="#111" font-size="16" font-weight="700">B</text>
+  <rect x="398" y="240" width="48" height="40" fill="#ffffff" stroke="#4b5563" stroke-width="1.5"/>
+  <text x="422" y="266" text-anchor="middle" fill="#111" font-size="16" font-weight="700">A</text>
+  <rect x="202" y="236" width="152" height="48" rx="4" fill="none" stroke="#1d4ed8" stroke-width="3"/>
+  <text x="470" y="256" text-anchor="start" fill="#111" font-weight="700">BAB: B = 2, A = 1</text>
+  <text x="470" y="276" text-anchor="start" fill="#15803d" font-weight="700">3 - 2 = 1 change: valid again</text>
+
+  <rect x="110" y="308" width="16" height="16" fill="#dcfce7" stroke="#15803d" stroke-width="1.5"/>
+  <text x="132" y="321" text-anchor="start" fill="#374151" font-size="13">most common letter (kept)</text>
+  <rect x="320" y="308" width="16" height="16" fill="#ffedd5" stroke="#c2410c" stroke-width="1.5"/>
+  <text x="342" y="321" text-anchor="start" fill="#374151" font-size="13">letter to replace</text>
+  <rect x="480" y="308" width="16" height="16" fill="#f9fafb" stroke="#9ca3af" stroke-width="1.5"/>
+  <text x="502" y="321" text-anchor="start" fill="#374151" font-size="13">dropped by L</text>
+</svg>

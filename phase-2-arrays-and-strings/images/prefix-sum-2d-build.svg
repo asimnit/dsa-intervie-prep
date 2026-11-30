@@ -1,0 +1,87 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="400" viewBox="0 0 760 400" font-family="Segoe UI, Arial, sans-serif" font-size="14">
+  <defs>
+    <marker id="ar" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#4b5563"/></marker>
+  </defs>
+  <style>
+    .o { fill: #ffffff; stroke: #4b5563; stroke-width: 1.5; }
+    .d { fill: #f9fafb; stroke: #9ca3af; stroke-width: 1.5; }
+    .w { fill: #dbeafe; stroke: #1d4ed8; stroke-width: 2; }
+    .k { fill: #dcfce7; stroke: #15803d; stroke-width: 2; }
+    .r { fill: #ffedd5; stroke: #c2410c; stroke-width: 2; }
+    .p { fill: #f3e8ff; stroke: #7e22ce; stroke-width: 2; }
+    .c { fill: #111; font-weight: 700; font-size: 14px; text-anchor: middle; }
+    .cg { fill: #9ca3af; font-size: 14px; text-anchor: middle; }
+    .i { fill: #374151; font-size: 12px; text-anchor: middle; }
+    .hd { fill: #111; font-weight: 700; font-size: 14px; text-anchor: middle; }
+    .n { fill: #374151; font-size: 13px; }
+  </style>
+  <rect x="0" y="0" width="760" height="400" fill="#ffffff"/>
+  <text x="380" y="26" text-anchor="middle" fill="#111" font-size="16" font-weight="700">Building the 2D prefix table P, one cell at a time</text>
+
+  <text x="140" y="60" class="hd">matrix</text>
+  <text x="420" y="60" class="hd">P (extra row and column of 0s)</text>
+
+  <text x="80" y="84" class="i">0</text><text x="120" y="84" class="i">1</text><text x="160" y="84" class="i">2</text><text x="200" y="84" class="i">3</text>
+  <text x="46" y="117" class="i">0</text><text x="46" y="157" class="i">1</text><text x="46" y="197" class="i">2</text><text x="46" y="237" class="i">3</text>
+
+  <rect x="60" y="92" width="40" height="40" class="o"/><text x="80" y="118" class="c">3</text>
+  <rect x="100" y="92" width="40" height="40" class="o"/><text x="120" y="118" class="c">0</text>
+  <rect x="140" y="92" width="40" height="40" class="o"/><text x="160" y="118" class="c">1</text>
+  <rect x="180" y="92" width="40" height="40" class="o"/><text x="200" y="118" class="c">4</text>
+  <rect x="60" y="132" width="40" height="40" class="o"/><text x="80" y="158" class="c">5</text>
+  <rect x="100" y="132" width="40" height="40" class="k"/><text x="120" y="158" class="c">6</text>
+  <rect x="140" y="132" width="40" height="40" class="o"/><text x="160" y="158" class="c">3</text>
+  <rect x="180" y="132" width="40" height="40" class="o"/><text x="200" y="158" class="c">2</text>
+  <rect x="60" y="172" width="40" height="40" class="o"/><text x="80" y="198" class="c">1</text>
+  <rect x="100" y="172" width="40" height="40" class="o"/><text x="120" y="198" class="c">2</text>
+  <rect x="140" y="172" width="40" height="40" class="o"/><text x="160" y="198" class="c">0</text>
+  <rect x="180" y="172" width="40" height="40" class="o"/><text x="200" y="198" class="c">1</text>
+  <rect x="60" y="212" width="40" height="40" class="o"/><text x="80" y="238" class="c">4</text>
+  <rect x="100" y="212" width="40" height="40" class="o"/><text x="120" y="238" class="c">1</text>
+  <rect x="140" y="212" width="40" height="40" class="o"/><text x="160" y="238" class="c">0</text>
+  <rect x="180" y="212" width="40" height="40" class="o"/><text x="200" y="238" class="c">1</text>
+
+  <line x1="236" y1="172" x2="292" y2="172" stroke="#4b5563" stroke-width="2" marker-end="url(#ar)"/>
+
+  <text x="340" y="84" class="i">0</text><text x="380" y="84" class="i">1</text><text x="420" y="84" class="i">2</text><text x="460" y="84" class="i">3</text><text x="500" y="84" class="i">4</text>
+  <text x="306" y="117" class="i">0</text><text x="306" y="157" class="i">1</text><text x="306" y="197" class="i">2</text><text x="306" y="237" class="i">3</text><text x="306" y="277" class="i">4</text>
+
+  <rect x="320" y="92" width="40" height="40" class="d"/><text x="340" y="118" class="cg">0</text>
+  <rect x="360" y="92" width="40" height="40" class="d"/><text x="380" y="118" class="cg">0</text>
+  <rect x="400" y="92" width="40" height="40" class="d"/><text x="420" y="118" class="cg">0</text>
+  <rect x="440" y="92" width="40" height="40" class="d"/><text x="460" y="118" class="cg">0</text>
+  <rect x="480" y="92" width="40" height="40" class="d"/><text x="500" y="118" class="cg">0</text>
+
+  <rect x="320" y="132" width="40" height="40" class="d"/><text x="340" y="158" class="cg">0</text>
+  <rect x="360" y="132" width="40" height="40" class="p"/><text x="380" y="158" class="c">3</text>
+  <rect x="400" y="132" width="40" height="40" class="r"/><text x="420" y="158" class="c">3</text>
+  <rect x="440" y="132" width="40" height="40" class="o"/><text x="460" y="158" class="c">4</text>
+  <rect x="480" y="132" width="40" height="40" class="o"/><text x="500" y="158" class="c">8</text>
+
+  <rect x="320" y="172" width="40" height="40" class="d"/><text x="340" y="198" class="cg">0</text>
+  <rect x="360" y="172" width="40" height="40" class="r"/><text x="380" y="198" class="c">8</text>
+  <rect x="400" y="172" width="40" height="40" class="w"/><text x="420" y="198" class="c">14</text>
+  <rect x="440" y="172" width="40" height="40" class="o"/><text x="460" y="198" class="c">18</text>
+  <rect x="480" y="172" width="40" height="40" class="o"/><text x="500" y="198" class="c">24</text>
+
+  <rect x="320" y="212" width="40" height="40" class="d"/><text x="340" y="238" class="cg">0</text>
+  <rect x="360" y="212" width="40" height="40" class="o"/><text x="380" y="238" class="c">9</text>
+  <rect x="400" y="212" width="40" height="40" class="o"/><text x="420" y="238" class="c">17</text>
+  <rect x="440" y="212" width="40" height="40" class="o"/><text x="460" y="238" class="c">21</text>
+  <rect x="480" y="212" width="40" height="40" class="o"/><text x="500" y="238" class="c">28</text>
+
+  <rect x="320" y="252" width="40" height="40" class="d"/><text x="340" y="278" class="cg">0</text>
+  <rect x="360" y="252" width="40" height="40" class="o"/><text x="380" y="278" class="c">13</text>
+  <rect x="400" y="252" width="40" height="40" class="o"/><text x="420" y="278" class="c">22</text>
+  <rect x="440" y="252" width="40" height="40" class="o"/><text x="460" y="278" class="c">26</text>
+  <rect x="480" y="252" width="40" height="40" class="o"/><text x="500" y="278" class="c">34</text>
+
+  <rect x="560" y="104" width="16" height="16" class="k"/><text x="584" y="117" class="n">new number (6)</text>
+  <rect x="560" y="134" width="16" height="16" class="w"/><text x="584" y="147" class="n">cell being filled</text>
+  <rect x="560" y="164" width="16" height="16" class="r"/><text x="584" y="177" class="n">added</text>
+  <rect x="560" y="194" width="16" height="16" class="p"/><text x="584" y="207" class="n">subtracted</text>
+
+  <text x="380" y="330" text-anchor="middle" fill="#111" font-weight="700">P[2][2] = matrix[1][1] + P[1][2] + P[2][1] - P[1][1]</text>
+  <text x="380" y="354" text-anchor="middle" fill="#111" font-weight="700">= 6 + 3 + 8 - 3 = 14</text>
+  <text x="380" y="382" text-anchor="middle" fill="#374151" font-size="13">P[r][c] = sum of the top-left block with r rows and c columns of the matrix</text>
+</svg>

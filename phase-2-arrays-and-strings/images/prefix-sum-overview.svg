@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="270" viewBox="0 0 760 270" font-family="Segoe UI, Arial, sans-serif" font-size="14">
+  <style>
+    .sg { fill: #f9fafb; stroke: #4b5563; stroke-width: 1.5; }
+    .so { fill: #ffedd5; stroke: #c2410c; stroke-width: 2; }
+    .sb { fill: #dbeafe; stroke: #1d4ed8; stroke-width: 2; }
+    .v { fill: #111; font-weight: 700; font-size: 15px; text-anchor: middle; }
+    .post { stroke: #4b5563; stroke-width: 2; }
+    .gap { fill: #374151; font-size: 13px; text-anchor: middle; }
+    .gapg { fill: #15803d; font-weight: 700; font-size: 13px; text-anchor: middle; }
+    .town { fill: #374151; font-size: 12px; text-anchor: middle; }
+    .dot { fill: #4b5563; }
+  </style>
+  <rect x="0" y="0" width="760" height="270" fill="#ffffff"/>
+  <text x="380" y="28" text-anchor="middle" fill="#111" font-size="16" font-weight="700">Mile markers: the distance between two towns is one subtraction</text>
+  <text x="380" y="50" text-anchor="middle" fill="#374151" font-size="13">Each sign shows the total km from town 0. The small numbers on the road are the gaps.</text>
+
+  <line x1="80" y1="100" x2="80" y2="150" class="post"/>
+  <line x1="180" y1="100" x2="180" y2="150" class="post"/>
+  <line x1="280" y1="100" x2="280" y2="150" class="post"/>
+  <line x1="380" y1="100" x2="380" y2="150" class="post"/>
+  <line x1="480" y1="100" x2="480" y2="150" class="post"/>
+  <line x1="580" y1="100" x2="580" y2="150" class="post"/>
+  <line x1="680" y1="100" x2="680" y2="150" class="post"/>
+
+  <rect x="56" y="70" width="48" height="30" rx="3" class="sg"/><text x="80" y="91" class="v">0</text>
+  <rect x="156" y="70" width="48" height="30" rx="3" class="sg"/><text x="180" y="91" class="v">3</text>
+  <rect x="256" y="70" width="48" height="30" rx="3" class="so"/><text x="280" y="91" class="v">4</text>
+  <rect x="356" y="70" width="48" height="30" rx="3" class="sg"/><text x="380" y="91" class="v">8</text>
+  <rect x="456" y="70" width="48" height="30" rx="3" class="sg"/><text x="480" y="91" class="v">9</text>
+  <rect x="556" y="70" width="48" height="30" rx="3" class="sb"/><text x="580" y="91" class="v">14</text>
+  <rect x="656" y="70" width="48" height="30" rx="3" class="sg"/><text x="680" y="91" class="v">23</text>
+
+  <line x1="60" y1="150" x2="700" y2="150" stroke="#4b5563" stroke-width="4"/>
+  <line x1="280" y1="150" x2="580" y2="150" stroke="#15803d" stroke-width="6"/>
+
+  <text x="130" y="140" class="gap">3 km</text>
+  <text x="230" y="140" class="gap">1 km</text>
+  <text x="330" y="140" class="gapg">4 km</text>
+  <text x="430" y="140" class="gapg">1 km</text>
+  <text x="530" y="140" class="gapg">5 km</text>
+  <text x="630" y="140" class="gap">9 km</text>
+
+  <circle cx="80" cy="150" r="5" class="dot"/>
+  <circle cx="180" cy="150" r="5" class="dot"/>
+  <circle cx="280" cy="150" r="5" class="dot"/>
+  <circle cx="380" cy="150" r="5" class="dot"/>
+  <circle cx="480" cy="150" r="5" class="dot"/>
+  <circle cx="580" cy="150" r="5" class="dot"/>
+  <circle cx="680" cy="150" r="5" class="dot"/>
+
+  <text x="80" y="172" class="town">town 0</text>
+  <text x="180" y="172" class="town">town 1</text>
+  <text x="280" y="172" class="town">town 2</text>
+  <text x="380" y="172" class="town">town 3</text>
+  <text x="480" y="172" class="town">town 4</text>
+  <text x="580" y="172" class="town">town 5</text>
+  <text x="680" y="172" class="town">town 6</text>
+
+  <path d="M280 184 V192 H580 V184" fill="none" stroke="#15803d" stroke-width="2"/>
+  <text x="430" y="214" text-anchor="middle" fill="#111" font-weight="700">town 2 -&gt; town 5: 4 + 1 + 5 = 10 km, or simply 14 - 4 = 10</text>
+  <text x="380" y="248" text-anchor="middle" fill="#374151" font-size="13">Sign at the end minus sign at the start. You never add up the gaps one by one.</text>
+</svg>

@@ -1,7 +1,7 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="640" height="420" viewBox="0 0 640 420" font-family="Segoe UI, Arial, sans-serif" font-size="14">
   <defs><marker id="mblue" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 0L10 5L0 10z" fill="#1d4ed8"/></marker><marker id="mgreen" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 0L10 5L0 10z" fill="#15803d"/></marker><marker id="morange" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 0L10 5L0 10z" fill="#c2410c"/></marker><marker id="mpurple" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 0L10 5L0 10z" fill="#7e22ce"/></marker><marker id="mred" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 0L10 5L0 10z" fill="#b91c1c"/></marker><marker id="mgrey" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 0L10 5L0 10z" fill="#4b5563"/></marker></defs>
   <rect x="0" y="0" width="640" height="420" fill="#ffffff"/>
-  <text x="20" y="28" text-anchor="start" fill="#111" font-weight="700">HashMap with 8 buckets: index = hash &amp; (n - 1)</text>
+  <text x="20" y="28" text-anchor="start" fill="#111" font-weight="700">unordered_map with 8 buckets: bucket = hash(key) % 8</text>
   <text x="64" y="72" text-anchor="end" fill="#374151" font-size="12">bucket 0</text>
   <rect x="80" y="50" width="60" height="34" rx="4" fill="#dbeafe" stroke="#1d4ed8" stroke-width="1.5"/>
   <text x="110.0" y="72.0" text-anchor="middle" fill="#111"></text>
@@ -42,6 +42,6 @@
   <rect x="80" y="316" width="60" height="34" rx="4" fill="#f9fafb" stroke="#4b5563" stroke-width="1.5"/>
   <text x="110.0" y="338.0" text-anchor="middle" fill="#9ca3af">null</text>
   <text x="390" y="150" text-anchor="middle" fill="#c2410c" font-size="13">collision: 3, 11 and 19 all land in bucket 3 (a chain)</text>
-  <text x="20" y="382" text-anchor="start" fill="#374151" font-size="13">size = 5, capacity = 8, load factor 0.75: resize (double) when size exceeds 6</text>
-  <text x="20" y="404" text-anchor="start" fill="#374151" font-size="13">a chain of 8+ nodes turns into a red-black tree once capacity is at least 64</text>
+  <text x="20" y="382" text-anchor="start" fill="#374151" font-size="13">size = 5, buckets = 8: load factor 5 / 8. Above 1.0 it rehashes into about 2x buckets</text>
+  <text x="20" y="404" text-anchor="start" fill="#374151" font-size="13">each bucket is a chain: many collisions make one long chain, and lookups become O(n)</text>
 </svg>

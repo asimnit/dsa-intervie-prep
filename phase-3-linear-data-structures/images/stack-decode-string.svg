@@ -1,0 +1,68 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="380" viewBox="0 0 760 380" font-family="Segoe UI, Arial, sans-serif" font-size="14">
+  <style>
+    .ch { fill: #ffffff; stroke: #4b5563; stroke-width: 1.5; }
+    .chn { fill: #ffedd5; stroke: #c2410c; stroke-width: 2; }
+    .st { fill: #dbeafe; stroke: #1d4ed8; stroke-width: 1.5; }
+    .cur { fill: #dcfce7; stroke: #15803d; stroke-width: 1.5; }
+    .v { fill: #111; font-weight: 700; font-size: 14px; text-anchor: middle; }
+    .s { fill: #374151; font-size: 13px; }
+    .hd { fill: #374151; font-size: 13px; font-weight: 700; }
+  </style>
+  <rect x="0" y="0" width="760" height="380" fill="#ffffff"/>
+  <text x="380" y="28" text-anchor="middle" fill="#111" font-size="16" font-weight="700">Decode String: s = "3[a2[c]]"</text>
+
+  <text x="30" y="58" class="hd">read</text>
+  <text x="100" y="58" class="hd">what happens</text>
+  <text x="360" y="58" class="hd">stack of (text before, k)</text>
+  <text x="600" y="58" class="hd">cur</text>
+
+  <g transform="translate(0,70)">
+    <rect x="30" width="30" height="28" class="ch"/><text x="45" y="19" class="v">3</text>
+    <text x="100" y="19" class="s">k = 3</text>
+    <rect x="600" width="40" height="28" class="cur"/><text x="620" y="19" class="v">""</text>
+  </g>
+  <g transform="translate(0,106)">
+    <rect x="30" width="30" height="28" class="chn"/><text x="45" y="19" class="v">[</text>
+    <text x="100" y="19" class="s">push (cur, k), start fresh</text>
+    <rect x="360" width="80" height="28" class="st"/><text x="400" y="19" class="v">("", 3)</text>
+    <rect x="600" width="40" height="28" class="cur"/><text x="620" y="19" class="v">""</text>
+  </g>
+  <g transform="translate(0,142)">
+    <rect x="30" width="30" height="28" class="ch"/><text x="45" y="19" class="v">a</text>
+    <text x="100" y="19" class="s">letter: add to cur</text>
+    <rect x="360" width="80" height="28" class="st"/><text x="400" y="19" class="v">("", 3)</text>
+    <rect x="600" width="40" height="28" class="cur"/><text x="620" y="19" class="v">a</text>
+  </g>
+  <g transform="translate(0,178)">
+    <rect x="30" width="30" height="28" class="ch"/><text x="45" y="19" class="v">2</text>
+    <text x="100" y="19" class="s">k = 2</text>
+    <rect x="360" width="80" height="28" class="st"/><text x="400" y="19" class="v">("", 3)</text>
+    <rect x="600" width="40" height="28" class="cur"/><text x="620" y="19" class="v">a</text>
+  </g>
+  <g transform="translate(0,214)">
+    <rect x="30" width="30" height="28" class="chn"/><text x="45" y="19" class="v">[</text>
+    <text x="100" y="19" class="s">push (cur, k), start fresh</text>
+    <rect x="360" width="80" height="28" class="st"/><text x="400" y="19" class="v">("", 3)</text>
+    <rect x="444" width="80" height="28" class="st"/><text x="484" y="19" class="v">("a", 2)</text>
+    <rect x="600" width="40" height="28" class="cur"/><text x="620" y="19" class="v">""</text>
+  </g>
+  <g transform="translate(0,250)">
+    <rect x="30" width="30" height="28" class="ch"/><text x="45" y="19" class="v">c</text>
+    <text x="100" y="19" class="s">letter: add to cur</text>
+    <rect x="360" width="80" height="28" class="st"/><text x="400" y="19" class="v">("", 3)</text>
+    <rect x="444" width="80" height="28" class="st"/><text x="484" y="19" class="v">("a", 2)</text>
+    <rect x="600" width="40" height="28" class="cur"/><text x="620" y="19" class="v">c</text>
+  </g>
+  <g transform="translate(0,286)">
+    <rect x="30" width="30" height="28" class="chn"/><text x="45" y="19" class="v">]</text>
+    <text x="100" y="19" class="s">pop ("a", 2): cur = "a" + "c" x 2</text>
+    <rect x="360" width="80" height="28" class="st"/><text x="400" y="19" class="v">("", 3)</text>
+    <rect x="600" width="60" height="28" class="cur"/><text x="630" y="19" class="v">acc</text>
+  </g>
+  <g transform="translate(0,322)">
+    <rect x="30" width="30" height="28" class="chn"/><text x="45" y="19" class="v">]</text>
+    <text x="100" y="19" class="s">pop ("", 3): cur = "" + "acc" x 3</text>
+    <rect x="600" width="120" height="28" class="cur"/><text x="660" y="19" class="v">accaccacc</text>
+  </g>
+  <text x="380" y="372" text-anchor="middle" fill="#374151" font-size="13">"[" saves the outer work on the stack. "]" finishes the inner part and glues it back on.</text>
+</svg>

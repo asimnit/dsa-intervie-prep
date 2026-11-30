@@ -79,5 +79,5 @@
   <line x1="480" y1="348" x2="480" y2="329" stroke="#1d4ed8" stroke-width="2" marker-end="url(#m-blue)"/>
   <text x="480" y="365" text-anchor="middle" fill="#1d4ed8" font-size="13" font-weight="700">groupPrev</text>
   <line x1="580" y1="348" x2="580" y2="329" stroke="#c2410c" stroke-width="2" marker-end="url(#m-orange)"/>
-  <text x="580" y="365" text-anchor="middle" fill="#c2410c" font-size="13" font-weight="700">kth = null, stop</text>
+  <text x="580" y="365" text-anchor="middle" fill="#c2410c" font-size="13" font-weight="700">kth = nullptr, stop</text>
 </svg>

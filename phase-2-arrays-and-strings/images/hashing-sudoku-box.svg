@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="360" viewBox="0 0 760 360" font-family="Segoe UI, Arial, sans-serif" font-size="14">
+  <rect x="0" y="0" width="760" height="360" fill="#ffffff"/>
+  <text x="380" y="28" text-anchor="middle" fill="#111" font-size="16" font-weight="700">Valid Sudoku: every cell belongs to one row, one column and one 3 x 3 box</text>
+
+  <rect x="40" y="60" width="270" height="270" fill="#ffffff"/>
+  <rect x="220" y="150" width="90" height="90" fill="#dcfce7"/>
+  <rect x="40" y="180" width="270" height="30" fill="#dbeafe" fill-opacity="0.8"/>
+  <rect x="250" y="60" width="30" height="270" fill="#dbeafe" fill-opacity="0.8"/>
+  <rect x="250" y="180" width="30" height="30" fill="#ffedd5" stroke="#c2410c" stroke-width="2.5"/>
+  <text x="265" y="201" text-anchor="middle" fill="#111" font-weight="700">5</text>
+
+  <g stroke="#9ca3af" stroke-width="1">
+    <line x1="70" y1="60" x2="70" y2="330"/><line x1="100" y1="60" x2="100" y2="330"/>
+    <line x1="160" y1="60" x2="160" y2="330"/><line x1="190" y1="60" x2="190" y2="330"/>
+    <line x1="250" y1="60" x2="250" y2="330"/><line x1="280" y1="60" x2="280" y2="330"/>
+    <line x1="40" y1="90" x2="310" y2="90"/><line x1="40" y1="120" x2="310" y2="120"/>
+    <line x1="40" y1="180" x2="310" y2="180"/><line x1="40" y1="210" x2="310" y2="210"/>
+    <line x1="40" y1="270" x2="310" y2="270"/><line x1="40" y1="300" x2="310" y2="300"/>
+  </g>
+  <g stroke="#111" stroke-width="2.5">
+    <line x1="40" y1="60" x2="40" y2="330"/><line x1="130" y1="60" x2="130" y2="330"/>
+    <line x1="220" y1="60" x2="220" y2="330"/><line x1="310" y1="60" x2="310" y2="330"/>
+    <line x1="40" y1="60" x2="310" y2="60"/><line x1="40" y1="150" x2="310" y2="150"/>
+    <line x1="40" y1="240" x2="310" y2="240"/><line x1="40" y1="330" x2="310" y2="330"/>
+  </g>
+
+  <g fill="#7e22ce" font-size="11" font-weight="700">
+    <text x="45" y="73">box 0</text><text x="135" y="73">box 1</text><text x="225" y="73">box 2</text>
+    <text x="45" y="163">box 3</text><text x="135" y="163">box 4</text><text x="225" y="163">box 5</text>
+    <text x="45" y="253">box 6</text><text x="135" y="253">box 7</text><text x="225" y="253">box 8</text>
+  </g>
+
+  <g fill="#374151" font-size="11" text-anchor="middle">
+    <text x="55" y="54">0</text><text x="85" y="54">1</text><text x="115" y="54">2</text><text x="145" y="54">3</text><text x="175" y="54">4</text><text x="205" y="54">5</text><text x="235" y="54">6</text><text x="265" y="54">7</text><text x="295" y="54">8</text>
+  </g>
+  <g fill="#374151" font-size="11" text-anchor="end">
+    <text x="34" y="79">0</text><text x="34" y="109">1</text><text x="34" y="139">2</text><text x="34" y="169">3</text><text x="34" y="199">4</text><text x="34" y="229">5</text><text x="34" y="259">6</text><text x="34" y="289">7</text><text x="34" y="319">8</text>
+  </g>
+
+  <text x="350" y="80" text-anchor="start" fill="#111" font-weight="700">The 5 at row 4, column 7 must be unique in:</text>
+  <rect x="350" y="94" width="16" height="16" fill="#dbeafe" stroke="#1d4ed8" stroke-width="1.5"/>
+  <text x="374" y="107" text-anchor="start" fill="#374151">row 4 and column 7 (blue)</text>
+  <rect x="350" y="120" width="16" height="16" fill="#dcfce7" stroke="#15803d" stroke-width="1.5"/>
+  <text x="374" y="133" text-anchor="start" fill="#374151">box 5 (green)</text>
+
+  <text x="350" y="176" text-anchor="start" fill="#111" font-weight="700">Which box? Divide by 3:</text>
+  <text x="350" y="200" text-anchor="start" fill="#7e22ce" font-weight="700">box = (row / 3) * 3 + col / 3</text>
+  <text x="350" y="224" text-anchor="start" fill="#374151">= (4 / 3) * 3 + 7 / 3</text>
+  <text x="350" y="246" text-anchor="start" fill="#374151">= 1 * 3 + 2 = 5</text>
+
+  <text x="350" y="290" text-anchor="start" fill="#111" font-weight="700">Keep 27 "seen" sets: 9 rows, 9 columns, 9 boxes.</text>
+  <text x="350" y="312" text-anchor="start" fill="#374151">A digit already seen in any of its 3 sets: invalid.</text>
+</svg>

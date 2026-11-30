@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="300" viewBox="0 0 760 300" font-family="Segoe UI, Arial, sans-serif" font-size="14">
+  <defs>
+    <marker id="mg" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#4b5563"/></marker>
+  </defs>
+  <style>
+    .b { fill: #dbeafe; stroke: #1d4ed8; stroke-width: 2; }
+    .o { fill: #ffedd5; stroke: #c2410c; stroke-width: 2; }
+    .d { fill: #f9fafb; stroke: #4b5563; stroke-width: 2; }
+    .v { fill: #111; font-weight: 700; font-size: 15px; text-anchor: middle; }
+    .lab { fill: #111; font-weight: 700; font-size: 14px; }
+    .ar { stroke: #4b5563; stroke-width: 2; }
+  </style>
+  <rect x="0" y="0" width="760" height="300" fill="#ffffff"/>
+  <text x="380" y="28" text-anchor="middle" fill="#111" font-size="16" font-weight="700">Merge Two Sorted Lists: always attach the smaller head to the tail</text>
+
+  <text x="20" y="75" class="lab">list1</text>
+  <circle cx="130" cy="70" r="20" class="b"/><text x="130" y="75" class="v">1</text>
+  <circle cx="210" cy="70" r="20" class="b"/><text x="210" y="75" class="v">2</text>
+  <circle cx="290" cy="70" r="20" class="b"/><text x="290" y="75" class="v">4</text>
+  <line x1="150" y1="70" x2="188" y2="70" class="ar" marker-end="url(#mg)"/>
+  <line x1="230" y1="70" x2="268" y2="70" class="ar" marker-end="url(#mg)"/>
+
+  <text x="20" y="135" class="lab">list2</text>
+  <circle cx="130" cy="130" r="20" class="o"/><text x="130" y="135" class="v">1</text>
+  <circle cx="210" cy="130" r="20" class="o"/><text x="210" y="135" class="v">3</text>
+  <circle cx="290" cy="130" r="20" class="o"/><text x="290" y="135" class="v">4</text>
+  <line x1="150" y1="130" x2="188" y2="130" class="ar" marker-end="url(#mg)"/>
+  <line x1="230" y1="130" x2="268" y2="130" class="ar" marker-end="url(#mg)"/>
+
+  <text x="380" y="80" fill="#374151" font-size="13">Compare the two heads. Attach the smaller one</text>
+  <text x="380" y="98" fill="#374151" font-size="13">after tail, then move that list forward one node.</text>
+  <text x="380" y="116" fill="#374151" font-size="13">On a tie, take list1 first. When one list runs out,</text>
+  <text x="380" y="134" fill="#374151" font-size="13">attach the rest of the other in one step.</text>
+
+  <text x="20" y="215" class="lab">result</text>
+  <rect x="90" y="192" width="44" height="40" rx="6" class="d"/><text x="112" y="217" class="v">D</text>
+  <circle cx="190" cy="212" r="20" class="b"/><text x="190" y="217" class="v">1</text>
+  <circle cx="270" cy="212" r="20" class="o"/><text x="270" y="217" class="v">1</text>
+  <circle cx="350" cy="212" r="20" class="b"/><text x="350" y="217" class="v">2</text>
+  <circle cx="430" cy="212" r="20" class="o"/><text x="430" y="217" class="v">3</text>
+  <circle cx="510" cy="212" r="20" class="b"/><text x="510" y="217" class="v">4</text>
+  <circle cx="590" cy="212" r="20" class="o"/><text x="590" y="217" class="v">4</text>
+  <line x1="134" y1="212" x2="168" y2="212" class="ar" marker-end="url(#mg)"/>
+  <line x1="210" y1="212" x2="248" y2="212" class="ar" marker-end="url(#mg)"/>
+  <line x1="290" y1="212" x2="328" y2="212" class="ar" marker-end="url(#mg)"/>
+  <line x1="370" y1="212" x2="408" y2="212" class="ar" marker-end="url(#mg)"/>
+  <line x1="450" y1="212" x2="488" y2="212" class="ar" marker-end="url(#mg)"/>
+  <line x1="530" y1="212" x2="568" y2="212" class="ar" marker-end="url(#mg)"/>
+  <text x="112" y="252" text-anchor="middle" fill="#374151" font-size="12">dummy</text>
+  <text x="590" y="252" text-anchor="middle" fill="#c2410c" font-size="12" font-weight="700">tail</text>
+
+  <text x="380" y="286" text-anchor="middle" fill="#111" font-size="13" font-weight="700">Blue nodes came from list1, orange from list2. Return dummy-&gt;next (skip D).</text>
+</svg>

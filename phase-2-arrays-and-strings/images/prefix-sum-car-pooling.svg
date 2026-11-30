@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="345" viewBox="0 0 760 345" font-family="Segoe UI, Arial, sans-serif" font-size="14">
+  <defs>
+    <marker id="ar" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#4b5563"/></marker>
+  </defs>
+  <style>
+    .o { fill: #ffffff; stroke: #4b5563; stroke-width: 1.5; }
+    .w { fill: #dbeafe; stroke: #1d4ed8; stroke-width: 1.5; }
+    .k { fill: #dcfce7; stroke: #15803d; stroke-width: 1.5; }
+    .r { fill: #fecaca; stroke: #b91c1c; stroke-width: 1.5; }
+    .c { fill: #111; font-weight: 700; font-size: 15px; text-anchor: middle; }
+    .lab { fill: #374151; font-size: 13px; text-anchor: end; }
+    .labb { fill: #111; font-size: 13px; font-weight: 700; text-anchor: end; }
+    .i { fill: #374151; font-size: 12px; text-anchor: middle; }
+    .bt { fill: #111; font-size: 13px; text-anchor: middle; }
+  </style>
+  <rect x="0" y="0" width="760" height="345" fill="#ffffff"/>
+  <text x="380" y="26" text-anchor="middle" fill="#111" font-size="16" font-weight="700">Car Pooling: trips = [[2,1,5],[3,3,7]], capacity = 4</text>
+  <text x="380" y="48" text-anchor="middle" fill="#374151" font-size="13">+people at the pick-up point, -people at the drop-off point, then a running sum</text>
+
+  <text x="155" y="74" class="lab">position</text>
+  <text x="200" y="74" class="i">0</text><text x="260" y="74" class="i">1</text><text x="320" y="74" class="i">2</text><text x="380" y="74" class="i">3</text>
+  <text x="440" y="74" class="i">4</text><text x="500" y="74" class="i">5</text><text x="560" y="74" class="i">6</text><text x="620" y="74" class="i">7</text>
+
+  <text x="155" y="100" class="lab">2 people, 1 -&gt; 5</text>
+  <rect x="230" y="82" width="240" height="26" rx="4" fill="#ffedd5" stroke="#c2410c" stroke-width="1.5"/>
+  <text x="350" y="100" class="bt">2 in the car</text>
+
+  <text x="155" y="134" class="lab">3 people, 3 -&gt; 7</text>
+  <rect x="350" y="116" width="240" height="26" rx="4" fill="#f3e8ff" stroke="#7e22ce" stroke-width="1.5"/>
+  <text x="470" y="134" class="bt">3 in the car</text>
+
+  <text x="155" y="185" class="labb">diff</text>
+  <rect x="170" y="160" width="60" height="40" class="o"/><text x="200" y="186" class="c">0</text>
+  <rect x="230" y="160" width="60" height="40" class="k"/><text x="260" y="186" class="c">+2</text>
+  <rect x="290" y="160" width="60" height="40" class="o"/><text x="320" y="186" class="c">0</text>
+  <rect x="350" y="160" width="60" height="40" class="k"/><text x="380" y="186" class="c">+3</text>
+  <rect x="410" y="160" width="60" height="40" class="o"/><text x="440" y="186" class="c">0</text>
+  <rect x="470" y="160" width="60" height="40" class="r"/><text x="500" y="186" class="c">-2</text>
+  <rect x="530" y="160" width="60" height="40" class="o"/><text x="560" y="186" class="c">0</text>
+  <rect x="590" y="160" width="60" height="40" class="r"/><text x="620" y="186" class="c">-3</text>
+
+  <line x1="380" y1="206" x2="380" y2="230" stroke="#4b5563" stroke-width="2" marker-end="url(#ar)"/>
+  <text x="392" y="223" fill="#374151" font-size="13">running sum, left to right</text>
+
+  <text x="155" y="261" class="labb">people in car</text>
+  <rect x="170" y="236" width="60" height="40" class="w"/><text x="200" y="262" class="c">0</text>
+  <rect x="230" y="236" width="60" height="40" class="w"/><text x="260" y="262" class="c">2</text>
+  <rect x="290" y="236" width="60" height="40" class="w"/><text x="320" y="262" class="c">2</text>
+  <rect x="350" y="236" width="60" height="40" class="r"/><text x="380" y="262" class="c">5</text>
+  <rect x="410" y="236" width="60" height="40" class="r"/><text x="440" y="262" class="c">5</text>
+  <rect x="470" y="236" width="60" height="40" class="w"/><text x="500" y="262" class="c">3</text>
+  <rect x="530" y="236" width="60" height="40" class="w"/><text x="560" y="262" class="c">3</text>
+  <rect x="590" y="236" width="60" height="40" class="w"/><text x="620" y="262" class="c">0</text>
+  <text x="664" y="261" fill="#b91c1c" font-size="13" font-weight="700">limit 4</text>
+
+  <text x="380" y="306" text-anchor="middle" fill="#111" font-weight="700">Positions 3 and 4 hold 5 people, more than 4: return false.</text>
+  <text x="380" y="328" text-anchor="middle" fill="#374151" font-size="13">The -2 goes at position 5, not 6: those 2 people are already out of the car at 5.</text>
+</svg>

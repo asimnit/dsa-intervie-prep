@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="380" viewBox="0 0 760 380" font-family="Segoe UI, Arial, sans-serif" font-size="14">
+  <defs>
+    <marker id="mg" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#4b5563"/></marker>
+  </defs>
+  <style>
+    .b { fill: #dbeafe; stroke: #1d4ed8; stroke-width: 2; }
+    .o { fill: #ffedd5; stroke: #c2410c; stroke-width: 2; }
+    .v { fill: #111; font-weight: 700; font-size: 15px; text-anchor: middle; }
+    .lab { fill: #111; font-weight: 700; font-size: 14px; }
+    .s { fill: #374151; font-size: 13px; }
+    .ar { stroke: #4b5563; stroke-width: 2; }
+    .p { fill: #7e22ce; font-weight: 700; font-size: 12px; text-anchor: middle; }
+  </style>
+  <rect x="0" y="0" width="760" height="380" fill="#ffffff"/>
+  <text x="380" y="28" text-anchor="middle" fill="#111" font-size="16" font-weight="700">Reorder List: 1 2 3 4 5 becomes 1 5 2 4 3 in three steps</text>
+
+  <text x="20" y="80" class="lab">1. find the</text>
+  <text x="20" y="98" class="lab">middle</text>
+  <circle cx="190" cy="82" r="20" class="b"/><text x="190" y="87" class="v">1</text>
+  <circle cx="270" cy="82" r="20" class="b"/><text x="270" y="87" class="v">2</text>
+  <circle cx="350" cy="82" r="20" class="b"/><text x="350" y="87" class="v">3</text>
+  <circle cx="430" cy="82" r="20" class="o"/><text x="430" y="87" class="v">4</text>
+  <circle cx="510" cy="82" r="20" class="o"/><text x="510" y="87" class="v">5</text>
+  <line x1="210" y1="82" x2="248" y2="82" class="ar" marker-end="url(#mg)"/>
+  <line x1="290" y1="82" x2="328" y2="82" class="ar" marker-end="url(#mg)"/>
+  <line x1="370" y1="82" x2="408" y2="82" class="ar" marker-end="url(#mg)"/>
+  <line x1="450" y1="82" x2="488" y2="82" class="ar" marker-end="url(#mg)"/>
+  <text x="350" y="122" class="p">slow stops here</text>
+  <text x="560" y="78" class="s">slow 1 step, fast 2 steps.</text>
+  <text x="560" y="96" class="s">fast hits the end: slow is</text>
+  <text x="560" y="114" class="s">the middle. Cut after it.</text>
+
+  <text x="20" y="180" class="lab">2. reverse the</text>
+  <text x="20" y="198" class="lab">second half</text>
+  <circle cx="190" cy="182" r="20" class="b"/><text x="190" y="187" class="v">1</text>
+  <circle cx="270" cy="182" r="20" class="b"/><text x="270" y="187" class="v">2</text>
+  <circle cx="350" cy="182" r="20" class="b"/><text x="350" y="187" class="v">3</text>
+  <line x1="210" y1="182" x2="248" y2="182" class="ar" marker-end="url(#mg)"/>
+  <line x1="290" y1="182" x2="328" y2="182" class="ar" marker-end="url(#mg)"/>
+  <circle cx="430" cy="182" r="20" class="o"/><text x="430" y="187" class="v">5</text>
+  <circle cx="510" cy="182" r="20" class="o"/><text x="510" y="187" class="v">4</text>
+  <line x1="450" y1="182" x2="488" y2="182" class="ar" marker-end="url(#mg)"/>
+  <text x="560" y="178" class="s">first half: 1 2 3</text>
+  <text x="560" y="196" class="s">second half reversed: 5 4</text>
+
+  <text x="20" y="280" class="lab">3. weave them</text>
+  <text x="20" y="298" class="lab">together</text>
+  <circle cx="190" cy="282" r="20" class="b"/><text x="190" y="287" class="v">1</text>
+  <circle cx="270" cy="282" r="20" class="o"/><text x="270" y="287" class="v">5</text>
+  <circle cx="350" cy="282" r="20" class="b"/><text x="350" y="287" class="v">2</text>
+  <circle cx="430" cy="282" r="20" class="o"/><text x="430" y="287" class="v">4</text>
+  <circle cx="510" cy="282" r="20" class="b"/><text x="510" y="287" class="v">3</text>
+  <line x1="210" y1="282" x2="248" y2="282" class="ar" marker-end="url(#mg)"/>
+  <line x1="290" y1="282" x2="328" y2="282" class="ar" marker-end="url(#mg)"/>
+  <line x1="370" y1="282" x2="408" y2="282" class="ar" marker-end="url(#mg)"/>
+  <line x1="450" y1="282" x2="488" y2="282" class="ar" marker-end="url(#mg)"/>
+  <text x="560" y="278" class="s">take one from each half,</text>
+  <text x="560" y="296" class="s">alternating: 1 5 2 4 3</text>
+
+  <text x="380" y="356" text-anchor="middle" fill="#111" font-size="13" font-weight="700">Three tools you already know: fast / slow, reversal, and pointer re-linking. O(n) time, O(1) space.</text>
+</svg>

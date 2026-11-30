@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="360" viewBox="0 0 760 360" font-family="Segoe UI, Arial, sans-serif" font-size="14">
+  <style>
+    .l { fill: #dbeafe; stroke: #1d4ed8; stroke-width: 1.5; }
+    .r { fill: #ffedd5; stroke: #c2410c; stroke-width: 1.5; }
+    .v { fill: #111; font-weight: 700; font-size: 14px; text-anchor: middle; }
+    .lab { fill: #374151; font-size: 14px; font-weight: 700; text-anchor: end; }
+  </style>
+  <rect x="0" y="0" width="760" height="360" fill="#ffffff"/>
+  <text x="380" y="28" text-anchor="middle" fill="#111" font-size="16" font-weight="700">Median of two sorted arrays: cut both so the left side holds 6 of 11</text>
+
+  <text x="20" y="62" fill="#111" font-weight="700">step 1</text>
+  <text x="115" y="94" class="lab">A</text>
+  <rect x="130" y="70" width="44" height="36" class="l"/><text x="152" y="94" class="v">1</text>
+  <rect x="174" y="70" width="44" height="36" class="l"/><text x="196" y="94" class="v">3</text>
+  <rect x="218" y="70" width="44" height="36" class="r"/><text x="240" y="94" class="v">8</text>
+  <rect x="262" y="70" width="44" height="36" class="r"/><text x="284" y="94" class="v">9</text>
+  <rect x="306" y="70" width="44" height="36" class="r"/><text x="328" y="94" class="v">15</text>
+  <line x1="218" y1="62" x2="218" y2="114" stroke="#b91c1c" stroke-width="3"/>
+  <text x="115" y="140" class="lab">B</text>
+  <rect x="130" y="116" width="44" height="36" class="l"/><text x="152" y="140" class="v">7</text>
+  <rect x="174" y="116" width="44" height="36" class="l"/><text x="196" y="140" class="v">11</text>
+  <rect x="218" y="116" width="44" height="36" class="l"/><text x="240" y="140" class="v">18</text>
+  <rect x="262" y="116" width="44" height="36" class="l"/><text x="284" y="140" class="v">19</text>
+  <rect x="306" y="116" width="44" height="36" class="r"/><text x="328" y="140" class="v">21</text>
+  <rect x="350" y="116" width="44" height="36" class="r"/><text x="372" y="140" class="v">25</text>
+  <line x1="306" y1="110" x2="306" y2="160" stroke="#b91c1c" stroke-width="3"/>
+  <text x="430" y="84" fill="#111" font-weight="700">2 from A + 4 from B = 6 on the left</text>
+  <text x="430" y="108" fill="#b91c1c" font-weight="700">B's left side has 19 &gt; 8 on A's right</text>
+  <text x="430" y="130" fill="#374151" font-size="13">not sorted across the cut: take more from A,</text>
+  <text x="430" y="148" fill="#374151" font-size="13">so move A's cut to the right</text>
+
+  <line x1="20" y1="180" x2="740" y2="180" stroke="#9ca3af" stroke-width="1" stroke-dasharray="6 4"/>
+
+  <text x="20" y="206" fill="#111" font-weight="700">step 2</text>
+  <text x="115" y="238" class="lab">A</text>
+  <rect x="130" y="214" width="44" height="36" class="l"/><text x="152" y="238" class="v">1</text>
+  <rect x="174" y="214" width="44" height="36" class="l"/><text x="196" y="238" class="v">3</text>
+  <rect x="218" y="214" width="44" height="36" class="l"/><text x="240" y="238" class="v">8</text>
+  <rect x="262" y="214" width="44" height="36" class="l"/><text x="284" y="238" class="v">9</text>
+  <rect x="306" y="214" width="44" height="36" class="r"/><text x="328" y="238" class="v">15</text>
+  <line x1="306" y1="206" x2="306" y2="258" stroke="#15803d" stroke-width="3"/>
+  <text x="115" y="284" class="lab">B</text>
+  <rect x="130" y="260" width="44" height="36" class="l"/><text x="152" y="284" class="v">7</text>
+  <rect x="174" y="260" width="44" height="36" class="l"/><text x="196" y="284" class="v">11</text>
+  <rect x="218" y="260" width="44" height="36" class="r"/><text x="240" y="284" class="v">18</text>
+  <rect x="262" y="260" width="44" height="36" class="r"/><text x="284" y="284" class="v">19</text>
+  <rect x="306" y="260" width="44" height="36" class="r"/><text x="328" y="284" class="v">21</text>
+  <rect x="350" y="260" width="44" height="36" class="r"/><text x="372" y="284" class="v">25</text>
+  <line x1="218" y1="254" x2="218" y2="304" stroke="#15803d" stroke-width="3"/>
+  <text x="430" y="228" fill="#111" font-weight="700">4 from A + 2 from B = 6 on the left</text>
+  <text x="430" y="252" fill="#15803d" font-weight="700">9 &lt;= 18 and 11 &lt;= 15: valid cut</text>
+  <text x="430" y="274" fill="#374151" font-size="13">odd total, so the median is the</text>
+  <text x="430" y="292" fill="#374151" font-size="13">largest on the left: max(9, 11) = 11</text>
+
+  <rect x="130" y="322" width="16" height="16" class="l"/>
+  <text x="152" y="335" fill="#374151" font-size="13">left side (6 numbers)</text>
+  <rect x="320" y="322" width="16" height="16" class="r"/>
+  <text x="342" y="335" fill="#374151" font-size="13">right side</text>
+  <text x="430" y="335" fill="#374151" font-size="13">valid: every left number &lt;= every right one</text>
+</svg>

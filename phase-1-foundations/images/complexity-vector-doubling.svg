@@ -1,0 +1,84 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="470" viewBox="0 0 760 470" font-family="Segoe UI, Arial, sans-serif" font-size="14">
+  <rect x="0" y="0" width="760" height="470" fill="#ffffff"/>
+  <text x="380" y="28" text-anchor="middle" fill="#111" font-size="16" font-weight="700">vector push_back: 9 pushes with a doubling capacity</text>
+
+  <rect x="170" y="44" width="14" height="14" fill="#ffedd5" stroke="#c2410c" stroke-width="1.5"/>
+  <text x="190" y="56" text-anchor="start" fill="#374151" font-size="13">copied during a resize</text>
+  <rect x="380" y="44" width="14" height="14" fill="#dbeafe" stroke="#1d4ed8" stroke-width="1.5"/>
+  <text x="400" y="56" text-anchor="start" fill="#374151" font-size="13">written by push_back</text>
+  <rect x="570" y="44" width="14" height="14" fill="#ffffff" stroke="#9ca3af" stroke-width="1.5" stroke-dasharray="4 3"/>
+  <text x="590" y="56" text-anchor="start" fill="#374151" font-size="13">empty reserved slot</text>
+
+  <text x="20" y="94" text-anchor="start" fill="#111" font-weight="700">capacity 1</text>
+  <text x="20" y="112" text-anchor="start" fill="#374151" font-size="13">push 1: no copy</text>
+  <rect x="170" y="80" width="34" height="36" fill="#dbeafe" stroke="#1d4ed8" stroke-width="1.5"/>
+  <text x="187" y="103" text-anchor="middle" fill="#111" font-weight="700">1</text>
+
+  <text x="20" y="162" text-anchor="start" fill="#111" font-weight="700">capacity 2</text>
+  <text x="20" y="180" text-anchor="start" fill="#374151" font-size="13">push 2: copy 1</text>
+  <rect x="170" y="148" width="34" height="36" fill="#ffedd5" stroke="#c2410c" stroke-width="1.5"/>
+  <text x="187" y="171" text-anchor="middle" fill="#111" font-weight="700">1</text>
+  <rect x="204" y="148" width="34" height="36" fill="#dbeafe" stroke="#1d4ed8" stroke-width="1.5"/>
+  <text x="221" y="171" text-anchor="middle" fill="#111" font-weight="700">2</text>
+
+  <text x="20" y="230" text-anchor="start" fill="#111" font-weight="700">capacity 4</text>
+  <text x="20" y="248" text-anchor="start" fill="#374151" font-size="13">push 3: copy 2</text>
+  <rect x="170" y="216" width="34" height="36" fill="#ffedd5" stroke="#c2410c" stroke-width="1.5"/>
+  <text x="187" y="239" text-anchor="middle" fill="#111" font-weight="700">1</text>
+  <rect x="204" y="216" width="34" height="36" fill="#ffedd5" stroke="#c2410c" stroke-width="1.5"/>
+  <text x="221" y="239" text-anchor="middle" fill="#111" font-weight="700">2</text>
+  <rect x="238" y="216" width="34" height="36" fill="#dbeafe" stroke="#1d4ed8" stroke-width="1.5"/>
+  <text x="255" y="239" text-anchor="middle" fill="#111" font-weight="700">3</text>
+  <rect x="272" y="216" width="34" height="36" fill="#dbeafe" stroke="#1d4ed8" stroke-width="1.5"/>
+  <text x="289" y="239" text-anchor="middle" fill="#111" font-weight="700">4</text>
+
+  <text x="20" y="298" text-anchor="start" fill="#111" font-weight="700">capacity 8</text>
+  <text x="20" y="316" text-anchor="start" fill="#374151" font-size="13">push 5: copy 4</text>
+  <rect x="170" y="284" width="34" height="36" fill="#ffedd5" stroke="#c2410c" stroke-width="1.5"/>
+  <text x="187" y="307" text-anchor="middle" fill="#111" font-weight="700">1</text>
+  <rect x="204" y="284" width="34" height="36" fill="#ffedd5" stroke="#c2410c" stroke-width="1.5"/>
+  <text x="221" y="307" text-anchor="middle" fill="#111" font-weight="700">2</text>
+  <rect x="238" y="284" width="34" height="36" fill="#ffedd5" stroke="#c2410c" stroke-width="1.5"/>
+  <text x="255" y="307" text-anchor="middle" fill="#111" font-weight="700">3</text>
+  <rect x="272" y="284" width="34" height="36" fill="#ffedd5" stroke="#c2410c" stroke-width="1.5"/>
+  <text x="289" y="307" text-anchor="middle" fill="#111" font-weight="700">4</text>
+  <rect x="306" y="284" width="34" height="36" fill="#dbeafe" stroke="#1d4ed8" stroke-width="1.5"/>
+  <text x="323" y="307" text-anchor="middle" fill="#111" font-weight="700">5</text>
+  <rect x="340" y="284" width="34" height="36" fill="#dbeafe" stroke="#1d4ed8" stroke-width="1.5"/>
+  <text x="357" y="307" text-anchor="middle" fill="#111" font-weight="700">6</text>
+  <rect x="374" y="284" width="34" height="36" fill="#dbeafe" stroke="#1d4ed8" stroke-width="1.5"/>
+  <text x="391" y="307" text-anchor="middle" fill="#111" font-weight="700">7</text>
+  <rect x="408" y="284" width="34" height="36" fill="#dbeafe" stroke="#1d4ed8" stroke-width="1.5"/>
+  <text x="425" y="307" text-anchor="middle" fill="#111" font-weight="700">8</text>
+
+  <text x="20" y="366" text-anchor="start" fill="#111" font-weight="700">capacity 16</text>
+  <text x="20" y="384" text-anchor="start" fill="#374151" font-size="13">push 9: copy 8</text>
+  <rect x="170" y="352" width="34" height="36" fill="#ffedd5" stroke="#c2410c" stroke-width="1.5"/>
+  <text x="187" y="375" text-anchor="middle" fill="#111" font-weight="700">1</text>
+  <rect x="204" y="352" width="34" height="36" fill="#ffedd5" stroke="#c2410c" stroke-width="1.5"/>
+  <text x="221" y="375" text-anchor="middle" fill="#111" font-weight="700">2</text>
+  <rect x="238" y="352" width="34" height="36" fill="#ffedd5" stroke="#c2410c" stroke-width="1.5"/>
+  <text x="255" y="375" text-anchor="middle" fill="#111" font-weight="700">3</text>
+  <rect x="272" y="352" width="34" height="36" fill="#ffedd5" stroke="#c2410c" stroke-width="1.5"/>
+  <text x="289" y="375" text-anchor="middle" fill="#111" font-weight="700">4</text>
+  <rect x="306" y="352" width="34" height="36" fill="#ffedd5" stroke="#c2410c" stroke-width="1.5"/>
+  <text x="323" y="375" text-anchor="middle" fill="#111" font-weight="700">5</text>
+  <rect x="340" y="352" width="34" height="36" fill="#ffedd5" stroke="#c2410c" stroke-width="1.5"/>
+  <text x="357" y="375" text-anchor="middle" fill="#111" font-weight="700">6</text>
+  <rect x="374" y="352" width="34" height="36" fill="#ffedd5" stroke="#c2410c" stroke-width="1.5"/>
+  <text x="391" y="375" text-anchor="middle" fill="#111" font-weight="700">7</text>
+  <rect x="408" y="352" width="34" height="36" fill="#ffedd5" stroke="#c2410c" stroke-width="1.5"/>
+  <text x="425" y="375" text-anchor="middle" fill="#111" font-weight="700">8</text>
+  <rect x="442" y="352" width="34" height="36" fill="#dbeafe" stroke="#1d4ed8" stroke-width="1.5"/>
+  <text x="459" y="375" text-anchor="middle" fill="#111" font-weight="700">9</text>
+  <rect x="476" y="352" width="34" height="36" fill="#ffffff" stroke="#9ca3af" stroke-width="1.5" stroke-dasharray="4 3"/>
+  <rect x="510" y="352" width="34" height="36" fill="#ffffff" stroke="#9ca3af" stroke-width="1.5" stroke-dasharray="4 3"/>
+  <rect x="544" y="352" width="34" height="36" fill="#ffffff" stroke="#9ca3af" stroke-width="1.5" stroke-dasharray="4 3"/>
+  <rect x="578" y="352" width="34" height="36" fill="#ffffff" stroke="#9ca3af" stroke-width="1.5" stroke-dasharray="4 3"/>
+  <rect x="612" y="352" width="34" height="36" fill="#ffffff" stroke="#9ca3af" stroke-width="1.5" stroke-dasharray="4 3"/>
+  <rect x="646" y="352" width="34" height="36" fill="#ffffff" stroke="#9ca3af" stroke-width="1.5" stroke-dasharray="4 3"/>
+  <rect x="680" y="352" width="34" height="36" fill="#ffffff" stroke="#9ca3af" stroke-width="1.5" stroke-dasharray="4 3"/>
+
+  <text x="380" y="424" text-anchor="middle" fill="#111" font-weight="700">9 pushes: 9 writes + (1 + 2 + 4 + 8) = 15 copies = 24 operations</text>
+  <text x="380" y="448" text-anchor="middle" fill="#374151">The copies form 1 + 2 + 4 + ... which is less than 2n, so each push is O(1) amortized.</text>
+</svg>

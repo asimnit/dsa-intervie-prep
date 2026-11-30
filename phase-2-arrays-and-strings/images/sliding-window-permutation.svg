@@ -1,0 +1,83 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="300" viewBox="0 0 760 300" font-family="Segoe UI, Arial, sans-serif" font-size="14">
+  <rect x="0" y="0" width="760" height="300" fill="#ffffff"/>
+  <text x="380" y="28" text-anchor="middle" fill="#111" font-size="16" font-weight="700">Permutation in String: s1 = "ab", s2 = "eidbaooo"</text>
+  <text x="380" y="52" text-anchor="middle" fill="#374151" font-size="13">Need: a = 1, b = 1. Slide a window of size 2 over s2 and compare letter counts.</text>
+
+  <text x="20" y="92" text-anchor="start" fill="#374151">window 1</text>
+  <rect x="110" y="70" width="44" height="36" fill="#dbeafe" stroke="#1d4ed8" stroke-width="1.5"/>
+  <text x="132" y="94" text-anchor="middle" fill="#111" font-size="16" font-weight="700">e</text>
+  <rect x="154" y="70" width="44" height="36" fill="#dbeafe" stroke="#1d4ed8" stroke-width="1.5"/>
+  <text x="176" y="94" text-anchor="middle" fill="#111" font-size="16" font-weight="700">i</text>
+  <rect x="198" y="70" width="44" height="36" fill="#ffffff" stroke="#4b5563" stroke-width="1.5"/>
+  <text x="220" y="94" text-anchor="middle" fill="#111" font-size="16" font-weight="700">d</text>
+  <rect x="242" y="70" width="44" height="36" fill="#ffffff" stroke="#4b5563" stroke-width="1.5"/>
+  <text x="264" y="94" text-anchor="middle" fill="#111" font-size="16" font-weight="700">b</text>
+  <rect x="286" y="70" width="44" height="36" fill="#ffffff" stroke="#4b5563" stroke-width="1.5"/>
+  <text x="308" y="94" text-anchor="middle" fill="#111" font-size="16" font-weight="700">a</text>
+  <rect x="330" y="70" width="44" height="36" fill="#ffffff" stroke="#4b5563" stroke-width="1.5"/>
+  <text x="352" y="94" text-anchor="middle" fill="#111" font-size="16" font-weight="700">o</text>
+  <rect x="374" y="70" width="44" height="36" fill="#ffffff" stroke="#4b5563" stroke-width="1.5"/>
+  <text x="396" y="94" text-anchor="middle" fill="#111" font-size="16" font-weight="700">o</text>
+  <rect x="418" y="70" width="44" height="36" fill="#ffffff" stroke="#4b5563" stroke-width="1.5"/>
+  <text x="440" y="94" text-anchor="middle" fill="#111" font-size="16" font-weight="700">o</text>
+  <text x="485" y="93" text-anchor="start" fill="#374151">e = 1, i = 1: no match</text>
+
+  <text x="20" y="142" text-anchor="start" fill="#374151">window 2</text>
+  <rect x="110" y="120" width="44" height="36" fill="#f9fafb" stroke="#9ca3af" stroke-width="1.5"/>
+  <text x="132" y="144" text-anchor="middle" fill="#9ca3af" font-size="16" font-weight="700">e</text>
+  <rect x="154" y="120" width="44" height="36" fill="#dbeafe" stroke="#1d4ed8" stroke-width="1.5"/>
+  <text x="176" y="144" text-anchor="middle" fill="#111" font-size="16" font-weight="700">i</text>
+  <rect x="198" y="120" width="44" height="36" fill="#dbeafe" stroke="#1d4ed8" stroke-width="1.5"/>
+  <text x="220" y="144" text-anchor="middle" fill="#111" font-size="16" font-weight="700">d</text>
+  <rect x="242" y="120" width="44" height="36" fill="#ffffff" stroke="#4b5563" stroke-width="1.5"/>
+  <text x="264" y="144" text-anchor="middle" fill="#111" font-size="16" font-weight="700">b</text>
+  <rect x="286" y="120" width="44" height="36" fill="#ffffff" stroke="#4b5563" stroke-width="1.5"/>
+  <text x="308" y="144" text-anchor="middle" fill="#111" font-size="16" font-weight="700">a</text>
+  <rect x="330" y="120" width="44" height="36" fill="#ffffff" stroke="#4b5563" stroke-width="1.5"/>
+  <text x="352" y="144" text-anchor="middle" fill="#111" font-size="16" font-weight="700">o</text>
+  <rect x="374" y="120" width="44" height="36" fill="#ffffff" stroke="#4b5563" stroke-width="1.5"/>
+  <text x="396" y="144" text-anchor="middle" fill="#111" font-size="16" font-weight="700">o</text>
+  <rect x="418" y="120" width="44" height="36" fill="#ffffff" stroke="#4b5563" stroke-width="1.5"/>
+  <text x="440" y="144" text-anchor="middle" fill="#111" font-size="16" font-weight="700">o</text>
+  <text x="485" y="143" text-anchor="start" fill="#374151">remove e, add d: no match</text>
+
+  <text x="20" y="192" text-anchor="start" fill="#374151">window 3</text>
+  <rect x="110" y="170" width="44" height="36" fill="#f9fafb" stroke="#9ca3af" stroke-width="1.5"/>
+  <text x="132" y="194" text-anchor="middle" fill="#9ca3af" font-size="16" font-weight="700">e</text>
+  <rect x="154" y="170" width="44" height="36" fill="#f9fafb" stroke="#9ca3af" stroke-width="1.5"/>
+  <text x="176" y="194" text-anchor="middle" fill="#9ca3af" font-size="16" font-weight="700">i</text>
+  <rect x="198" y="170" width="44" height="36" fill="#dbeafe" stroke="#1d4ed8" stroke-width="1.5"/>
+  <text x="220" y="194" text-anchor="middle" fill="#111" font-size="16" font-weight="700">d</text>
+  <rect x="242" y="170" width="44" height="36" fill="#dbeafe" stroke="#1d4ed8" stroke-width="1.5"/>
+  <text x="264" y="194" text-anchor="middle" fill="#111" font-size="16" font-weight="700">b</text>
+  <rect x="286" y="170" width="44" height="36" fill="#ffffff" stroke="#4b5563" stroke-width="1.5"/>
+  <text x="308" y="194" text-anchor="middle" fill="#111" font-size="16" font-weight="700">a</text>
+  <rect x="330" y="170" width="44" height="36" fill="#ffffff" stroke="#4b5563" stroke-width="1.5"/>
+  <text x="352" y="194" text-anchor="middle" fill="#111" font-size="16" font-weight="700">o</text>
+  <rect x="374" y="170" width="44" height="36" fill="#ffffff" stroke="#4b5563" stroke-width="1.5"/>
+  <text x="396" y="194" text-anchor="middle" fill="#111" font-size="16" font-weight="700">o</text>
+  <rect x="418" y="170" width="44" height="36" fill="#ffffff" stroke="#4b5563" stroke-width="1.5"/>
+  <text x="440" y="194" text-anchor="middle" fill="#111" font-size="16" font-weight="700">o</text>
+  <text x="485" y="193" text-anchor="start" fill="#374151">remove i, add b: no match</text>
+
+  <text x="20" y="242" text-anchor="start" fill="#374151">window 4</text>
+  <rect x="110" y="220" width="44" height="36" fill="#f9fafb" stroke="#9ca3af" stroke-width="1.5"/>
+  <text x="132" y="244" text-anchor="middle" fill="#9ca3af" font-size="16" font-weight="700">e</text>
+  <rect x="154" y="220" width="44" height="36" fill="#f9fafb" stroke="#9ca3af" stroke-width="1.5"/>
+  <text x="176" y="244" text-anchor="middle" fill="#9ca3af" font-size="16" font-weight="700">i</text>
+  <rect x="198" y="220" width="44" height="36" fill="#f9fafb" stroke="#9ca3af" stroke-width="1.5"/>
+  <text x="220" y="244" text-anchor="middle" fill="#9ca3af" font-size="16" font-weight="700">d</text>
+  <rect x="242" y="220" width="44" height="36" fill="#dcfce7" stroke="#15803d" stroke-width="1.5"/>
+  <text x="264" y="244" text-anchor="middle" fill="#111" font-size="16" font-weight="700">b</text>
+  <rect x="286" y="220" width="44" height="36" fill="#dcfce7" stroke="#15803d" stroke-width="1.5"/>
+  <text x="308" y="244" text-anchor="middle" fill="#111" font-size="16" font-weight="700">a</text>
+  <rect x="330" y="220" width="44" height="36" fill="#ffffff" stroke="#4b5563" stroke-width="1.5"/>
+  <text x="352" y="244" text-anchor="middle" fill="#111" font-size="16" font-weight="700">o</text>
+  <rect x="374" y="220" width="44" height="36" fill="#ffffff" stroke="#4b5563" stroke-width="1.5"/>
+  <text x="396" y="244" text-anchor="middle" fill="#111" font-size="16" font-weight="700">o</text>
+  <rect x="418" y="220" width="44" height="36" fill="#ffffff" stroke="#4b5563" stroke-width="1.5"/>
+  <text x="440" y="244" text-anchor="middle" fill="#111" font-size="16" font-weight="700">o</text>
+  <text x="485" y="243" text-anchor="start" fill="#15803d" font-weight="700">b = 1, a = 1: match, return true</text>
+
+  <text x="380" y="286" text-anchor="middle" fill="#374151" font-size="13">Each slide: add the new letter, remove the old one, then compare the two count arrays.</text>
+</svg>
