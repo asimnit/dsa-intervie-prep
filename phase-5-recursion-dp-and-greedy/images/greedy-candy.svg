@@ -1,0 +1,68 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="280" viewBox="0 0 760 280" font-family="Segoe UI, Arial, sans-serif" font-size="14">
+  <defs>
+    <marker id="mg" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#4b5563"/></marker>
+    <marker id="mb" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#1d4ed8"/></marker>
+    <marker id="mn" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#15803d"/></marker>
+    <marker id="mo" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#c2410c"/></marker>
+  </defs>
+  <rect x="0" y="0" width="760" height="280" fill="#ffffff"/>
+  <text x="380" y="26" text-anchor="middle" fill="#111" font-size="16" font-weight="700">Candy: ratings = [1, 2, 3, 1, 0], two passes</text>
+  <text x="236" y="71.0" text-anchor="end" fill="#374151" font-size="13">child i</text>
+  <rect x="250" y="48" width="80" height="32" rx="0" fill="#f9fafb" stroke="#4b5563" stroke-width="1.5"/>
+  <text x="290.0" y="69.0" text-anchor="middle" fill="#111" font-size="13">0</text>
+  <rect x="330" y="48" width="80" height="32" rx="0" fill="#f9fafb" stroke="#4b5563" stroke-width="1.5"/>
+  <text x="370.0" y="69.0" text-anchor="middle" fill="#111" font-size="13">1</text>
+  <rect x="410" y="48" width="80" height="32" rx="0" fill="#f9fafb" stroke="#4b5563" stroke-width="1.5"/>
+  <text x="450.0" y="69.0" text-anchor="middle" fill="#111" font-size="13">2</text>
+  <rect x="490" y="48" width="80" height="32" rx="0" fill="#f9fafb" stroke="#4b5563" stroke-width="1.5"/>
+  <text x="530.0" y="69.0" text-anchor="middle" fill="#111" font-size="13">3</text>
+  <rect x="570" y="48" width="80" height="32" rx="0" fill="#f9fafb" stroke="#4b5563" stroke-width="1.5"/>
+  <text x="610.0" y="69.0" text-anchor="middle" fill="#111" font-size="13">4</text>
+  <text x="236" y="111.0" text-anchor="end" fill="#374151" font-size="13">rating</text>
+  <rect x="250" y="88" width="80" height="32" rx="0" fill="#dbeafe" stroke="#1d4ed8" stroke-width="1.5"/>
+  <text x="290.0" y="109.0" text-anchor="middle" fill="#111" font-size="13">1</text>
+  <rect x="330" y="88" width="80" height="32" rx="0" fill="#dbeafe" stroke="#1d4ed8" stroke-width="1.5"/>
+  <text x="370.0" y="109.0" text-anchor="middle" fill="#111" font-size="13">2</text>
+  <rect x="410" y="88" width="80" height="32" rx="0" fill="#dbeafe" stroke="#1d4ed8" stroke-width="1.5"/>
+  <text x="450.0" y="109.0" text-anchor="middle" fill="#111" font-size="13">3</text>
+  <rect x="490" y="88" width="80" height="32" rx="0" fill="#dbeafe" stroke="#1d4ed8" stroke-width="1.5"/>
+  <text x="530.0" y="109.0" text-anchor="middle" fill="#111" font-size="13">1</text>
+  <rect x="570" y="88" width="80" height="32" rx="0" fill="#dbeafe" stroke="#1d4ed8" stroke-width="1.5"/>
+  <text x="610.0" y="109.0" text-anchor="middle" fill="#111" font-size="13">0</text>
+  <text x="236" y="151.0" text-anchor="end" fill="#374151" font-size="13">start: everyone gets 1</text>
+  <rect x="250" y="128" width="80" height="32" rx="0" fill="#f9fafb" stroke="#4b5563" stroke-width="1.5"/>
+  <text x="290.0" y="149.0" text-anchor="middle" fill="#111" font-size="13">1</text>
+  <rect x="330" y="128" width="80" height="32" rx="0" fill="#f9fafb" stroke="#4b5563" stroke-width="1.5"/>
+  <text x="370.0" y="149.0" text-anchor="middle" fill="#111" font-size="13">1</text>
+  <rect x="410" y="128" width="80" height="32" rx="0" fill="#f9fafb" stroke="#4b5563" stroke-width="1.5"/>
+  <text x="450.0" y="149.0" text-anchor="middle" fill="#111" font-size="13">1</text>
+  <rect x="490" y="128" width="80" height="32" rx="0" fill="#f9fafb" stroke="#4b5563" stroke-width="1.5"/>
+  <text x="530.0" y="149.0" text-anchor="middle" fill="#111" font-size="13">1</text>
+  <rect x="570" y="128" width="80" height="32" rx="0" fill="#f9fafb" stroke="#4b5563" stroke-width="1.5"/>
+  <text x="610.0" y="149.0" text-anchor="middle" fill="#111" font-size="13">1</text>
+  <text x="236" y="191.0" text-anchor="end" fill="#374151" font-size="13">pass 1, left to right</text>
+  <rect x="250" y="168" width="80" height="32" rx="0" fill="#f9fafb" stroke="#4b5563" stroke-width="1.5"/>
+  <text x="290.0" y="189.0" text-anchor="middle" fill="#111" font-size="13">1</text>
+  <rect x="330" y="168" width="80" height="32" rx="0" fill="#dcfce7" stroke="#15803d" stroke-width="1.5"/>
+  <text x="370.0" y="189.0" text-anchor="middle" fill="#111" font-size="13">2</text>
+  <rect x="410" y="168" width="80" height="32" rx="0" fill="#dcfce7" stroke="#15803d" stroke-width="1.5"/>
+  <text x="450.0" y="189.0" text-anchor="middle" fill="#111" font-size="13">3</text>
+  <rect x="490" y="168" width="80" height="32" rx="0" fill="#f9fafb" stroke="#4b5563" stroke-width="1.5"/>
+  <text x="530.0" y="189.0" text-anchor="middle" fill="#111" font-size="13">1</text>
+  <rect x="570" y="168" width="80" height="32" rx="0" fill="#f9fafb" stroke="#4b5563" stroke-width="1.5"/>
+  <text x="610.0" y="189.0" text-anchor="middle" fill="#111" font-size="13">1</text>
+  <text x="236" y="231.0" text-anchor="end" fill="#374151" font-size="13">pass 2, right to left</text>
+  <rect x="250" y="208" width="80" height="32" rx="0" fill="#f9fafb" stroke="#4b5563" stroke-width="1.5"/>
+  <text x="290.0" y="229.0" text-anchor="middle" fill="#111" font-size="13">1</text>
+  <rect x="330" y="208" width="80" height="32" rx="0" fill="#f9fafb" stroke="#4b5563" stroke-width="1.5"/>
+  <text x="370.0" y="229.0" text-anchor="middle" fill="#111" font-size="13">2</text>
+  <rect x="410" y="208" width="80" height="32" rx="0" fill="#ffedd5" stroke="#c2410c" stroke-width="1.5"/>
+  <text x="450.0" y="229.0" text-anchor="middle" fill="#111" font-size="13">3</text>
+  <rect x="490" y="208" width="80" height="32" rx="0" fill="#ffedd5" stroke="#c2410c" stroke-width="1.5"/>
+  <text x="530.0" y="229.0" text-anchor="middle" fill="#111" font-size="13">2</text>
+  <rect x="570" y="208" width="80" height="32" rx="0" fill="#f9fafb" stroke="#4b5563" stroke-width="1.5"/>
+  <text x="610.0" y="229.0" text-anchor="middle" fill="#111" font-size="13">1</text>
+  <line x1="660" y1="184" x2="730" y2="184" stroke="#15803d" stroke-width="2" marker-end="url(#mn)"/>
+  <line x1="730" y1="224" x2="660" y2="224" stroke="#c2410c" stroke-width="2" marker-end="url(#mo)"/>
+  <text x="380" y="268" text-anchor="middle" fill="#374151" font-size="13">Pass 1 fixes left neighbours, pass 2 fixes right neighbours with max(). Total = 1+2+3+2+1 = 9.</text>
+</svg>

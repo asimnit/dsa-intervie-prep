@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="310" viewBox="0 0 760 310" font-family="Segoe UI, Arial, sans-serif" font-size="14">
+  <defs>
+    <marker id="ar" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#4b5563"/></marker>
+  </defs>
+  <rect x="0" y="0" width="760" height="310" fill="#ffffff"/>
+  <text x="380" y="28" text-anchor="middle" fill="#111" font-size="16" font-weight="700">Prefix sum: any range sum is one subtraction</text>
+  <text x="104" y="95" text-anchor="end" fill="#374151" font-size="14">nums</text>
+  <text x="104" y="185" text-anchor="end" fill="#374151" font-size="14">prefix P</text>
+  <text x="184.0" y="62" text-anchor="middle" fill="#374151" font-size="12">0</text>
+  <text x="248.0" y="62" text-anchor="middle" fill="#374151" font-size="12">1</text>
+  <text x="312.0" y="62" text-anchor="middle" fill="#374151" font-size="12">2</text>
+  <text x="376.0" y="62" text-anchor="middle" fill="#374151" font-size="12">3</text>
+  <text x="440.0" y="62" text-anchor="middle" fill="#374151" font-size="12">4</text>
+  <text x="504.0" y="62" text-anchor="middle" fill="#374151" font-size="12">5</text>
+  <rect x="152.0" y="70" width="64" height="40" fill="#ffffff" stroke="#4b5563" stroke-width="1.5"/>
+  <text x="184.0" y="95.0" text-anchor="middle" fill="#111" font-size="15" font-weight="700">3</text>
+  <rect x="216.0" y="70" width="64" height="40" fill="#ffffff" stroke="#4b5563" stroke-width="1.5"/>
+  <text x="248.0" y="95.0" text-anchor="middle" fill="#111" font-size="15" font-weight="700">1</text>
+  <rect x="280.0" y="70" width="64" height="40" fill="#dcfce7" stroke="#15803d" stroke-width="1.5"/>
+  <text x="312.0" y="95.0" text-anchor="middle" fill="#111" font-size="15" font-weight="700">4</text>
+  <rect x="344.0" y="70" width="64" height="40" fill="#dcfce7" stroke="#15803d" stroke-width="1.5"/>
+  <text x="376.0" y="95.0" text-anchor="middle" fill="#111" font-size="15" font-weight="700">1</text>
+  <rect x="408.0" y="70" width="64" height="40" fill="#dcfce7" stroke="#15803d" stroke-width="1.5"/>
+  <text x="440.0" y="95.0" text-anchor="middle" fill="#111" font-size="15" font-weight="700">5</text>
+  <rect x="472.0" y="70" width="64" height="40" fill="#ffffff" stroke="#4b5563" stroke-width="1.5"/>
+  <text x="504.0" y="95.0" text-anchor="middle" fill="#111" font-size="15" font-weight="700">9</text>
+  <rect x="120" y="160" width="64" height="40" fill="#ffffff" stroke="#4b5563" stroke-width="1.5"/>
+  <text x="152.0" y="185.0" text-anchor="middle" fill="#111" font-size="15" font-weight="700">0</text>
+  <rect x="184" y="160" width="64" height="40" fill="#ffffff" stroke="#4b5563" stroke-width="1.5"/>
+  <text x="216.0" y="185.0" text-anchor="middle" fill="#111" font-size="15" font-weight="700">3</text>
+  <rect x="248" y="160" width="64" height="40" fill="#ffedd5" stroke="#c2410c" stroke-width="1.5"/>
+  <text x="280.0" y="185.0" text-anchor="middle" fill="#111" font-size="15" font-weight="700">4</text>
+  <rect x="312" y="160" width="64" height="40" fill="#ffffff" stroke="#4b5563" stroke-width="1.5"/>
+  <text x="344.0" y="185.0" text-anchor="middle" fill="#111" font-size="15" font-weight="700">8</text>
+  <rect x="376" y="160" width="64" height="40" fill="#ffffff" stroke="#4b5563" stroke-width="1.5"/>
+  <text x="408.0" y="185.0" text-anchor="middle" fill="#111" font-size="15" font-weight="700">9</text>
+  <rect x="440" y="160" width="64" height="40" fill="#dbeafe" stroke="#1d4ed8" stroke-width="1.5"/>
+  <text x="472.0" y="185.0" text-anchor="middle" fill="#111" font-size="15" font-weight="700">14</text>
+  <rect x="504" y="160" width="64" height="40" fill="#ffffff" stroke="#4b5563" stroke-width="1.5"/>
+  <text x="536.0" y="185.0" text-anchor="middle" fill="#111" font-size="15" font-weight="700">23</text>
+  <text x="152.0" y="218" text-anchor="middle" fill="#374151" font-size="12">P[0]</text>
+  <text x="216.0" y="218" text-anchor="middle" fill="#374151" font-size="12">P[1]</text>
+  <text x="280.0" y="218" text-anchor="middle" fill="#374151" font-size="12">P[2]</text>
+  <text x="344.0" y="218" text-anchor="middle" fill="#374151" font-size="12">P[3]</text>
+  <text x="408.0" y="218" text-anchor="middle" fill="#374151" font-size="12">P[4]</text>
+  <text x="472.0" y="218" text-anchor="middle" fill="#374151" font-size="12">P[5]</text>
+  <text x="536.0" y="218" text-anchor="middle" fill="#374151" font-size="12">P[6]</text>
+  <line x1="280.0" y1="112" x2="280.0" y2="158" stroke="#c2410c" stroke-width="2" stroke-dasharray="5 4"/>
+  <line x1="472.0" y1="112" x2="472.0" y2="158" stroke="#1d4ed8" stroke-width="2" stroke-dasharray="5 4"/>
+  <text x="380" y="252" text-anchor="middle" fill="#111" font-size="14" font-weight="700">sum(2..4) = P[5] - P[2] = 14 - 4 = 10</text>
+  <text x="380" y="276" text-anchor="middle" fill="#374151" font-size="14">P[i] = sum of the first i numbers (everything left of the dashed line under it)</text>
+</svg>

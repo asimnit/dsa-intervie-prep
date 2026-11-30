@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="700" height="300" viewBox="0 0 700 300" font-family="Segoe UI, Arial, sans-serif" font-size="14">
+  <defs>
+    <marker id="m-blue" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 0L10 5L0 10z" fill="#1d4ed8"/></marker>
+    <marker id="m-green" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 0L10 5L0 10z" fill="#15803d"/></marker>
+    <marker id="m-orange" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 0L10 5L0 10z" fill="#c2410c"/></marker>
+    <marker id="m-purple" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 0L10 5L0 10z" fill="#7e22ce"/></marker>
+    <marker id="m-red" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 0L10 5L0 10z" fill="#b91c1c"/></marker>
+    <marker id="m-grey" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 0L10 5L0 10z" fill="#4b5563"/></marker>
+  </defs>
+  <rect x="0" y="0" width="700" height="300" fill="#ffffff"/>
+  <text x="180" y="28" text-anchor="middle" fill="#374151" font-weight="700">after push 5, push 3, push 7, push 2</text>
+  <path d="M 79 76 L 79 226 L 161 226 L 161 76" fill="none" stroke="#4b5563" stroke-width="2"/>
+  <rect x="85" y="190" width="70" height="32" rx="4" fill="#dbeafe" stroke="#1d4ed8" stroke-width="2"/>
+  <text x="120" y="211" text-anchor="middle" fill="#111" font-weight="700">5</text>
+  <rect x="85" y="154" width="70" height="32" rx="4" fill="#dbeafe" stroke="#1d4ed8" stroke-width="2"/>
+  <text x="120" y="175" text-anchor="middle" fill="#111" font-weight="700">3</text>
+  <rect x="85" y="118" width="70" height="32" rx="4" fill="#dbeafe" stroke="#1d4ed8" stroke-width="2"/>
+  <text x="120" y="139" text-anchor="middle" fill="#111" font-weight="700">7</text>
+  <rect x="85" y="82" width="70" height="32" rx="4" fill="#93c5fd" stroke="#1d4ed8" stroke-width="2"/>
+  <text x="120" y="103" text-anchor="middle" fill="#111" font-weight="700">2</text>
+  <text x="120" y="248" text-anchor="middle" fill="#1d4ed8" font-weight="700">stack</text>
+  <path d="M 199 76 L 199 226 L 281 226 L 281 76" fill="none" stroke="#4b5563" stroke-width="2"/>
+  <rect x="205" y="190" width="70" height="32" rx="4" fill="#dcfce7" stroke="#15803d" stroke-width="2"/>
+  <text x="240" y="211" text-anchor="middle" fill="#111" font-weight="700">5</text>
+  <rect x="205" y="154" width="70" height="32" rx="4" fill="#dcfce7" stroke="#15803d" stroke-width="2"/>
+  <text x="240" y="175" text-anchor="middle" fill="#111" font-weight="700">3</text>
+  <rect x="205" y="118" width="70" height="32" rx="4" fill="#dcfce7" stroke="#15803d" stroke-width="2"/>
+  <text x="240" y="139" text-anchor="middle" fill="#111" font-weight="700">3</text>
+  <rect x="205" y="82" width="70" height="32" rx="4" fill="#86efac" stroke="#15803d" stroke-width="2"/>
+  <text x="240" y="103" text-anchor="middle" fill="#111" font-weight="700">2</text>
+  <text x="240" y="248" text-anchor="middle" fill="#15803d" font-weight="700">minStack</text>
+  <text x="180" y="278" text-anchor="middle" fill="#374151">getMin() = 2 (top of minStack)</text>
+  <text x="520" y="28" text-anchor="middle" fill="#374151" font-weight="700">after pop(): both stacks pop together</text>
+  <path d="M 419 76 L 419 226 L 501 226 L 501 76" fill="none" stroke="#4b5563" stroke-width="2"/>
+  <rect x="425" y="190" width="70" height="32" rx="4" fill="#dbeafe" stroke="#1d4ed8" stroke-width="2"/>
+  <text x="460" y="211" text-anchor="middle" fill="#111" font-weight="700">5</text>
+  <rect x="425" y="154" width="70" height="32" rx="4" fill="#dbeafe" stroke="#1d4ed8" stroke-width="2"/>
+  <text x="460" y="175" text-anchor="middle" fill="#111" font-weight="700">3</text>
+  <rect x="425" y="118" width="70" height="32" rx="4" fill="#93c5fd" stroke="#1d4ed8" stroke-width="2"/>
+  <text x="460" y="139" text-anchor="middle" fill="#111" font-weight="700">7</text>
+  <text x="460" y="248" text-anchor="middle" fill="#1d4ed8" font-weight="700">stack</text>
+  <path d="M 539 76 L 539 226 L 621 226 L 621 76" fill="none" stroke="#4b5563" stroke-width="2"/>
+  <rect x="545" y="190" width="70" height="32" rx="4" fill="#dcfce7" stroke="#15803d" stroke-width="2"/>
+  <text x="580" y="211" text-anchor="middle" fill="#111" font-weight="700">5</text>
+  <rect x="545" y="154" width="70" height="32" rx="4" fill="#dcfce7" stroke="#15803d" stroke-width="2"/>
+  <text x="580" y="175" text-anchor="middle" fill="#111" font-weight="700">3</text>
+  <rect x="545" y="118" width="70" height="32" rx="4" fill="#86efac" stroke="#15803d" stroke-width="2"/>
+  <text x="580" y="139" text-anchor="middle" fill="#111" font-weight="700">3</text>
+  <text x="580" y="248" text-anchor="middle" fill="#15803d" font-weight="700">minStack</text>
+  <text x="520" y="278" text-anchor="middle" fill="#374151">getMin() = 3 again, in O(1)</text>
+  <line x1="350" y1="40" x2="350" y2="260" stroke="#4b5563" stroke-width="1" stroke-dasharray="4 4"/>
+</svg>

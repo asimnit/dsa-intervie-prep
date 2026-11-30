@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="660" height="350" viewBox="0 0 660 350" font-family="Segoe UI, Arial, sans-serif" font-size="14">
+  <defs>
+    <marker id="m-blue" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 0L10 5L0 10z" fill="#1d4ed8"/></marker>
+    <marker id="m-green" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 0L10 5L0 10z" fill="#15803d"/></marker>
+    <marker id="m-orange" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 0L10 5L0 10z" fill="#c2410c"/></marker>
+    <marker id="m-purple" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 0L10 5L0 10z" fill="#7e22ce"/></marker>
+    <marker id="m-red" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 0L10 5L0 10z" fill="#b91c1c"/></marker>
+    <marker id="m-grey" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 0L10 5L0 10z" fill="#4b5563"/></marker>
+  </defs>
+  <rect x="0" y="0" width="660" height="350" fill="#ffffff"/>
+  <text x="20" y="26" text-anchor="start" fill="#374151" font-weight="700">nums = [3, 2, 1, 5, 6, 4], k = 2: keep a min-heap of the 2 largest seen so far</text>
+  <text x="20" y="56" text-anchor="start" fill="#374151" font-size="13" font-weight="700">offer</text>
+  <text x="110" y="56" text-anchor="start" fill="#374151" font-size="13" font-weight="700">heap after offer (root = smallest, left)</text>
+  <text x="380" y="56" text-anchor="start" fill="#374151" font-size="13" font-weight="700">then</text>
+  <line x1="20" y1="64" x2="640" y2="64" stroke="#4b5563" stroke-width="1"/>
+  <text x="20" y="94" text-anchor="start" fill="#111">add 3</text>
+  <rect x="110" y="74" width="62" height="30" rx="4" fill="#dbeafe" stroke="#1d4ed8" stroke-width="2"/>
+  <text x="141" y="94" text-anchor="middle" fill="#111" font-weight="700">3</text>
+  <text x="380" y="94" text-anchor="start" fill="#374151" font-size="13">size 1 &lt;= k, keep</text>
+  <text x="20" y="134" text-anchor="start" fill="#111">add 2</text>
+  <rect x="110" y="114" width="62" height="30" rx="4" fill="#dbeafe" stroke="#1d4ed8" stroke-width="2"/>
+  <text x="141" y="134" text-anchor="middle" fill="#111" font-weight="700">2</text>
+  <rect x="180" y="114" width="62" height="30" rx="4" fill="#dbeafe" stroke="#1d4ed8" stroke-width="2"/>
+  <text x="211" y="134" text-anchor="middle" fill="#111" font-weight="700">3</text>
+  <text x="380" y="134" text-anchor="start" fill="#374151" font-size="13">size 2 &lt;= k, keep</text>
+  <text x="20" y="174" text-anchor="start" fill="#111">add 1</text>
+  <rect x="110" y="154" width="62" height="30" rx="4" fill="#fecaca" stroke="#b91c1c" stroke-width="2"/>
+  <text x="141" y="174" text-anchor="middle" fill="#111" font-weight="700">1</text>
+  <rect x="180" y="154" width="62" height="30" rx="4" fill="#dbeafe" stroke="#1d4ed8" stroke-width="2"/>
+  <text x="211" y="174" text-anchor="middle" fill="#111" font-weight="700">2</text>
+  <rect x="250" y="154" width="62" height="30" rx="4" fill="#dbeafe" stroke="#1d4ed8" stroke-width="2"/>
+  <text x="281" y="174" text-anchor="middle" fill="#111" font-weight="700">3</text>
+  <text x="380" y="174" text-anchor="start" fill="#374151" font-size="13">size 3 &gt; k: poll root 1. heap = [2, 3]</text>
+  <text x="20" y="214" text-anchor="start" fill="#111">add 5</text>
+  <rect x="110" y="194" width="62" height="30" rx="4" fill="#fecaca" stroke="#b91c1c" stroke-width="2"/>
+  <text x="141" y="214" text-anchor="middle" fill="#111" font-weight="700">2</text>
+  <rect x="180" y="194" width="62" height="30" rx="4" fill="#dbeafe" stroke="#1d4ed8" stroke-width="2"/>
+  <text x="211" y="214" text-anchor="middle" fill="#111" font-weight="700">3</text>
+  <rect x="250" y="194" width="62" height="30" rx="4" fill="#dbeafe" stroke="#1d4ed8" stroke-width="2"/>
+  <text x="281" y="214" text-anchor="middle" fill="#111" font-weight="700">5</text>
+  <text x="380" y="214" text-anchor="start" fill="#374151" font-size="13">size 3 &gt; k: poll root 2. heap = [3, 5]</text>
+  <text x="20" y="254" text-anchor="start" fill="#111">add 6</text>
+  <rect x="110" y="234" width="62" height="30" rx="4" fill="#fecaca" stroke="#b91c1c" stroke-width="2"/>
+  <text x="141" y="254" text-anchor="middle" fill="#111" font-weight="700">3</text>
+  <rect x="180" y="234" width="62" height="30" rx="4" fill="#dbeafe" stroke="#1d4ed8" stroke-width="2"/>
+  <text x="211" y="254" text-anchor="middle" fill="#111" font-weight="700">5</text>
+  <rect x="250" y="234" width="62" height="30" rx="4" fill="#dbeafe" stroke="#1d4ed8" stroke-width="2"/>
+  <text x="281" y="254" text-anchor="middle" fill="#111" font-weight="700">6</text>
+  <text x="380" y="254" text-anchor="start" fill="#374151" font-size="13">size 3 &gt; k: poll root 3. heap = [5, 6]</text>
+  <text x="20" y="294" text-anchor="start" fill="#111">add 4</text>
+  <rect x="110" y="274" width="62" height="30" rx="4" fill="#fecaca" stroke="#b91c1c" stroke-width="2"/>
+  <text x="141" y="294" text-anchor="middle" fill="#111" font-weight="700">4</text>
+  <rect x="180" y="274" width="62" height="30" rx="4" fill="#dbeafe" stroke="#1d4ed8" stroke-width="2"/>
+  <text x="211" y="294" text-anchor="middle" fill="#111" font-weight="700">5</text>
+  <rect x="250" y="274" width="62" height="30" rx="4" fill="#dbeafe" stroke="#1d4ed8" stroke-width="2"/>
+  <text x="281" y="294" text-anchor="middle" fill="#111" font-weight="700">6</text>
+  <text x="380" y="294" text-anchor="start" fill="#374151" font-size="13">size 3 &gt; k: poll root 4. heap = [5, 6]</text>
+  <text x="20" y="332" text-anchor="start" fill="#374151" font-size="13" font-weight="700">End: heap = [5, 6]. The root 5 is the 2nd largest. Red cells are evicted: too small to matter.</text>
+</svg>

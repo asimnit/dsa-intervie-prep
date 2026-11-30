@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="370" viewBox="0 0 760 370" font-family="Segoe UI, Arial, sans-serif" font-size="14">
+  <defs>
+    <marker id="mg" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#4b5563"/></marker>
+    <marker id="mb" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#1d4ed8"/></marker>
+    <marker id="mn" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#15803d"/></marker>
+    <marker id="mo" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#c2410c"/></marker>
+  </defs>
+  <rect x="0" y="0" width="760" height="370" fill="#ffffff"/>
+  <text x="380" y="26" text-anchor="middle" fill="#111" font-size="16" font-weight="700">Subsets of [1, 2, 3]: each call adds one number at index &gt;= start</text>
+  <line x1="380" y1="75" x2="180" y2="125" stroke="#4b5563" stroke-width="1.5"/>
+  <text x="270.0" y="100.0" text-anchor="end" fill="#374151" font-size="12">add 1</text>
+  <line x1="380" y1="75" x2="460" y2="125" stroke="#4b5563" stroke-width="1.5"/>
+  <text x="430.0" y="104.0" text-anchor="start" fill="#374151" font-size="12">add 2</text>
+  <line x1="380" y1="75" x2="640" y2="125" stroke="#4b5563" stroke-width="1.5"/>
+  <text x="520.0" y="104.0" text-anchor="start" fill="#374151" font-size="12">add 3</text>
+  <line x1="180" y1="155" x2="100" y2="205" stroke="#4b5563" stroke-width="1.5"/>
+  <text x="130.0" y="180.0" text-anchor="end" fill="#374151" font-size="12">add 2</text>
+  <line x1="180" y1="155" x2="260" y2="205" stroke="#4b5563" stroke-width="1.5"/>
+  <text x="230.0" y="184.0" text-anchor="start" fill="#374151" font-size="12">add 3</text>
+  <line x1="460" y1="155" x2="460" y2="205" stroke="#4b5563" stroke-width="1.5"/>
+  <text x="470.0" y="184.0" text-anchor="start" fill="#374151" font-size="12">add 3</text>
+  <line x1="100" y1="235" x2="100" y2="285" stroke="#4b5563" stroke-width="1.5"/>
+  <text x="110.0" y="264.0" text-anchor="start" fill="#374151" font-size="12">add 3</text>
+  <rect x="338.0" y="45" width="84" height="30" rx="4" fill="#dcfce7" stroke="#15803d" stroke-width="1.5"/>
+  <text x="380" y="65.0" text-anchor="middle" fill="#111" font-weight="700">[ ]</text>
+  <rect x="138.0" y="125" width="84" height="30" rx="4" fill="#dcfce7" stroke="#15803d" stroke-width="1.5"/>
+  <text x="180" y="145.0" text-anchor="middle" fill="#111" font-weight="700">[1]</text>
+  <rect x="418.0" y="125" width="84" height="30" rx="4" fill="#dcfce7" stroke="#15803d" stroke-width="1.5"/>
+  <text x="460" y="145.0" text-anchor="middle" fill="#111" font-weight="700">[2]</text>
+  <rect x="598.0" y="125" width="84" height="30" rx="4" fill="#dcfce7" stroke="#15803d" stroke-width="1.5"/>
+  <text x="640" y="145.0" text-anchor="middle" fill="#111" font-weight="700">[3]</text>
+  <rect x="58.0" y="205" width="84" height="30" rx="4" fill="#dcfce7" stroke="#15803d" stroke-width="1.5"/>
+  <text x="100" y="225.0" text-anchor="middle" fill="#111" font-weight="700">[1,2]</text>
+  <rect x="218.0" y="205" width="84" height="30" rx="4" fill="#dcfce7" stroke="#15803d" stroke-width="1.5"/>
+  <text x="260" y="225.0" text-anchor="middle" fill="#111" font-weight="700">[1,3]</text>
+  <rect x="418.0" y="205" width="84" height="30" rx="4" fill="#dcfce7" stroke="#15803d" stroke-width="1.5"/>
+  <text x="460" y="225.0" text-anchor="middle" fill="#111" font-weight="700">[2,3]</text>
+  <rect x="58.0" y="285" width="84" height="30" rx="4" fill="#dcfce7" stroke="#15803d" stroke-width="1.5"/>
+  <text x="100" y="305.0" text-anchor="middle" fill="#111" font-weight="700">[1,2,3]</text>
+  <text x="560" y="235" text-anchor="start" fill="#374151" font-size="13">The loop starts at 'start', so</text>
+  <text x="560" y="255" text-anchor="start" fill="#374151" font-size="13">after picking 2 we never go</text>
+  <text x="560" y="275" text-anchor="start" fill="#374151" font-size="13">back to 1: [2,1] is never built.</text>
+  <text x="380" y="350" text-anchor="middle" fill="#374151" font-size="13">Every node (not just the leaves) is an answer: 8 nodes = 2^3 subsets.</text>
+</svg>

@@ -1,0 +1,113 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="380" viewBox="0 0 760 380" font-family="Segoe UI, Arial, sans-serif" font-size="14">
+  <defs>
+    <marker id="m_blue" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 0L10 5L0 10z" fill="#1d4ed8"/></marker>
+    <marker id="m_green" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 0L10 5L0 10z" fill="#15803d"/></marker>
+    <marker id="m_orange" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 0L10 5L0 10z" fill="#c2410c"/></marker>
+    <marker id="m_purple" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 0L10 5L0 10z" fill="#7e22ce"/></marker>
+    <marker id="m_red" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 0L10 5L0 10z" fill="#b91c1c"/></marker>
+    <marker id="m_grey" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 0L10 5L0 10z" fill="#4b5563"/></marker>
+  </defs>
+  <rect x="0" y="0" width="760" height="380" fill="#ffffff"/>
+  <text x="380" y="30" text-anchor="middle" font-size="15" font-weight="700" fill="#111">0/1 knapsack, capacity 7: dp[i][c] = best value using the first i items within capacity c</text>
+  <text x="486" y="62" text-anchor="middle" font-size="13" font-weight="600" fill="#374151">capacity c</text>
+  <text x="290" y="83" text-anchor="middle" font-size="13" fill="#374151">0</text>
+  <text x="346" y="83" text-anchor="middle" font-size="13" fill="#374151">1</text>
+  <text x="402" y="83" text-anchor="middle" font-size="13" fill="#374151">2</text>
+  <text x="458" y="83" text-anchor="middle" font-size="13" fill="#374151">3</text>
+  <text x="514" y="83" text-anchor="middle" font-size="13" fill="#374151">4</text>
+  <text x="570" y="83" text-anchor="middle" font-size="13" fill="#374151">5</text>
+  <text x="626" y="83" text-anchor="middle" font-size="13" fill="#374151">6</text>
+  <text x="682" y="83" text-anchor="middle" font-size="13" fill="#374151">7</text>
+  <text x="250" y="118" text-anchor="end" font-size="13" fill="#111">i=0  no items</text>
+  <rect x="262" y="92" width="56" height="42" fill="#f9fafb" stroke="#4b5563" stroke-width="1.2"/>
+  <text x="290" y="118" text-anchor="middle" font-size="15" fill="#111">0</text>
+  <rect x="318" y="92" width="56" height="42" fill="#f9fafb" stroke="#4b5563" stroke-width="1.2"/>
+  <text x="346" y="118" text-anchor="middle" font-size="15" fill="#111">0</text>
+  <rect x="374" y="92" width="56" height="42" fill="#f9fafb" stroke="#4b5563" stroke-width="1.2"/>
+  <text x="402" y="118" text-anchor="middle" font-size="15" fill="#111">0</text>
+  <rect x="430" y="92" width="56" height="42" fill="#f9fafb" stroke="#4b5563" stroke-width="1.2"/>
+  <text x="458" y="118" text-anchor="middle" font-size="15" fill="#111">0</text>
+  <rect x="486" y="92" width="56" height="42" fill="#f9fafb" stroke="#4b5563" stroke-width="1.2"/>
+  <text x="514" y="118" text-anchor="middle" font-size="15" fill="#111">0</text>
+  <rect x="542" y="92" width="56" height="42" fill="#f9fafb" stroke="#4b5563" stroke-width="1.2"/>
+  <text x="570" y="118" text-anchor="middle" font-size="15" fill="#111">0</text>
+  <rect x="598" y="92" width="56" height="42" fill="#f9fafb" stroke="#4b5563" stroke-width="1.2"/>
+  <text x="626" y="118" text-anchor="middle" font-size="15" fill="#111">0</text>
+  <rect x="654" y="92" width="56" height="42" fill="#f9fafb" stroke="#4b5563" stroke-width="1.2"/>
+  <text x="682" y="118" text-anchor="middle" font-size="15" fill="#111">0</text>
+  <text x="250" y="160" text-anchor="end" font-size="13" fill="#111">i=1  item 1 (w=1, v=1)</text>
+  <rect x="262" y="134" width="56" height="42" fill="#f9fafb" stroke="#4b5563" stroke-width="1.2"/>
+  <text x="290" y="160" text-anchor="middle" font-size="15" fill="#111">0</text>
+  <rect x="318" y="134" width="56" height="42" fill="#dbeafe" stroke="#1d4ed8" stroke-width="1.2"/>
+  <text x="346" y="160" text-anchor="middle" font-size="15" fill="#111">1</text>
+  <rect x="374" y="134" width="56" height="42" fill="#dbeafe" stroke="#1d4ed8" stroke-width="1.2"/>
+  <text x="402" y="160" text-anchor="middle" font-size="15" fill="#111">1</text>
+  <rect x="430" y="134" width="56" height="42" fill="#dbeafe" stroke="#1d4ed8" stroke-width="1.2"/>
+  <text x="458" y="160" text-anchor="middle" font-size="15" fill="#111">1</text>
+  <rect x="486" y="134" width="56" height="42" fill="#dbeafe" stroke="#1d4ed8" stroke-width="1.2"/>
+  <text x="514" y="160" text-anchor="middle" font-size="15" fill="#111">1</text>
+  <rect x="542" y="134" width="56" height="42" fill="#dbeafe" stroke="#1d4ed8" stroke-width="1.2"/>
+  <text x="570" y="160" text-anchor="middle" font-size="15" fill="#111">1</text>
+  <rect x="598" y="134" width="56" height="42" fill="#dbeafe" stroke="#1d4ed8" stroke-width="1.2"/>
+  <text x="626" y="160" text-anchor="middle" font-size="15" fill="#111">1</text>
+  <rect x="654" y="134" width="56" height="42" fill="#dbeafe" stroke="#1d4ed8" stroke-width="1.2"/>
+  <text x="682" y="160" text-anchor="middle" font-size="15" fill="#111">1</text>
+  <text x="250" y="202" text-anchor="end" font-size="13" fill="#111">i=2  item 2 (w=3, v=4)</text>
+  <rect x="262" y="176" width="56" height="42" fill="#f9fafb" stroke="#4b5563" stroke-width="1.2"/>
+  <text x="290" y="202" text-anchor="middle" font-size="15" fill="#111">0</text>
+  <rect x="318" y="176" width="56" height="42" fill="#dbeafe" stroke="#1d4ed8" stroke-width="1.2"/>
+  <text x="346" y="202" text-anchor="middle" font-size="15" fill="#111">1</text>
+  <rect x="374" y="176" width="56" height="42" fill="#dbeafe" stroke="#1d4ed8" stroke-width="1.2"/>
+  <text x="402" y="202" text-anchor="middle" font-size="15" fill="#111">1</text>
+  <rect x="430" y="176" width="56" height="42" fill="#dcfce7" stroke="#15803d" stroke-width="2"/>
+  <text x="458" y="202" text-anchor="middle" font-size="15" font-weight="700" fill="#111">4</text>
+  <rect x="486" y="176" width="56" height="42" fill="#dbeafe" stroke="#1d4ed8" stroke-width="1.2"/>
+  <text x="514" y="202" text-anchor="middle" font-size="15" fill="#111">5</text>
+  <rect x="542" y="176" width="56" height="42" fill="#dbeafe" stroke="#1d4ed8" stroke-width="1.2"/>
+  <text x="570" y="202" text-anchor="middle" font-size="15" fill="#111">5</text>
+  <rect x="598" y="176" width="56" height="42" fill="#dbeafe" stroke="#1d4ed8" stroke-width="1.2"/>
+  <text x="626" y="202" text-anchor="middle" font-size="15" fill="#111">5</text>
+  <rect x="654" y="176" width="56" height="42" fill="#ffedd5" stroke="#c2410c" stroke-width="2"/>
+  <text x="682" y="202" text-anchor="middle" font-size="15" font-weight="700" fill="#111">5</text>
+  <text x="250" y="244" text-anchor="end" font-size="13" fill="#111">i=3  item 3 (w=4, v=5)</text>
+  <rect x="262" y="218" width="56" height="42" fill="#f9fafb" stroke="#4b5563" stroke-width="1.2"/>
+  <text x="290" y="244" text-anchor="middle" font-size="15" fill="#111">0</text>
+  <rect x="318" y="218" width="56" height="42" fill="#dbeafe" stroke="#1d4ed8" stroke-width="1.2"/>
+  <text x="346" y="244" text-anchor="middle" font-size="15" fill="#111">1</text>
+  <rect x="374" y="218" width="56" height="42" fill="#dbeafe" stroke="#1d4ed8" stroke-width="1.2"/>
+  <text x="402" y="244" text-anchor="middle" font-size="15" fill="#111">1</text>
+  <rect x="430" y="218" width="56" height="42" fill="#dbeafe" stroke="#1d4ed8" stroke-width="1.2"/>
+  <text x="458" y="244" text-anchor="middle" font-size="15" fill="#111">4</text>
+  <rect x="486" y="218" width="56" height="42" fill="#dbeafe" stroke="#1d4ed8" stroke-width="1.2"/>
+  <text x="514" y="244" text-anchor="middle" font-size="15" fill="#111">5</text>
+  <rect x="542" y="218" width="56" height="42" fill="#dbeafe" stroke="#1d4ed8" stroke-width="1.2"/>
+  <text x="570" y="244" text-anchor="middle" font-size="15" fill="#111">6</text>
+  <rect x="598" y="218" width="56" height="42" fill="#dbeafe" stroke="#1d4ed8" stroke-width="1.2"/>
+  <text x="626" y="244" text-anchor="middle" font-size="15" fill="#111">6</text>
+  <rect x="654" y="218" width="56" height="42" fill="#d8b4fe" stroke="#7e22ce" stroke-width="2.5"/>
+  <text x="682" y="244" text-anchor="middle" font-size="15" font-weight="700" fill="#111">9</text>
+  <text x="250" y="286" text-anchor="end" font-size="13" fill="#111">i=4  item 4 (w=5, v=7)</text>
+  <rect x="262" y="260" width="56" height="42" fill="#f9fafb" stroke="#4b5563" stroke-width="1.2"/>
+  <text x="290" y="286" text-anchor="middle" font-size="15" fill="#111">0</text>
+  <rect x="318" y="260" width="56" height="42" fill="#dbeafe" stroke="#1d4ed8" stroke-width="1.2"/>
+  <text x="346" y="286" text-anchor="middle" font-size="15" fill="#111">1</text>
+  <rect x="374" y="260" width="56" height="42" fill="#dbeafe" stroke="#1d4ed8" stroke-width="1.2"/>
+  <text x="402" y="286" text-anchor="middle" font-size="15" fill="#111">1</text>
+  <rect x="430" y="260" width="56" height="42" fill="#dbeafe" stroke="#1d4ed8" stroke-width="1.2"/>
+  <text x="458" y="286" text-anchor="middle" font-size="15" fill="#111">4</text>
+  <rect x="486" y="260" width="56" height="42" fill="#dbeafe" stroke="#1d4ed8" stroke-width="1.2"/>
+  <text x="514" y="286" text-anchor="middle" font-size="15" fill="#111">5</text>
+  <rect x="542" y="260" width="56" height="42" fill="#dbeafe" stroke="#1d4ed8" stroke-width="1.2"/>
+  <text x="570" y="286" text-anchor="middle" font-size="15" fill="#111">7</text>
+  <rect x="598" y="260" width="56" height="42" fill="#dbeafe" stroke="#1d4ed8" stroke-width="1.2"/>
+  <text x="626" y="286" text-anchor="middle" font-size="15" fill="#111">8</text>
+  <rect x="654" y="260" width="56" height="42" fill="#fecaca" stroke="#b91c1c" stroke-width="2.5"/>
+  <text x="682" y="286" text-anchor="middle" font-size="15" font-weight="700" fill="#111">9</text>
+  <line x1="682" y1="210" x2="682" y2="224" stroke="#c2410c" stroke-width="2.5" marker-end="url(#m_orange)"/>
+  <line x1="477.7" y1="200.7" x2="658.4" y2="234.6" stroke="#15803d" stroke-width="2.5" marker-end="url(#m_green)"/>
+  <text x="30" y="326" font-weight="700" fill="#111">Filling dp[3][7] (item 3: w=4, v=5):</text>
+  <text x="300" y="326" font-weight="600" fill="#c2410c">skip it:  dp[2][7] = 5</text>
+  <text x="300" y="348" font-weight="600" fill="#15803d">take it:  dp[2][7 - 4] + 5 = 4 + 5 = 9</text>
+  <text x="580" y="326" font-weight="700" fill="#7e22ce">max = 9</text>
+  <text x="30" y="370" font-size="13" fill="#374151">Answer: dp[4][7] = 9 (red cell): items 2 and 3, weight 3 + 4 = 7, value 4 + 5 = 9.</text>
+</svg>

@@ -1,0 +1,85 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="680" height="340" viewBox="0 0 680 340" font-family="Segoe UI, Arial, sans-serif" font-size="14">
+  <defs>
+    <marker id="m_blue" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#1d4ed8"/></marker>
+    <marker id="m_green" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#15803d"/></marker>
+    <marker id="m_orange" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#c2410c"/></marker>
+    <marker id="m_purple" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#7e22ce"/></marker>
+    <marker id="m_red" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#b91c1c"/></marker>
+    <marker id="m_grey" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#4b5563"/></marker>
+    <marker id="m_white" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#4b5563"/></marker>
+    </defs>
+  <rect x="0" y="0" width="680" height="340" fill="#ffffff"/>
+  <text x="135" y="36" text-anchor="middle" font-size="15" font-weight="700" fill="#111">A cell and its 4 neighbours</text>
+  <text x="470" y="36" text-anchor="middle" font-size="15" font-weight="700" fill="#111">Number of Islands example</text>
+  <rect x="30" y="56" width="70" height="70" fill="#f9fafb" stroke="#9ca3af" stroke-width="1.5"/>
+  <rect x="100" y="56" width="70" height="70" fill="#dcfce7" stroke="#15803d" stroke-width="1.5"/>
+  <rect x="170" y="56" width="70" height="70" fill="#f9fafb" stroke="#9ca3af" stroke-width="1.5"/>
+  <rect x="30" y="126" width="70" height="70" fill="#dcfce7" stroke="#15803d" stroke-width="1.5"/>
+  <rect x="100" y="126" width="70" height="70" fill="#93c5fd" stroke="#1d4ed8" stroke-width="1.5"/>
+  <rect x="170" y="126" width="70" height="70" fill="#dcfce7" stroke="#15803d" stroke-width="1.5"/>
+  <rect x="30" y="196" width="70" height="70" fill="#f9fafb" stroke="#9ca3af" stroke-width="1.5"/>
+  <rect x="100" y="196" width="70" height="70" fill="#dcfce7" stroke="#15803d" stroke-width="1.5"/>
+  <rect x="170" y="196" width="70" height="70" fill="#f9fafb" stroke="#9ca3af" stroke-width="1.5"/>
+  <text x="135" y="80" text-anchor="middle" font-size="13" fill="#111">(r-1, c)</text>
+  <text x="65" y="150" text-anchor="middle" font-size="13" fill="#111">(r, c-1)</text>
+  <text x="135" y="150" text-anchor="middle" font-size="13" font-weight="700" fill="#111">(r, c)</text>
+  <text x="205" y="150" text-anchor="middle" font-size="13" fill="#111">(r, c+1)</text>
+  <text x="135" y="220" text-anchor="middle" font-size="13" fill="#111">(r+1, c)</text>
+  <line x1="135.0" y1="159.0" x2="135.0" y2="123.0" stroke="#1d4ed8" stroke-width="2" marker-end="url(#m_blue)"/>
+  <line x1="135.0" y1="187.0" x2="135.0" y2="223.0" stroke="#1d4ed8" stroke-width="2" marker-end="url(#m_blue)"/>
+  <line x1="121.0" y1="173.0" x2="85.0" y2="173.0" stroke="#1d4ed8" stroke-width="2" marker-end="url(#m_blue)"/>
+  <line x1="149.0" y1="173.0" x2="185.0" y2="173.0" stroke="#1d4ed8" stroke-width="2" marker-end="url(#m_blue)"/>
+  <text x="135" y="296" text-anchor="middle" font-size="13" fill="#374151">dirs = {{-1,0},{1,0},{0,-1},{0,1}}</text>
+  <text x="135" y="316" text-anchor="middle" font-size="13" fill="#374151">neighbour = (r + d[0], c + d[1])</text>
+  <text x="378" y="64" text-anchor="middle" font-size="12" fill="#4b5563">0</text>
+  <text x="424" y="64" text-anchor="middle" font-size="12" fill="#4b5563">1</text>
+  <text x="470" y="64" text-anchor="middle" font-size="12" fill="#4b5563">2</text>
+  <text x="516" y="64" text-anchor="middle" font-size="12" fill="#4b5563">3</text>
+  <text x="562" y="64" text-anchor="middle" font-size="12" fill="#4b5563">4</text>
+  <text x="343" y="100" text-anchor="middle" font-size="12" fill="#4b5563">0</text>
+  <rect x="355" y="72" width="46" height="46" fill="#93c5fd" stroke="#1d4ed8" stroke-width="1.5"/>
+  <text x="378" y="100" text-anchor="middle" font-weight="700" fill="#111">1</text>
+  <rect x="401" y="72" width="46" height="46" fill="#93c5fd" stroke="#1d4ed8" stroke-width="1.5"/>
+  <text x="424" y="100" text-anchor="middle" font-weight="700" fill="#111">1</text>
+  <rect x="447" y="72" width="46" height="46" fill="#f9fafb" stroke="#9ca3af" stroke-width="1.5"/>
+  <text x="470" y="100" text-anchor="middle" fill="#9ca3af">0</text>
+  <rect x="493" y="72" width="46" height="46" fill="#f9fafb" stroke="#9ca3af" stroke-width="1.5"/>
+  <text x="516" y="100" text-anchor="middle" fill="#9ca3af">0</text>
+  <rect x="539" y="72" width="46" height="46" fill="#f9fafb" stroke="#9ca3af" stroke-width="1.5"/>
+  <text x="562" y="100" text-anchor="middle" fill="#9ca3af">0</text>
+  <text x="343" y="146" text-anchor="middle" font-size="12" fill="#4b5563">1</text>
+  <rect x="355" y="118" width="46" height="46" fill="#93c5fd" stroke="#1d4ed8" stroke-width="1.5"/>
+  <text x="378" y="146" text-anchor="middle" font-weight="700" fill="#111">1</text>
+  <rect x="401" y="118" width="46" height="46" fill="#93c5fd" stroke="#1d4ed8" stroke-width="1.5"/>
+  <text x="424" y="146" text-anchor="middle" font-weight="700" fill="#111">1</text>
+  <rect x="447" y="118" width="46" height="46" fill="#f9fafb" stroke="#9ca3af" stroke-width="1.5"/>
+  <text x="470" y="146" text-anchor="middle" fill="#9ca3af">0</text>
+  <rect x="493" y="118" width="46" height="46" fill="#f9fafb" stroke="#9ca3af" stroke-width="1.5"/>
+  <text x="516" y="146" text-anchor="middle" fill="#9ca3af">0</text>
+  <rect x="539" y="118" width="46" height="46" fill="#f9fafb" stroke="#9ca3af" stroke-width="1.5"/>
+  <text x="562" y="146" text-anchor="middle" fill="#9ca3af">0</text>
+  <text x="343" y="192" text-anchor="middle" font-size="12" fill="#4b5563">2</text>
+  <rect x="355" y="164" width="46" height="46" fill="#f9fafb" stroke="#9ca3af" stroke-width="1.5"/>
+  <text x="378" y="192" text-anchor="middle" fill="#9ca3af">0</text>
+  <rect x="401" y="164" width="46" height="46" fill="#f9fafb" stroke="#9ca3af" stroke-width="1.5"/>
+  <text x="424" y="192" text-anchor="middle" fill="#9ca3af">0</text>
+  <rect x="447" y="164" width="46" height="46" fill="#86efac" stroke="#15803d" stroke-width="1.5"/>
+  <text x="470" y="192" text-anchor="middle" font-weight="700" fill="#111">1</text>
+  <rect x="493" y="164" width="46" height="46" fill="#f9fafb" stroke="#9ca3af" stroke-width="1.5"/>
+  <text x="516" y="192" text-anchor="middle" fill="#9ca3af">0</text>
+  <rect x="539" y="164" width="46" height="46" fill="#f9fafb" stroke="#9ca3af" stroke-width="1.5"/>
+  <text x="562" y="192" text-anchor="middle" fill="#9ca3af">0</text>
+  <text x="343" y="238" text-anchor="middle" font-size="12" fill="#4b5563">3</text>
+  <rect x="355" y="210" width="46" height="46" fill="#f9fafb" stroke="#9ca3af" stroke-width="1.5"/>
+  <text x="378" y="238" text-anchor="middle" fill="#9ca3af">0</text>
+  <rect x="401" y="210" width="46" height="46" fill="#f9fafb" stroke="#9ca3af" stroke-width="1.5"/>
+  <text x="424" y="238" text-anchor="middle" fill="#9ca3af">0</text>
+  <rect x="447" y="210" width="46" height="46" fill="#f9fafb" stroke="#9ca3af" stroke-width="1.5"/>
+  <text x="470" y="238" text-anchor="middle" fill="#9ca3af">0</text>
+  <rect x="493" y="210" width="46" height="46" fill="#fdba74" stroke="#c2410c" stroke-width="1.5"/>
+  <text x="516" y="238" text-anchor="middle" font-weight="700" fill="#111">1</text>
+  <rect x="539" y="210" width="46" height="46" fill="#fdba74" stroke="#c2410c" stroke-width="1.5"/>
+  <text x="562" y="238" text-anchor="middle" font-weight="700" fill="#111">1</text>
+  <text x="470" y="296" text-anchor="middle" font-size="13" fill="#374151">3 islands = 3 connected components</text>
+  <text x="470" y="316" text-anchor="middle" font-size="13" fill="#374151">each colour is one DFS / BFS flood</text>
+</svg>

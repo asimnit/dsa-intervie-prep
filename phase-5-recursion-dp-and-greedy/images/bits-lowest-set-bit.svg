@@ -1,0 +1,129 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="400" viewBox="0 0 760 400" font-family="Segoe UI, Arial, sans-serif" font-size="14">
+  <defs>
+    <marker id="mg" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#4b5563"/></marker>
+    <marker id="mb" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#1d4ed8"/></marker>
+    <marker id="mn" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#15803d"/></marker>
+    <marker id="mo" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#c2410c"/></marker>
+  </defs>
+  <rect x="0" y="0" width="760" height="400" fill="#ffffff"/>
+  <text x="380" y="26" text-anchor="middle" fill="#111" font-size="16" font-weight="700">The two lowest-set-bit tricks on x = 12</text>
+  <text x="268.0" y="56" text-anchor="middle" fill="#374151" font-size="12">7</text>
+  <text x="304.0" y="56" text-anchor="middle" fill="#374151" font-size="12">6</text>
+  <text x="340.0" y="56" text-anchor="middle" fill="#374151" font-size="12">5</text>
+  <text x="376.0" y="56" text-anchor="middle" fill="#374151" font-size="12">4</text>
+  <text x="412.0" y="56" text-anchor="middle" fill="#374151" font-size="12">3</text>
+  <text x="448.0" y="56" text-anchor="middle" fill="#374151" font-size="12">2</text>
+  <text x="484.0" y="56" text-anchor="middle" fill="#374151" font-size="12">1</text>
+  <text x="520.0" y="56" text-anchor="middle" fill="#374151" font-size="12">0</text>
+  <text x="236" y="56" text-anchor="end" fill="#374151" font-size="12">bit position</text>
+  <text x="236" y="88" text-anchor="end" fill="#111" font-size="13">x = 12</text>
+  <rect x="250" y="66" width="36" height="32" rx="0" fill="#f9fafb" stroke="#4b5563" stroke-width="1.5"/>
+  <text x="268.0" y="88" text-anchor="middle" fill="#111">0</text>
+  <rect x="286" y="66" width="36" height="32" rx="0" fill="#f9fafb" stroke="#4b5563" stroke-width="1.5"/>
+  <text x="304.0" y="88" text-anchor="middle" fill="#111">0</text>
+  <rect x="322" y="66" width="36" height="32" rx="0" fill="#f9fafb" stroke="#4b5563" stroke-width="1.5"/>
+  <text x="340.0" y="88" text-anchor="middle" fill="#111">0</text>
+  <rect x="358" y="66" width="36" height="32" rx="0" fill="#f9fafb" stroke="#4b5563" stroke-width="1.5"/>
+  <text x="376.0" y="88" text-anchor="middle" fill="#111">0</text>
+  <rect x="394" y="66" width="36" height="32" rx="0" fill="#dbeafe" stroke="#1d4ed8" stroke-width="1.5"/>
+  <text x="412.0" y="88" text-anchor="middle" fill="#111" font-weight="700">1</text>
+  <rect x="430" y="66" width="36" height="32" rx="0" fill="#ffedd5" stroke="#c2410c" stroke-width="1.5"/>
+  <text x="448.0" y="88" text-anchor="middle" fill="#111" font-weight="700">1</text>
+  <rect x="466" y="66" width="36" height="32" rx="0" fill="#f9fafb" stroke="#4b5563" stroke-width="1.5"/>
+  <text x="484.0" y="88" text-anchor="middle" fill="#111">0</text>
+  <rect x="502" y="66" width="36" height="32" rx="0" fill="#f9fafb" stroke="#4b5563" stroke-width="1.5"/>
+  <text x="520.0" y="88" text-anchor="middle" fill="#111">0</text>
+  <text x="552" y="88" text-anchor="start" fill="#374151" font-size="13">lowest set bit is bit 2</text>
+  <text x="236" y="128" text-anchor="end" fill="#111" font-size="13">x - 1 = 11</text>
+  <rect x="250" y="106" width="36" height="32" rx="0" fill="#f9fafb" stroke="#4b5563" stroke-width="1.5"/>
+  <text x="268.0" y="128" text-anchor="middle" fill="#111">0</text>
+  <rect x="286" y="106" width="36" height="32" rx="0" fill="#f9fafb" stroke="#4b5563" stroke-width="1.5"/>
+  <text x="304.0" y="128" text-anchor="middle" fill="#111">0</text>
+  <rect x="322" y="106" width="36" height="32" rx="0" fill="#f9fafb" stroke="#4b5563" stroke-width="1.5"/>
+  <text x="340.0" y="128" text-anchor="middle" fill="#111">0</text>
+  <rect x="358" y="106" width="36" height="32" rx="0" fill="#f9fafb" stroke="#4b5563" stroke-width="1.5"/>
+  <text x="376.0" y="128" text-anchor="middle" fill="#111">0</text>
+  <rect x="394" y="106" width="36" height="32" rx="0" fill="#dbeafe" stroke="#1d4ed8" stroke-width="1.5"/>
+  <text x="412.0" y="128" text-anchor="middle" fill="#111" font-weight="700">1</text>
+  <rect x="430" y="106" width="36" height="32" rx="0" fill="#ffedd5" stroke="#c2410c" stroke-width="1.5"/>
+  <text x="448.0" y="128" text-anchor="middle" fill="#111">0</text>
+  <rect x="466" y="106" width="36" height="32" rx="0" fill="#dbeafe" stroke="#1d4ed8" stroke-width="1.5"/>
+  <text x="484.0" y="128" text-anchor="middle" fill="#111" font-weight="700">1</text>
+  <rect x="502" y="106" width="36" height="32" rx="0" fill="#dbeafe" stroke="#1d4ed8" stroke-width="1.5"/>
+  <text x="520.0" y="128" text-anchor="middle" fill="#111" font-weight="700">1</text>
+  <text x="552" y="128" text-anchor="start" fill="#374151" font-size="13">bit 2 off, bits below on</text>
+  <text x="236" y="168" text-anchor="end" fill="#111" font-size="13">x &amp; (x - 1) = 8</text>
+  <rect x="250" y="146" width="36" height="32" rx="0" fill="#f9fafb" stroke="#4b5563" stroke-width="1.5"/>
+  <text x="268.0" y="168" text-anchor="middle" fill="#111">0</text>
+  <rect x="286" y="146" width="36" height="32" rx="0" fill="#f9fafb" stroke="#4b5563" stroke-width="1.5"/>
+  <text x="304.0" y="168" text-anchor="middle" fill="#111">0</text>
+  <rect x="322" y="146" width="36" height="32" rx="0" fill="#f9fafb" stroke="#4b5563" stroke-width="1.5"/>
+  <text x="340.0" y="168" text-anchor="middle" fill="#111">0</text>
+  <rect x="358" y="146" width="36" height="32" rx="0" fill="#f9fafb" stroke="#4b5563" stroke-width="1.5"/>
+  <text x="376.0" y="168" text-anchor="middle" fill="#111">0</text>
+  <rect x="394" y="146" width="36" height="32" rx="0" fill="#dbeafe" stroke="#1d4ed8" stroke-width="1.5"/>
+  <text x="412.0" y="168" text-anchor="middle" fill="#111" font-weight="700">1</text>
+  <rect x="430" y="146" width="36" height="32" rx="0" fill="#ffedd5" stroke="#c2410c" stroke-width="1.5"/>
+  <text x="448.0" y="168" text-anchor="middle" fill="#111">0</text>
+  <rect x="466" y="146" width="36" height="32" rx="0" fill="#f9fafb" stroke="#4b5563" stroke-width="1.5"/>
+  <text x="484.0" y="168" text-anchor="middle" fill="#111">0</text>
+  <rect x="502" y="146" width="36" height="32" rx="0" fill="#f9fafb" stroke="#4b5563" stroke-width="1.5"/>
+  <text x="520.0" y="168" text-anchor="middle" fill="#111">0</text>
+  <text x="552" y="168" text-anchor="start" fill="#374151" font-size="13">lowest set bit cleared</text>
+  <line x1="60" y1="196" x2="700" y2="196" stroke="#9ca3af" stroke-width="1" stroke-dasharray="5 4"/>
+  <text x="236" y="234" text-anchor="end" fill="#111" font-size="13">x = 12</text>
+  <rect x="250" y="212" width="36" height="32" rx="0" fill="#f9fafb" stroke="#4b5563" stroke-width="1.5"/>
+  <text x="268.0" y="234" text-anchor="middle" fill="#111">0</text>
+  <rect x="286" y="212" width="36" height="32" rx="0" fill="#f9fafb" stroke="#4b5563" stroke-width="1.5"/>
+  <text x="304.0" y="234" text-anchor="middle" fill="#111">0</text>
+  <rect x="322" y="212" width="36" height="32" rx="0" fill="#f9fafb" stroke="#4b5563" stroke-width="1.5"/>
+  <text x="340.0" y="234" text-anchor="middle" fill="#111">0</text>
+  <rect x="358" y="212" width="36" height="32" rx="0" fill="#f9fafb" stroke="#4b5563" stroke-width="1.5"/>
+  <text x="376.0" y="234" text-anchor="middle" fill="#111">0</text>
+  <rect x="394" y="212" width="36" height="32" rx="0" fill="#dbeafe" stroke="#1d4ed8" stroke-width="1.5"/>
+  <text x="412.0" y="234" text-anchor="middle" fill="#111" font-weight="700">1</text>
+  <rect x="430" y="212" width="36" height="32" rx="0" fill="#ffedd5" stroke="#c2410c" stroke-width="1.5"/>
+  <text x="448.0" y="234" text-anchor="middle" fill="#111" font-weight="700">1</text>
+  <rect x="466" y="212" width="36" height="32" rx="0" fill="#f9fafb" stroke="#4b5563" stroke-width="1.5"/>
+  <text x="484.0" y="234" text-anchor="middle" fill="#111">0</text>
+  <rect x="502" y="212" width="36" height="32" rx="0" fill="#f9fafb" stroke="#4b5563" stroke-width="1.5"/>
+  <text x="520.0" y="234" text-anchor="middle" fill="#111">0</text>
+  <text x="236" y="274" text-anchor="end" fill="#111" font-size="13">-x = ~x + 1</text>
+  <rect x="250" y="252" width="36" height="32" rx="0" fill="#dbeafe" stroke="#1d4ed8" stroke-width="1.5"/>
+  <text x="268.0" y="274" text-anchor="middle" fill="#111" font-weight="700">1</text>
+  <rect x="286" y="252" width="36" height="32" rx="0" fill="#dbeafe" stroke="#1d4ed8" stroke-width="1.5"/>
+  <text x="304.0" y="274" text-anchor="middle" fill="#111" font-weight="700">1</text>
+  <rect x="322" y="252" width="36" height="32" rx="0" fill="#dbeafe" stroke="#1d4ed8" stroke-width="1.5"/>
+  <text x="340.0" y="274" text-anchor="middle" fill="#111" font-weight="700">1</text>
+  <rect x="358" y="252" width="36" height="32" rx="0" fill="#dbeafe" stroke="#1d4ed8" stroke-width="1.5"/>
+  <text x="376.0" y="274" text-anchor="middle" fill="#111" font-weight="700">1</text>
+  <rect x="394" y="252" width="36" height="32" rx="0" fill="#f9fafb" stroke="#4b5563" stroke-width="1.5"/>
+  <text x="412.0" y="274" text-anchor="middle" fill="#111">0</text>
+  <rect x="430" y="252" width="36" height="32" rx="0" fill="#ffedd5" stroke="#c2410c" stroke-width="1.5"/>
+  <text x="448.0" y="274" text-anchor="middle" fill="#111" font-weight="700">1</text>
+  <rect x="466" y="252" width="36" height="32" rx="0" fill="#f9fafb" stroke="#4b5563" stroke-width="1.5"/>
+  <text x="484.0" y="274" text-anchor="middle" fill="#111">0</text>
+  <rect x="502" y="252" width="36" height="32" rx="0" fill="#f9fafb" stroke="#4b5563" stroke-width="1.5"/>
+  <text x="520.0" y="274" text-anchor="middle" fill="#111">0</text>
+  <text x="552" y="274" text-anchor="start" fill="#374151" font-size="13">same up to bit 2, flipped above</text>
+  <text x="236" y="314" text-anchor="end" fill="#111" font-size="13">x &amp; -x = 4</text>
+  <rect x="250" y="292" width="36" height="32" rx="0" fill="#f9fafb" stroke="#4b5563" stroke-width="1.5"/>
+  <text x="268.0" y="314" text-anchor="middle" fill="#111">0</text>
+  <rect x="286" y="292" width="36" height="32" rx="0" fill="#f9fafb" stroke="#4b5563" stroke-width="1.5"/>
+  <text x="304.0" y="314" text-anchor="middle" fill="#111">0</text>
+  <rect x="322" y="292" width="36" height="32" rx="0" fill="#f9fafb" stroke="#4b5563" stroke-width="1.5"/>
+  <text x="340.0" y="314" text-anchor="middle" fill="#111">0</text>
+  <rect x="358" y="292" width="36" height="32" rx="0" fill="#f9fafb" stroke="#4b5563" stroke-width="1.5"/>
+  <text x="376.0" y="314" text-anchor="middle" fill="#111">0</text>
+  <rect x="394" y="292" width="36" height="32" rx="0" fill="#f9fafb" stroke="#4b5563" stroke-width="1.5"/>
+  <text x="412.0" y="314" text-anchor="middle" fill="#111">0</text>
+  <rect x="430" y="292" width="36" height="32" rx="0" fill="#ffedd5" stroke="#c2410c" stroke-width="1.5"/>
+  <text x="448.0" y="314" text-anchor="middle" fill="#111" font-weight="700">1</text>
+  <rect x="466" y="292" width="36" height="32" rx="0" fill="#f9fafb" stroke="#4b5563" stroke-width="1.5"/>
+  <text x="484.0" y="314" text-anchor="middle" fill="#111">0</text>
+  <rect x="502" y="292" width="36" height="32" rx="0" fill="#f9fafb" stroke="#4b5563" stroke-width="1.5"/>
+  <text x="520.0" y="314" text-anchor="middle" fill="#111">0</text>
+  <text x="552" y="314" text-anchor="start" fill="#374151" font-size="13">lowest set bit isolated</text>
+  <text x="380" y="356" text-anchor="middle" fill="#374151" font-size="13">Orange column = the lowest set bit. Subtracting 1 flips it and everything below it;</text>
+  <text x="380" y="376" text-anchor="middle" fill="#374151" font-size="13">negating keeps it and flips everything above it.</text>
+</svg>

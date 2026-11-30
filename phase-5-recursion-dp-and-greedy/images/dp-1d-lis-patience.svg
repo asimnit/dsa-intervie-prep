@@ -1,0 +1,71 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="440" viewBox="0 0 760 440" font-family="Segoe UI, Arial, sans-serif" font-size="14">
+  <defs>
+    <marker id="m_blue" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 0L10 5L0 10z" fill="#1d4ed8"/></marker>
+    <marker id="m_green" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 0L10 5L0 10z" fill="#15803d"/></marker>
+    <marker id="m_orange" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 0L10 5L0 10z" fill="#c2410c"/></marker>
+    <marker id="m_purple" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 0L10 5L0 10z" fill="#7e22ce"/></marker>
+    <marker id="m_red" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 0L10 5L0 10z" fill="#b91c1c"/></marker>
+    <marker id="m_grey" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 0L10 5L0 10z" fill="#4b5563"/></marker>
+  </defs>
+  <rect x="0" y="0" width="760" height="440" fill="#ffffff"/>
+  <text x="380" y="30" text-anchor="middle" font-size="16" font-weight="700" fill="#111">LIS by patience sorting: nums = [10, 9, 2, 5, 3, 7, 101, 18]</text>
+  <text x="30" y="66" font-weight="600" fill="#374151">step and incoming x</text>
+  <text x="280" y="66" text-anchor="middle" font-size="13" fill="#374151">tails[0]</text>
+  <text x="340" y="66" text-anchor="middle" font-size="13" fill="#374151">tails[1]</text>
+  <text x="400" y="66" text-anchor="middle" font-size="13" fill="#374151">tails[2]</text>
+  <text x="460" y="66" text-anchor="middle" font-size="13" fill="#374151">tails[3]</text>
+  <text x="520" y="66" font-weight="600" fill="#374151">what happened</text>
+  <text x="30" y="99" fill="#111">step 1:  x = 10</text>
+  <rect x="250" y="78" width="60" height="32" fill="#86efac" stroke="#15803d" stroke-width="2"/>
+  <text x="280" y="99" text-anchor="middle" font-weight="700" fill="#111">10</text>
+  <text x="520" y="99" fill="#15803d">append</text>
+  <text x="30" y="141" fill="#111">step 2:  x = 9</text>
+  <rect x="250" y="120" width="60" height="32" fill="#fdba74" stroke="#c2410c" stroke-width="2"/>
+  <text x="280" y="141" text-anchor="middle" font-weight="700" fill="#111">9</text>
+  <text x="520" y="141" fill="#c2410c">replace tails[0]: 10 -&gt; 9</text>
+  <text x="30" y="183" fill="#111">step 3:  x = 2</text>
+  <rect x="250" y="162" width="60" height="32" fill="#fdba74" stroke="#c2410c" stroke-width="2"/>
+  <text x="280" y="183" text-anchor="middle" font-weight="700" fill="#111">2</text>
+  <text x="520" y="183" fill="#c2410c">replace tails[0]: 9 -&gt; 2</text>
+  <text x="30" y="225" fill="#111">step 4:  x = 5</text>
+  <rect x="250" y="204" width="60" height="32" fill="#dbeafe" stroke="#1d4ed8" stroke-width="1.5"/>
+  <text x="280" y="225" text-anchor="middle" fill="#111">2</text>
+  <rect x="310" y="204" width="60" height="32" fill="#86efac" stroke="#15803d" stroke-width="2"/>
+  <text x="340" y="225" text-anchor="middle" font-weight="700" fill="#111">5</text>
+  <text x="520" y="225" fill="#15803d">append</text>
+  <text x="30" y="267" fill="#111">step 5:  x = 3</text>
+  <rect x="250" y="246" width="60" height="32" fill="#dbeafe" stroke="#1d4ed8" stroke-width="1.5"/>
+  <text x="280" y="267" text-anchor="middle" fill="#111">2</text>
+  <rect x="310" y="246" width="60" height="32" fill="#fdba74" stroke="#c2410c" stroke-width="2"/>
+  <text x="340" y="267" text-anchor="middle" font-weight="700" fill="#111">3</text>
+  <text x="520" y="267" fill="#c2410c">replace tails[1]: 5 -&gt; 3</text>
+  <text x="30" y="309" fill="#111">step 6:  x = 7</text>
+  <rect x="250" y="288" width="60" height="32" fill="#dbeafe" stroke="#1d4ed8" stroke-width="1.5"/>
+  <text x="280" y="309" text-anchor="middle" fill="#111">2</text>
+  <rect x="310" y="288" width="60" height="32" fill="#dbeafe" stroke="#1d4ed8" stroke-width="1.5"/>
+  <text x="340" y="309" text-anchor="middle" fill="#111">3</text>
+  <rect x="370" y="288" width="60" height="32" fill="#86efac" stroke="#15803d" stroke-width="2"/>
+  <text x="400" y="309" text-anchor="middle" font-weight="700" fill="#111">7</text>
+  <text x="520" y="309" fill="#15803d">append</text>
+  <text x="30" y="351" fill="#111">step 7:  x = 101</text>
+  <rect x="250" y="330" width="60" height="32" fill="#dbeafe" stroke="#1d4ed8" stroke-width="1.5"/>
+  <text x="280" y="351" text-anchor="middle" fill="#111">2</text>
+  <rect x="310" y="330" width="60" height="32" fill="#dbeafe" stroke="#1d4ed8" stroke-width="1.5"/>
+  <text x="340" y="351" text-anchor="middle" fill="#111">3</text>
+  <rect x="370" y="330" width="60" height="32" fill="#dbeafe" stroke="#1d4ed8" stroke-width="1.5"/>
+  <text x="400" y="351" text-anchor="middle" fill="#111">7</text>
+  <rect x="430" y="330" width="60" height="32" fill="#86efac" stroke="#15803d" stroke-width="2"/>
+  <text x="460" y="351" text-anchor="middle" font-weight="700" fill="#111">101</text>
+  <text x="520" y="351" fill="#15803d">append</text>
+  <text x="30" y="393" fill="#111">step 8:  x = 18</text>
+  <rect x="250" y="372" width="60" height="32" fill="#dbeafe" stroke="#1d4ed8" stroke-width="1.5"/>
+  <text x="280" y="393" text-anchor="middle" fill="#111">2</text>
+  <rect x="310" y="372" width="60" height="32" fill="#dbeafe" stroke="#1d4ed8" stroke-width="1.5"/>
+  <text x="340" y="393" text-anchor="middle" fill="#111">3</text>
+  <rect x="370" y="372" width="60" height="32" fill="#dbeafe" stroke="#1d4ed8" stroke-width="1.5"/>
+  <text x="400" y="393" text-anchor="middle" fill="#111">7</text>
+  <rect x="430" y="372" width="60" height="32" fill="#fdba74" stroke="#c2410c" stroke-width="2"/>
+  <text x="460" y="393" text-anchor="middle" font-weight="700" fill="#111">18</text>
+  <text x="520" y="393" fill="#c2410c">replace tails[3]: 101 -&gt; 18</text>
+  <text x="30" y="428" font-size="13" fill="#374151">Answer = number of piles = length of tails = 4.  Green = new pile, orange = smaller top on an old pile.</text>
+</svg>

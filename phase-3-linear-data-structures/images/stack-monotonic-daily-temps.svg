@@ -1,0 +1,101 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="740" height="510" viewBox="0 0 740 510" font-family="Segoe UI, Arial, sans-serif" font-size="14">
+  <defs>
+    <marker id="m-blue" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 0L10 5L0 10z" fill="#1d4ed8"/></marker>
+    <marker id="m-green" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 0L10 5L0 10z" fill="#15803d"/></marker>
+    <marker id="m-orange" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 0L10 5L0 10z" fill="#c2410c"/></marker>
+    <marker id="m-purple" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 0L10 5L0 10z" fill="#7e22ce"/></marker>
+    <marker id="m-red" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 0L10 5L0 10z" fill="#b91c1c"/></marker>
+    <marker id="m-grey" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 0L10 5L0 10z" fill="#4b5563"/></marker>
+  </defs>
+  <rect x="0" y="0" width="740" height="510" fill="#ffffff"/>
+  <text x="140" y="22" text-anchor="end" fill="#374151" font-size="12">index</text>
+  <text x="182" y="22" text-anchor="middle" fill="#374151" font-size="12">0</text>
+  <rect x="150" y="30" width="64" height="34" rx="4" fill="#dbeafe" stroke="#1d4ed8" stroke-width="2"/>
+  <text x="182" y="52" text-anchor="middle" fill="#111" font-weight="700">73</text>
+  <rect x="150" y="72" width="64" height="34" rx="4" fill="#dcfce7" stroke="#15803d" stroke-width="2"/>
+  <text x="182" y="94" text-anchor="middle" fill="#111" font-weight="700">1</text>
+  <text x="246" y="22" text-anchor="middle" fill="#374151" font-size="12">1</text>
+  <rect x="214" y="30" width="64" height="34" rx="4" fill="#dbeafe" stroke="#1d4ed8" stroke-width="2"/>
+  <text x="246" y="52" text-anchor="middle" fill="#111" font-weight="700">74</text>
+  <rect x="214" y="72" width="64" height="34" rx="4" fill="#dcfce7" stroke="#15803d" stroke-width="2"/>
+  <text x="246" y="94" text-anchor="middle" fill="#111" font-weight="700">1</text>
+  <text x="310" y="22" text-anchor="middle" fill="#374151" font-size="12">2</text>
+  <rect x="278" y="30" width="64" height="34" rx="4" fill="#dbeafe" stroke="#1d4ed8" stroke-width="2"/>
+  <text x="310" y="52" text-anchor="middle" fill="#111" font-weight="700">75</text>
+  <rect x="278" y="72" width="64" height="34" rx="4" fill="#dcfce7" stroke="#15803d" stroke-width="2"/>
+  <text x="310" y="94" text-anchor="middle" fill="#111" font-weight="700">4</text>
+  <text x="374" y="22" text-anchor="middle" fill="#374151" font-size="12">3</text>
+  <rect x="342" y="30" width="64" height="34" rx="4" fill="#dbeafe" stroke="#1d4ed8" stroke-width="2"/>
+  <text x="374" y="52" text-anchor="middle" fill="#111" font-weight="700">71</text>
+  <rect x="342" y="72" width="64" height="34" rx="4" fill="#dcfce7" stroke="#15803d" stroke-width="2"/>
+  <text x="374" y="94" text-anchor="middle" fill="#111" font-weight="700">2</text>
+  <text x="438" y="22" text-anchor="middle" fill="#374151" font-size="12">4</text>
+  <rect x="406" y="30" width="64" height="34" rx="4" fill="#dbeafe" stroke="#1d4ed8" stroke-width="2"/>
+  <text x="438" y="52" text-anchor="middle" fill="#111" font-weight="700">69</text>
+  <rect x="406" y="72" width="64" height="34" rx="4" fill="#dcfce7" stroke="#15803d" stroke-width="2"/>
+  <text x="438" y="94" text-anchor="middle" fill="#111" font-weight="700">1</text>
+  <text x="502" y="22" text-anchor="middle" fill="#374151" font-size="12">5</text>
+  <rect x="470" y="30" width="64" height="34" rx="4" fill="#dbeafe" stroke="#1d4ed8" stroke-width="2"/>
+  <text x="502" y="52" text-anchor="middle" fill="#111" font-weight="700">72</text>
+  <rect x="470" y="72" width="64" height="34" rx="4" fill="#dcfce7" stroke="#15803d" stroke-width="2"/>
+  <text x="502" y="94" text-anchor="middle" fill="#111" font-weight="700">1</text>
+  <text x="566" y="22" text-anchor="middle" fill="#374151" font-size="12">6</text>
+  <rect x="534" y="30" width="64" height="34" rx="4" fill="#dbeafe" stroke="#1d4ed8" stroke-width="2"/>
+  <text x="566" y="52" text-anchor="middle" fill="#111" font-weight="700">76</text>
+  <rect x="534" y="72" width="64" height="34" rx="4" fill="#dcfce7" stroke="#15803d" stroke-width="2"/>
+  <text x="566" y="94" text-anchor="middle" fill="#111" font-weight="700">0</text>
+  <text x="630" y="22" text-anchor="middle" fill="#374151" font-size="12">7</text>
+  <rect x="598" y="30" width="64" height="34" rx="4" fill="#dbeafe" stroke="#1d4ed8" stroke-width="2"/>
+  <text x="630" y="52" text-anchor="middle" fill="#111" font-weight="700">73</text>
+  <rect x="598" y="72" width="64" height="34" rx="4" fill="#dcfce7" stroke="#15803d" stroke-width="2"/>
+  <text x="630" y="94" text-anchor="middle" fill="#111" font-weight="700">0</text>
+  <text x="140" y="52" text-anchor="end" fill="#111" font-weight="700">temps</text>
+  <text x="140" y="94" text-anchor="end" fill="#111" font-weight="700">answer</text>
+  <text x="20" y="140" text-anchor="start" fill="#374151" font-size="13" font-weight="700">step</text>
+  <text x="150" y="140" text-anchor="start" fill="#374151" font-size="13" font-weight="700">stack after step: index (temp)</text>
+  <text x="380" y="140" text-anchor="start" fill="#374151" font-size="13" font-weight="700">what happened</text>
+  <line x1="20" y1="148" x2="720" y2="148" stroke="#4b5563" stroke-width="1"/>
+  <text x="20" y="176" text-anchor="start" fill="#111">i = 0, t = 73</text>
+  <rect x="150" y="156" width="66" height="30" rx="4" fill="#ffedd5" stroke="#c2410c" stroke-width="2"/>
+  <text x="183" y="176" text-anchor="middle" fill="#111" font-size="13" font-weight="700">0 (73)</text>
+  <text x="380" y="176" text-anchor="start" fill="#374151" font-size="13">stack empty, push 0</text>
+  <text x="20" y="216" text-anchor="start" fill="#111">i = 1, t = 74</text>
+  <rect x="150" y="196" width="66" height="30" rx="4" fill="#ffedd5" stroke="#c2410c" stroke-width="2"/>
+  <text x="183" y="216" text-anchor="middle" fill="#111" font-size="13" font-weight="700">1 (74)</text>
+  <text x="380" y="216" text-anchor="start" fill="#374151" font-size="13">pop 0 (ans[0] = 1 - 0 = 1), push 1</text>
+  <text x="20" y="256" text-anchor="start" fill="#111">i = 2, t = 75</text>
+  <rect x="150" y="236" width="66" height="30" rx="4" fill="#ffedd5" stroke="#c2410c" stroke-width="2"/>
+  <text x="183" y="256" text-anchor="middle" fill="#111" font-size="13" font-weight="700">2 (75)</text>
+  <text x="380" y="256" text-anchor="start" fill="#374151" font-size="13">pop 1 (ans[1] = 2 - 1 = 1), push 2</text>
+  <text x="20" y="296" text-anchor="start" fill="#111">i = 3, t = 71</text>
+  <rect x="150" y="276" width="66" height="30" rx="4" fill="#ffedd5" stroke="#c2410c" stroke-width="2"/>
+  <text x="183" y="296" text-anchor="middle" fill="#111" font-size="13" font-weight="700">2 (75)</text>
+  <rect x="222" y="276" width="66" height="30" rx="4" fill="#ffedd5" stroke="#c2410c" stroke-width="2"/>
+  <text x="255" y="296" text-anchor="middle" fill="#111" font-size="13" font-weight="700">3 (71)</text>
+  <text x="380" y="296" text-anchor="start" fill="#374151" font-size="13">71 is not warmer than 75, push 3</text>
+  <text x="20" y="336" text-anchor="start" fill="#111">i = 4, t = 69</text>
+  <rect x="150" y="316" width="66" height="30" rx="4" fill="#ffedd5" stroke="#c2410c" stroke-width="2"/>
+  <text x="183" y="336" text-anchor="middle" fill="#111" font-size="13" font-weight="700">2 (75)</text>
+  <rect x="222" y="316" width="66" height="30" rx="4" fill="#ffedd5" stroke="#c2410c" stroke-width="2"/>
+  <text x="255" y="336" text-anchor="middle" fill="#111" font-size="13" font-weight="700">3 (71)</text>
+  <rect x="294" y="316" width="66" height="30" rx="4" fill="#ffedd5" stroke="#c2410c" stroke-width="2"/>
+  <text x="327" y="336" text-anchor="middle" fill="#111" font-size="13" font-weight="700">4 (69)</text>
+  <text x="380" y="336" text-anchor="start" fill="#374151" font-size="13">69 is not warmer than 71, push 4</text>
+  <text x="20" y="376" text-anchor="start" fill="#111">i = 5, t = 72</text>
+  <rect x="150" y="356" width="66" height="30" rx="4" fill="#ffedd5" stroke="#c2410c" stroke-width="2"/>
+  <text x="183" y="376" text-anchor="middle" fill="#111" font-size="13" font-weight="700">2 (75)</text>
+  <rect x="222" y="356" width="66" height="30" rx="4" fill="#ffedd5" stroke="#c2410c" stroke-width="2"/>
+  <text x="255" y="376" text-anchor="middle" fill="#111" font-size="13" font-weight="700">5 (72)</text>
+  <text x="380" y="376" text-anchor="start" fill="#374151" font-size="13">pop 4 (ans[4] = 1), pop 3 (ans[3] = 2), push 5</text>
+  <text x="20" y="416" text-anchor="start" fill="#111">i = 6, t = 76</text>
+  <rect x="150" y="396" width="66" height="30" rx="4" fill="#ffedd5" stroke="#c2410c" stroke-width="2"/>
+  <text x="183" y="416" text-anchor="middle" fill="#111" font-size="13" font-weight="700">6 (76)</text>
+  <text x="380" y="416" text-anchor="start" fill="#374151" font-size="13">pop 5 (ans[5] = 1), pop 2 (ans[2] = 4), push 6</text>
+  <text x="20" y="456" text-anchor="start" fill="#111">i = 7, t = 73</text>
+  <rect x="150" y="436" width="66" height="30" rx="4" fill="#ffedd5" stroke="#c2410c" stroke-width="2"/>
+  <text x="183" y="456" text-anchor="middle" fill="#111" font-size="13" font-weight="700">6 (76)</text>
+  <rect x="222" y="436" width="66" height="30" rx="4" fill="#ffedd5" stroke="#c2410c" stroke-width="2"/>
+  <text x="255" y="456" text-anchor="middle" fill="#111" font-size="13" font-weight="700">7 (73)</text>
+  <text x="380" y="456" text-anchor="start" fill="#374151" font-size="13">73 is not warmer than 76, push 7</text>
+  <text x="20" y="494" text-anchor="start" fill="#374151" font-size="13" font-weight="700">Indices 6 and 7 are still on the stack at the end: no warmer day exists, so their answer stays 0.</text>
+</svg>

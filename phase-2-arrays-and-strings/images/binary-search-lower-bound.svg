@@ -1,0 +1,135 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="450" viewBox="0 0 720 450" font-family="Segoe UI, Arial, sans-serif" font-size="14">
+  <defs><marker id="mblue" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 0L10 5L0 10z" fill="#1d4ed8"/></marker><marker id="mgreen" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 0L10 5L0 10z" fill="#15803d"/></marker><marker id="morange" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 0L10 5L0 10z" fill="#c2410c"/></marker><marker id="mpurple" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 0L10 5L0 10z" fill="#7e22ce"/></marker><marker id="mred" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 0L10 5L0 10z" fill="#b91c1c"/></marker><marker id="mgrey" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 0L10 5L0 10z" fill="#4b5563"/></marker></defs>
+  <rect x="0" y="0" width="720" height="450" fill="#ffffff"/>
+  <text x="20" y="28" text-anchor="start" fill="#111" font-weight="700">lowerBound(a, 5): first index with a[i] &gt;= 5, search range is [lo, hi)</text>
+  <text x="20" y="80" text-anchor="start" fill="#111" font-weight="700">step 1</text>
+  <text x="20" y="98" text-anchor="start" fill="#374151" font-size="12">a[4] = 5 &gt;= 5</text>
+  <text x="20" y="114" text-anchor="start" fill="#374151" font-size="12">true: hi = 4</text>
+  <rect x="150" y="64" width="56" height="40" rx="4" fill="#dbeafe" stroke="#1d4ed8" stroke-width="1.5"/>
+  <text x="178.0" y="89.0" text-anchor="middle" fill="#111">1</text>
+  <text x="178" y="58" text-anchor="middle" fill="#6b7280" font-size="11">0</text>
+  <rect x="210" y="64" width="56" height="40" rx="4" fill="#dbeafe" stroke="#1d4ed8" stroke-width="1.5"/>
+  <text x="238.0" y="89.0" text-anchor="middle" fill="#111">3</text>
+  <text x="238" y="58" text-anchor="middle" fill="#6b7280" font-size="11">1</text>
+  <rect x="270" y="64" width="56" height="40" rx="4" fill="#dbeafe" stroke="#1d4ed8" stroke-width="1.5"/>
+  <text x="298.0" y="89.0" text-anchor="middle" fill="#111">5</text>
+  <text x="298" y="58" text-anchor="middle" fill="#6b7280" font-size="11">2</text>
+  <rect x="330" y="64" width="56" height="40" rx="4" fill="#dbeafe" stroke="#1d4ed8" stroke-width="1.5"/>
+  <text x="358.0" y="89.0" text-anchor="middle" fill="#111">5</text>
+  <text x="358" y="58" text-anchor="middle" fill="#6b7280" font-size="11">3</text>
+  <rect x="390" y="64" width="56" height="40" rx="4" fill="#ffedd5" stroke="#c2410c" stroke-width="1.5"/>
+  <text x="418.0" y="89.0" text-anchor="middle" fill="#111" font-weight="700">5</text>
+  <text x="418" y="58" text-anchor="middle" fill="#6b7280" font-size="11">4</text>
+  <rect x="450" y="64" width="56" height="40" rx="4" fill="#dbeafe" stroke="#1d4ed8" stroke-width="1.5"/>
+  <text x="478.0" y="89.0" text-anchor="middle" fill="#111">8</text>
+  <text x="478" y="58" text-anchor="middle" fill="#6b7280" font-size="11">5</text>
+  <rect x="510" y="64" width="56" height="40" rx="4" fill="#dbeafe" stroke="#1d4ed8" stroke-width="1.5"/>
+  <text x="538.0" y="89.0" text-anchor="middle" fill="#111">9</text>
+  <text x="538" y="58" text-anchor="middle" fill="#6b7280" font-size="11">6</text>
+  <rect x="570" y="64" width="56" height="40" rx="4" fill="#dbeafe" stroke="#1d4ed8" stroke-width="1.5"/>
+  <text x="598.0" y="89.0" text-anchor="middle" fill="#111">12</text>
+  <text x="598" y="58" text-anchor="middle" fill="#6b7280" font-size="11">7</text>
+  <rect x="630" y="64" width="56" height="40" rx="4" fill="#f9fafb" stroke="#4b5563" stroke-width="1.5" stroke-dasharray="4 3"/>
+  <text x="658.0" y="89.0" text-anchor="middle" fill="#9ca3af">end</text>
+  <text x="658" y="58" text-anchor="middle" fill="#6b7280" font-size="11">8</text>
+  <text x="178" y="120" text-anchor="middle" fill="#1d4ed8" font-size="12" font-weight="700">lo</text>
+  <text x="418" y="120" text-anchor="middle" fill="#c2410c" font-size="12" font-weight="700">mid</text>
+  <text x="658" y="120" text-anchor="middle" fill="#1d4ed8" font-size="12" font-weight="700">hi</text>
+  <text x="20" y="180" text-anchor="start" fill="#111" font-weight="700">step 2</text>
+  <text x="20" y="198" text-anchor="start" fill="#374151" font-size="12">a[2] = 5 &gt;= 5</text>
+  <text x="20" y="214" text-anchor="start" fill="#374151" font-size="12">true: hi = 2</text>
+  <rect x="150" y="164" width="56" height="40" rx="4" fill="#dbeafe" stroke="#1d4ed8" stroke-width="1.5"/>
+  <text x="178.0" y="189.0" text-anchor="middle" fill="#111">1</text>
+  <text x="178" y="158" text-anchor="middle" fill="#6b7280" font-size="11">0</text>
+  <rect x="210" y="164" width="56" height="40" rx="4" fill="#dbeafe" stroke="#1d4ed8" stroke-width="1.5"/>
+  <text x="238.0" y="189.0" text-anchor="middle" fill="#111">3</text>
+  <text x="238" y="158" text-anchor="middle" fill="#6b7280" font-size="11">1</text>
+  <rect x="270" y="164" width="56" height="40" rx="4" fill="#ffedd5" stroke="#c2410c" stroke-width="1.5"/>
+  <text x="298.0" y="189.0" text-anchor="middle" fill="#111" font-weight="700">5</text>
+  <text x="298" y="158" text-anchor="middle" fill="#6b7280" font-size="11">2</text>
+  <rect x="330" y="164" width="56" height="40" rx="4" fill="#dbeafe" stroke="#1d4ed8" stroke-width="1.5"/>
+  <text x="358.0" y="189.0" text-anchor="middle" fill="#111">5</text>
+  <text x="358" y="158" text-anchor="middle" fill="#6b7280" font-size="11">3</text>
+  <rect x="390" y="164" width="56" height="40" rx="4" fill="#f9fafb" stroke="#4b5563" stroke-width="1.5"/>
+  <text x="418.0" y="189.0" text-anchor="middle" fill="#9ca3af">5</text>
+  <text x="418" y="158" text-anchor="middle" fill="#6b7280" font-size="11">4</text>
+  <rect x="450" y="164" width="56" height="40" rx="4" fill="#f9fafb" stroke="#4b5563" stroke-width="1.5"/>
+  <text x="478.0" y="189.0" text-anchor="middle" fill="#9ca3af">8</text>
+  <text x="478" y="158" text-anchor="middle" fill="#6b7280" font-size="11">5</text>
+  <rect x="510" y="164" width="56" height="40" rx="4" fill="#f9fafb" stroke="#4b5563" stroke-width="1.5"/>
+  <text x="538.0" y="189.0" text-anchor="middle" fill="#9ca3af">9</text>
+  <text x="538" y="158" text-anchor="middle" fill="#6b7280" font-size="11">6</text>
+  <rect x="570" y="164" width="56" height="40" rx="4" fill="#f9fafb" stroke="#4b5563" stroke-width="1.5"/>
+  <text x="598.0" y="189.0" text-anchor="middle" fill="#9ca3af">12</text>
+  <text x="598" y="158" text-anchor="middle" fill="#6b7280" font-size="11">7</text>
+  <rect x="630" y="164" width="56" height="40" rx="4" fill="#f9fafb" stroke="#4b5563" stroke-width="1.5" stroke-dasharray="4 3"/>
+  <text x="658.0" y="189.0" text-anchor="middle" fill="#9ca3af">end</text>
+  <text x="658" y="158" text-anchor="middle" fill="#6b7280" font-size="11">8</text>
+  <text x="178" y="220" text-anchor="middle" fill="#1d4ed8" font-size="12" font-weight="700">lo</text>
+  <text x="298" y="220" text-anchor="middle" fill="#c2410c" font-size="12" font-weight="700">mid</text>
+  <text x="418" y="220" text-anchor="middle" fill="#1d4ed8" font-size="12" font-weight="700">hi</text>
+  <text x="20" y="280" text-anchor="start" fill="#111" font-weight="700">step 3</text>
+  <text x="20" y="298" text-anchor="start" fill="#374151" font-size="12">a[1] = 3 &gt;= 5</text>
+  <text x="20" y="314" text-anchor="start" fill="#374151" font-size="12">false: lo = 2</text>
+  <rect x="150" y="264" width="56" height="40" rx="4" fill="#dbeafe" stroke="#1d4ed8" stroke-width="1.5"/>
+  <text x="178.0" y="289.0" text-anchor="middle" fill="#111">1</text>
+  <text x="178" y="258" text-anchor="middle" fill="#6b7280" font-size="11">0</text>
+  <rect x="210" y="264" width="56" height="40" rx="4" fill="#ffedd5" stroke="#c2410c" stroke-width="1.5"/>
+  <text x="238.0" y="289.0" text-anchor="middle" fill="#111" font-weight="700">3</text>
+  <text x="238" y="258" text-anchor="middle" fill="#6b7280" font-size="11">1</text>
+  <rect x="270" y="264" width="56" height="40" rx="4" fill="#f9fafb" stroke="#4b5563" stroke-width="1.5"/>
+  <text x="298.0" y="289.0" text-anchor="middle" fill="#9ca3af">5</text>
+  <text x="298" y="258" text-anchor="middle" fill="#6b7280" font-size="11">2</text>
+  <rect x="330" y="264" width="56" height="40" rx="4" fill="#f9fafb" stroke="#4b5563" stroke-width="1.5"/>
+  <text x="358.0" y="289.0" text-anchor="middle" fill="#9ca3af">5</text>
+  <text x="358" y="258" text-anchor="middle" fill="#6b7280" font-size="11">3</text>
+  <rect x="390" y="264" width="56" height="40" rx="4" fill="#f9fafb" stroke="#4b5563" stroke-width="1.5"/>
+  <text x="418.0" y="289.0" text-anchor="middle" fill="#9ca3af">5</text>
+  <text x="418" y="258" text-anchor="middle" fill="#6b7280" font-size="11">4</text>
+  <rect x="450" y="264" width="56" height="40" rx="4" fill="#f9fafb" stroke="#4b5563" stroke-width="1.5"/>
+  <text x="478.0" y="289.0" text-anchor="middle" fill="#9ca3af">8</text>
+  <text x="478" y="258" text-anchor="middle" fill="#6b7280" font-size="11">5</text>
+  <rect x="510" y="264" width="56" height="40" rx="4" fill="#f9fafb" stroke="#4b5563" stroke-width="1.5"/>
+  <text x="538.0" y="289.0" text-anchor="middle" fill="#9ca3af">9</text>
+  <text x="538" y="258" text-anchor="middle" fill="#6b7280" font-size="11">6</text>
+  <rect x="570" y="264" width="56" height="40" rx="4" fill="#f9fafb" stroke="#4b5563" stroke-width="1.5"/>
+  <text x="598.0" y="289.0" text-anchor="middle" fill="#9ca3af">12</text>
+  <text x="598" y="258" text-anchor="middle" fill="#6b7280" font-size="11">7</text>
+  <rect x="630" y="264" width="56" height="40" rx="4" fill="#f9fafb" stroke="#4b5563" stroke-width="1.5" stroke-dasharray="4 3"/>
+  <text x="658.0" y="289.0" text-anchor="middle" fill="#9ca3af">end</text>
+  <text x="658" y="258" text-anchor="middle" fill="#6b7280" font-size="11">8</text>
+  <text x="178" y="320" text-anchor="middle" fill="#1d4ed8" font-size="12" font-weight="700">lo</text>
+  <text x="238" y="320" text-anchor="middle" fill="#c2410c" font-size="12" font-weight="700">mid</text>
+  <text x="298" y="320" text-anchor="middle" fill="#1d4ed8" font-size="12" font-weight="700">hi</text>
+  <text x="20" y="380" text-anchor="start" fill="#111" font-weight="700">result</text>
+  <text x="20" y="398" text-anchor="start" fill="#374151" font-size="12">lo == hi == 2</text>
+  <text x="20" y="414" text-anchor="start" fill="#374151" font-size="12">return 2</text>
+  <rect x="150" y="364" width="56" height="40" rx="4" fill="#f9fafb" stroke="#4b5563" stroke-width="1.5"/>
+  <text x="178.0" y="389.0" text-anchor="middle" fill="#9ca3af">1</text>
+  <text x="178" y="358" text-anchor="middle" fill="#6b7280" font-size="11">0</text>
+  <rect x="210" y="364" width="56" height="40" rx="4" fill="#f9fafb" stroke="#4b5563" stroke-width="1.5"/>
+  <text x="238.0" y="389.0" text-anchor="middle" fill="#9ca3af">3</text>
+  <text x="238" y="358" text-anchor="middle" fill="#6b7280" font-size="11">1</text>
+  <rect x="270" y="364" width="56" height="40" rx="4" fill="#dcfce7" stroke="#15803d" stroke-width="1.5"/>
+  <text x="298.0" y="389.0" text-anchor="middle" fill="#111" font-weight="700">5</text>
+  <text x="298" y="358" text-anchor="middle" fill="#6b7280" font-size="11">2</text>
+  <rect x="330" y="364" width="56" height="40" rx="4" fill="#f9fafb" stroke="#4b5563" stroke-width="1.5"/>
+  <text x="358.0" y="389.0" text-anchor="middle" fill="#9ca3af">5</text>
+  <text x="358" y="358" text-anchor="middle" fill="#6b7280" font-size="11">3</text>
+  <rect x="390" y="364" width="56" height="40" rx="4" fill="#f9fafb" stroke="#4b5563" stroke-width="1.5"/>
+  <text x="418.0" y="389.0" text-anchor="middle" fill="#9ca3af">5</text>
+  <text x="418" y="358" text-anchor="middle" fill="#6b7280" font-size="11">4</text>
+  <rect x="450" y="364" width="56" height="40" rx="4" fill="#f9fafb" stroke="#4b5563" stroke-width="1.5"/>
+  <text x="478.0" y="389.0" text-anchor="middle" fill="#9ca3af">8</text>
+  <text x="478" y="358" text-anchor="middle" fill="#6b7280" font-size="11">5</text>
+  <rect x="510" y="364" width="56" height="40" rx="4" fill="#f9fafb" stroke="#4b5563" stroke-width="1.5"/>
+  <text x="538.0" y="389.0" text-anchor="middle" fill="#9ca3af">9</text>
+  <text x="538" y="358" text-anchor="middle" fill="#6b7280" font-size="11">6</text>
+  <rect x="570" y="364" width="56" height="40" rx="4" fill="#f9fafb" stroke="#4b5563" stroke-width="1.5"/>
+  <text x="598.0" y="389.0" text-anchor="middle" fill="#9ca3af">12</text>
+  <text x="598" y="358" text-anchor="middle" fill="#6b7280" font-size="11">7</text>
+  <rect x="630" y="364" width="56" height="40" rx="4" fill="#f9fafb" stroke="#4b5563" stroke-width="1.5" stroke-dasharray="4 3"/>
+  <text x="658.0" y="389.0" text-anchor="middle" fill="#9ca3af">end</text>
+  <text x="658" y="358" text-anchor="middle" fill="#6b7280" font-size="11">8</text>
+  <text x="298" y="420" text-anchor="middle" fill="#1d4ed8" font-size="12" font-weight="700">lo = hi</text>
+</svg>

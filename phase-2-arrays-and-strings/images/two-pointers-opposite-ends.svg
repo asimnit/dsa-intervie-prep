@@ -1,0 +1,98 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="500" viewBox="0 0 760 500" font-family="Segoe UI, Arial, sans-serif" font-size="14">
+  <defs>
+    <marker id="ar" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#4b5563"/></marker>
+  </defs>
+  <rect x="0" y="0" width="760" height="500" fill="#ffffff"/>
+  <text x="380" y="28" text-anchor="middle" fill="#111" font-size="16" font-weight="700">Two Sum II on a sorted array, target = 10</text>
+  <text x="138.0" y="60" text-anchor="middle" fill="#374151" font-size="12">0</text>
+  <text x="194.0" y="60" text-anchor="middle" fill="#374151" font-size="12">1</text>
+  <text x="250.0" y="60" text-anchor="middle" fill="#374151" font-size="12">2</text>
+  <text x="306.0" y="60" text-anchor="middle" fill="#374151" font-size="12">3</text>
+  <text x="362.0" y="60" text-anchor="middle" fill="#374151" font-size="12">4</text>
+  <text x="418.0" y="60" text-anchor="middle" fill="#374151" font-size="12">5</text>
+  <text x="20" y="95" text-anchor="start" fill="#374151" font-size="14">step 1</text>
+  <rect x="110" y="70" width="56" height="40" fill="#dbeafe" stroke="#1d4ed8" stroke-width="1.5"/>
+  <text x="138.0" y="95.0" text-anchor="middle" fill="#111" font-size="15" font-weight="700">1</text>
+  <rect x="166" y="70" width="56" height="40" fill="#ffffff" stroke="#4b5563" stroke-width="1.5"/>
+  <text x="194.0" y="95.0" text-anchor="middle" fill="#111" font-size="15" font-weight="700">3</text>
+  <rect x="222" y="70" width="56" height="40" fill="#ffffff" stroke="#4b5563" stroke-width="1.5"/>
+  <text x="250.0" y="95.0" text-anchor="middle" fill="#111" font-size="15" font-weight="700">4</text>
+  <rect x="278" y="70" width="56" height="40" fill="#ffffff" stroke="#4b5563" stroke-width="1.5"/>
+  <text x="306.0" y="95.0" text-anchor="middle" fill="#111" font-size="15" font-weight="700">6</text>
+  <rect x="334" y="70" width="56" height="40" fill="#ffffff" stroke="#4b5563" stroke-width="1.5"/>
+  <text x="362.0" y="95.0" text-anchor="middle" fill="#111" font-size="15" font-weight="700">8</text>
+  <rect x="390" y="70" width="56" height="40" fill="#ffedd5" stroke="#c2410c" stroke-width="1.5"/>
+  <text x="418.0" y="95.0" text-anchor="middle" fill="#111" font-size="15" font-weight="700">11</text>
+  <text x="138.0" y="128" text-anchor="middle" fill="#1d4ed8" font-size="14" font-weight="700">L</text>
+  <text x="418.0" y="128" text-anchor="middle" fill="#c2410c" font-size="14" font-weight="700">R</text>
+  <text x="470" y="88" text-anchor="start" fill="#111" font-size="14" font-weight="700">1 + 11 = 12 &gt; 10</text>
+  <text x="470" y="108" text-anchor="start" fill="#374151" font-size="14">too big: move R left</text>
+  <text x="20" y="179" text-anchor="start" fill="#374151" font-size="14">step 2</text>
+  <rect x="110" y="154" width="56" height="40" fill="#dbeafe" stroke="#1d4ed8" stroke-width="1.5"/>
+  <text x="138.0" y="179.0" text-anchor="middle" fill="#111" font-size="15" font-weight="700">1</text>
+  <rect x="166" y="154" width="56" height="40" fill="#ffffff" stroke="#4b5563" stroke-width="1.5"/>
+  <text x="194.0" y="179.0" text-anchor="middle" fill="#111" font-size="15" font-weight="700">3</text>
+  <rect x="222" y="154" width="56" height="40" fill="#ffffff" stroke="#4b5563" stroke-width="1.5"/>
+  <text x="250.0" y="179.0" text-anchor="middle" fill="#111" font-size="15" font-weight="700">4</text>
+  <rect x="278" y="154" width="56" height="40" fill="#ffffff" stroke="#4b5563" stroke-width="1.5"/>
+  <text x="306.0" y="179.0" text-anchor="middle" fill="#111" font-size="15" font-weight="700">6</text>
+  <rect x="334" y="154" width="56" height="40" fill="#ffedd5" stroke="#c2410c" stroke-width="1.5"/>
+  <text x="362.0" y="179.0" text-anchor="middle" fill="#111" font-size="15" font-weight="700">8</text>
+  <rect x="390" y="154" width="56" height="40" fill="#f9fafb" stroke="#9ca3af" stroke-width="1.5"/>
+  <text x="418.0" y="179.0" text-anchor="middle" fill="#9ca3af" font-size="15" font-weight="700">11</text>
+  <text x="138.0" y="212" text-anchor="middle" fill="#1d4ed8" font-size="14" font-weight="700">L</text>
+  <text x="362.0" y="212" text-anchor="middle" fill="#c2410c" font-size="14" font-weight="700">R</text>
+  <text x="470" y="172" text-anchor="start" fill="#111" font-size="14" font-weight="700">1 + 8 = 9 &lt; 10</text>
+  <text x="470" y="192" text-anchor="start" fill="#374151" font-size="14">too small: move L right</text>
+  <text x="20" y="263" text-anchor="start" fill="#374151" font-size="14">step 3</text>
+  <rect x="110" y="238" width="56" height="40" fill="#f9fafb" stroke="#9ca3af" stroke-width="1.5"/>
+  <text x="138.0" y="263.0" text-anchor="middle" fill="#9ca3af" font-size="15" font-weight="700">1</text>
+  <rect x="166" y="238" width="56" height="40" fill="#dbeafe" stroke="#1d4ed8" stroke-width="1.5"/>
+  <text x="194.0" y="263.0" text-anchor="middle" fill="#111" font-size="15" font-weight="700">3</text>
+  <rect x="222" y="238" width="56" height="40" fill="#ffffff" stroke="#4b5563" stroke-width="1.5"/>
+  <text x="250.0" y="263.0" text-anchor="middle" fill="#111" font-size="15" font-weight="700">4</text>
+  <rect x="278" y="238" width="56" height="40" fill="#ffffff" stroke="#4b5563" stroke-width="1.5"/>
+  <text x="306.0" y="263.0" text-anchor="middle" fill="#111" font-size="15" font-weight="700">6</text>
+  <rect x="334" y="238" width="56" height="40" fill="#ffedd5" stroke="#c2410c" stroke-width="1.5"/>
+  <text x="362.0" y="263.0" text-anchor="middle" fill="#111" font-size="15" font-weight="700">8</text>
+  <rect x="390" y="238" width="56" height="40" fill="#f9fafb" stroke="#9ca3af" stroke-width="1.5"/>
+  <text x="418.0" y="263.0" text-anchor="middle" fill="#9ca3af" font-size="15" font-weight="700">11</text>
+  <text x="194.0" y="296" text-anchor="middle" fill="#1d4ed8" font-size="14" font-weight="700">L</text>
+  <text x="362.0" y="296" text-anchor="middle" fill="#c2410c" font-size="14" font-weight="700">R</text>
+  <text x="470" y="256" text-anchor="start" fill="#111" font-size="14" font-weight="700">3 + 8 = 11 &gt; 10</text>
+  <text x="470" y="276" text-anchor="start" fill="#374151" font-size="14">too big: move R left</text>
+  <text x="20" y="347" text-anchor="start" fill="#374151" font-size="14">step 4</text>
+  <rect x="110" y="322" width="56" height="40" fill="#f9fafb" stroke="#9ca3af" stroke-width="1.5"/>
+  <text x="138.0" y="347.0" text-anchor="middle" fill="#9ca3af" font-size="15" font-weight="700">1</text>
+  <rect x="166" y="322" width="56" height="40" fill="#dbeafe" stroke="#1d4ed8" stroke-width="1.5"/>
+  <text x="194.0" y="347.0" text-anchor="middle" fill="#111" font-size="15" font-weight="700">3</text>
+  <rect x="222" y="322" width="56" height="40" fill="#ffffff" stroke="#4b5563" stroke-width="1.5"/>
+  <text x="250.0" y="347.0" text-anchor="middle" fill="#111" font-size="15" font-weight="700">4</text>
+  <rect x="278" y="322" width="56" height="40" fill="#ffedd5" stroke="#c2410c" stroke-width="1.5"/>
+  <text x="306.0" y="347.0" text-anchor="middle" fill="#111" font-size="15" font-weight="700">6</text>
+  <rect x="334" y="322" width="56" height="40" fill="#f9fafb" stroke="#9ca3af" stroke-width="1.5"/>
+  <text x="362.0" y="347.0" text-anchor="middle" fill="#9ca3af" font-size="15" font-weight="700">8</text>
+  <rect x="390" y="322" width="56" height="40" fill="#f9fafb" stroke="#9ca3af" stroke-width="1.5"/>
+  <text x="418.0" y="347.0" text-anchor="middle" fill="#9ca3af" font-size="15" font-weight="700">11</text>
+  <text x="194.0" y="380" text-anchor="middle" fill="#1d4ed8" font-size="14" font-weight="700">L</text>
+  <text x="306.0" y="380" text-anchor="middle" fill="#c2410c" font-size="14" font-weight="700">R</text>
+  <text x="470" y="340" text-anchor="start" fill="#111" font-size="14" font-weight="700">3 + 6 = 9 &lt; 10</text>
+  <text x="470" y="360" text-anchor="start" fill="#374151" font-size="14">too small: move L right</text>
+  <text x="20" y="431" text-anchor="start" fill="#374151" font-size="14">step 5</text>
+  <rect x="110" y="406" width="56" height="40" fill="#f9fafb" stroke="#9ca3af" stroke-width="1.5"/>
+  <text x="138.0" y="431.0" text-anchor="middle" fill="#9ca3af" font-size="15" font-weight="700">1</text>
+  <rect x="166" y="406" width="56" height="40" fill="#f9fafb" stroke="#9ca3af" stroke-width="1.5"/>
+  <text x="194.0" y="431.0" text-anchor="middle" fill="#9ca3af" font-size="15" font-weight="700">3</text>
+  <rect x="222" y="406" width="56" height="40" fill="#dcfce7" stroke="#15803d" stroke-width="1.5"/>
+  <text x="250.0" y="431.0" text-anchor="middle" fill="#111" font-size="15" font-weight="700">4</text>
+  <rect x="278" y="406" width="56" height="40" fill="#dcfce7" stroke="#15803d" stroke-width="1.5"/>
+  <text x="306.0" y="431.0" text-anchor="middle" fill="#111" font-size="15" font-weight="700">6</text>
+  <rect x="334" y="406" width="56" height="40" fill="#f9fafb" stroke="#9ca3af" stroke-width="1.5"/>
+  <text x="362.0" y="431.0" text-anchor="middle" fill="#9ca3af" font-size="15" font-weight="700">8</text>
+  <rect x="390" y="406" width="56" height="40" fill="#f9fafb" stroke="#9ca3af" stroke-width="1.5"/>
+  <text x="418.0" y="431.0" text-anchor="middle" fill="#9ca3af" font-size="15" font-weight="700">11</text>
+  <text x="250.0" y="464" text-anchor="middle" fill="#1d4ed8" font-size="14" font-weight="700">L</text>
+  <text x="306.0" y="464" text-anchor="middle" fill="#c2410c" font-size="14" font-weight="700">R</text>
+  <text x="470" y="424" text-anchor="start" fill="#111" font-size="14" font-weight="700">4 + 6 = 10</text>
+  <text x="470" y="444" text-anchor="start" fill="#15803d" font-size="14">found: answer is indices 2 and 3</text>
+</svg>

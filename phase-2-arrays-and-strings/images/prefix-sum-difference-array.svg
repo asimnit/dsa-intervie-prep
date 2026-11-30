@@ -1,0 +1,72 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="350" viewBox="0 0 760 350" font-family="Segoe UI, Arial, sans-serif" font-size="14">
+  <defs>
+    <marker id="ar" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#4b5563"/></marker>
+  </defs>
+  <rect x="0" y="0" width="760" height="350" fill="#ffffff"/>
+  <text x="380" y="28" text-anchor="middle" fill="#111" font-size="16" font-weight="700">Difference array: each range update touches only 2 cells</text>
+  <text x="232.0" y="60" text-anchor="middle" fill="#374151" font-size="12">flight 1</text>
+  <text x="296.0" y="60" text-anchor="middle" fill="#374151" font-size="12">flight 2</text>
+  <text x="360.0" y="60" text-anchor="middle" fill="#374151" font-size="12">flight 3</text>
+  <text x="424.0" y="60" text-anchor="middle" fill="#374151" font-size="12">flight 4</text>
+  <text x="488.0" y="60" text-anchor="middle" fill="#374151" font-size="12">flight 5</text>
+  <text x="552.0" y="60" text-anchor="middle" fill="#374151" font-size="12">spill</text>
+  <text x="186" y="95" text-anchor="end" fill="#374151" font-size="13">book flights 1-2, 10 seats</text>
+  <rect x="200" y="70" width="64" height="40" fill="#dcfce7" stroke="#15803d" stroke-width="1.5"/>
+  <text x="232.0" y="95.0" text-anchor="middle" fill="#111" font-size="15" font-weight="700">10</text>
+  <rect x="264" y="70" width="64" height="40" fill="#ffffff" stroke="#4b5563" stroke-width="1.5"/>
+  <text x="296.0" y="95.0" text-anchor="middle" fill="#111" font-size="15" font-weight="700">0</text>
+  <rect x="328" y="70" width="64" height="40" fill="#fecaca" stroke="#b91c1c" stroke-width="1.5"/>
+  <text x="360.0" y="95.0" text-anchor="middle" fill="#111" font-size="15" font-weight="700">-10</text>
+  <rect x="392" y="70" width="64" height="40" fill="#ffffff" stroke="#4b5563" stroke-width="1.5"/>
+  <text x="424.0" y="95.0" text-anchor="middle" fill="#111" font-size="15" font-weight="700">0</text>
+  <rect x="456" y="70" width="64" height="40" fill="#ffffff" stroke="#4b5563" stroke-width="1.5"/>
+  <text x="488.0" y="95.0" text-anchor="middle" fill="#111" font-size="15" font-weight="700">0</text>
+  <rect x="520" y="70" width="64" height="40" fill="#ffffff" stroke="#4b5563" stroke-width="1.5"/>
+  <text x="552.0" y="95.0" text-anchor="middle" fill="#111" font-size="15" font-weight="700">0</text>
+  <text x="598" y="95" text-anchor="start" fill="#374151" font-size="13">+10 at 0, -10 at 2</text>
+  <text x="186" y="153" text-anchor="end" fill="#374151" font-size="13">book flights 2-3, 20 seats</text>
+  <rect x="200" y="128" width="64" height="40" fill="#ffffff" stroke="#4b5563" stroke-width="1.5"/>
+  <text x="232.0" y="153.0" text-anchor="middle" fill="#111" font-size="15" font-weight="700">10</text>
+  <rect x="264" y="128" width="64" height="40" fill="#dcfce7" stroke="#15803d" stroke-width="1.5"/>
+  <text x="296.0" y="153.0" text-anchor="middle" fill="#111" font-size="15" font-weight="700">20</text>
+  <rect x="328" y="128" width="64" height="40" fill="#ffffff" stroke="#4b5563" stroke-width="1.5"/>
+  <text x="360.0" y="153.0" text-anchor="middle" fill="#111" font-size="15" font-weight="700">-10</text>
+  <rect x="392" y="128" width="64" height="40" fill="#fecaca" stroke="#b91c1c" stroke-width="1.5"/>
+  <text x="424.0" y="153.0" text-anchor="middle" fill="#111" font-size="15" font-weight="700">-20</text>
+  <rect x="456" y="128" width="64" height="40" fill="#ffffff" stroke="#4b5563" stroke-width="1.5"/>
+  <text x="488.0" y="153.0" text-anchor="middle" fill="#111" font-size="15" font-weight="700">0</text>
+  <rect x="520" y="128" width="64" height="40" fill="#ffffff" stroke="#4b5563" stroke-width="1.5"/>
+  <text x="552.0" y="153.0" text-anchor="middle" fill="#111" font-size="15" font-weight="700">0</text>
+  <text x="598" y="153" text-anchor="start" fill="#374151" font-size="13">+20 at 1, -20 at 3</text>
+  <text x="186" y="211" text-anchor="end" fill="#374151" font-size="13">book flights 2-5, 25 seats</text>
+  <rect x="200" y="186" width="64" height="40" fill="#ffffff" stroke="#4b5563" stroke-width="1.5"/>
+  <text x="232.0" y="211.0" text-anchor="middle" fill="#111" font-size="15" font-weight="700">10</text>
+  <rect x="264" y="186" width="64" height="40" fill="#dcfce7" stroke="#15803d" stroke-width="1.5"/>
+  <text x="296.0" y="211.0" text-anchor="middle" fill="#111" font-size="15" font-weight="700">45</text>
+  <rect x="328" y="186" width="64" height="40" fill="#ffffff" stroke="#4b5563" stroke-width="1.5"/>
+  <text x="360.0" y="211.0" text-anchor="middle" fill="#111" font-size="15" font-weight="700">-10</text>
+  <rect x="392" y="186" width="64" height="40" fill="#ffffff" stroke="#4b5563" stroke-width="1.5"/>
+  <text x="424.0" y="211.0" text-anchor="middle" fill="#111" font-size="15" font-weight="700">-20</text>
+  <rect x="456" y="186" width="64" height="40" fill="#ffffff" stroke="#4b5563" stroke-width="1.5"/>
+  <text x="488.0" y="211.0" text-anchor="middle" fill="#111" font-size="15" font-weight="700">0</text>
+  <rect x="520" y="186" width="64" height="40" fill="#fecaca" stroke="#b91c1c" stroke-width="1.5"/>
+  <text x="552.0" y="211.0" text-anchor="middle" fill="#111" font-size="15" font-weight="700">-25</text>
+  <text x="598" y="211" text-anchor="start" fill="#374151" font-size="13">+25 at 1, -25 at 5</text>
+  <line x1="392" y1="232" x2="392" y2="262" stroke="#4b5563" stroke-width="2" marker-end="url(#ar)"/>
+  <text x="404" y="252" text-anchor="start" fill="#374151" font-size="13">running sum, left to right</text>
+  <text x="186" y="295" text-anchor="end" fill="#111" font-size="13" font-weight="700">seats per flight</text>
+  <rect x="200" y="270" width="64" height="40" fill="#dbeafe" stroke="#1d4ed8" stroke-width="1.5"/>
+  <text x="232.0" y="295.0" text-anchor="middle" fill="#111" font-size="15" font-weight="700">10</text>
+  <rect x="264" y="270" width="64" height="40" fill="#dbeafe" stroke="#1d4ed8" stroke-width="1.5"/>
+  <text x="296.0" y="295.0" text-anchor="middle" fill="#111" font-size="15" font-weight="700">55</text>
+  <rect x="328" y="270" width="64" height="40" fill="#dbeafe" stroke="#1d4ed8" stroke-width="1.5"/>
+  <text x="360.0" y="295.0" text-anchor="middle" fill="#111" font-size="15" font-weight="700">45</text>
+  <rect x="392" y="270" width="64" height="40" fill="#dbeafe" stroke="#1d4ed8" stroke-width="1.5"/>
+  <text x="424.0" y="295.0" text-anchor="middle" fill="#111" font-size="15" font-weight="700">25</text>
+  <rect x="456" y="270" width="64" height="40" fill="#dbeafe" stroke="#1d4ed8" stroke-width="1.5"/>
+  <text x="488.0" y="295.0" text-anchor="middle" fill="#111" font-size="15" font-weight="700">25</text>
+  <rect x="520" y="270" width="64" height="40" fill="#f9fafb" stroke="#9ca3af" stroke-width="1.5"/>
+  <text x="552.0" y="295.0" text-anchor="middle" fill="#9ca3af" font-size="15" font-weight="700">-</text>
+  <text x="598" y="295" text-anchor="start" fill="#111" font-size="13" font-weight="700">answer</text>
+  <text x="380" y="336" text-anchor="middle" fill="#374151" font-size="13">green = start of a range (+seats), red = one past its end (-seats)</text>
+</svg>

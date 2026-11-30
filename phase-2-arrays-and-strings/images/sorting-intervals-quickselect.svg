@@ -1,0 +1,74 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="700" height="370" viewBox="0 0 700 370" font-family="Segoe UI, Arial, sans-serif" font-size="14">
+  <defs><marker id="mblue" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 0L10 5L0 10z" fill="#1d4ed8"/></marker><marker id="mgreen" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 0L10 5L0 10z" fill="#15803d"/></marker><marker id="morange" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 0L10 5L0 10z" fill="#c2410c"/></marker><marker id="mpurple" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 0L10 5L0 10z" fill="#7e22ce"/></marker><marker id="mred" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 0L10 5L0 10z" fill="#b91c1c"/></marker><marker id="mgrey" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 0L10 5L0 10z" fill="#4b5563"/></marker></defs>
+  <rect x="0" y="0" width="700" height="370" fill="#ffffff"/>
+  <text x="20" y="28" text-anchor="start" fill="#111" font-weight="700">Quickselect for the 2nd largest of [3, 2, 1, 5, 6, 4]: target index = n - k = 4</text>
+  <text x="458" y="60" text-anchor="middle" fill="#7e22ce" font-size="12" font-weight="700">target index 4</text>
+  <text x="20" y="86" text-anchor="start" fill="#111" font-weight="700">start</text>
+  <text x="20" y="104" text-anchor="start" fill="#374151" font-size="12">range [0..5]</text>
+  <text x="20" y="120" text-anchor="start" fill="#374151" font-size="12">pivot value = 4</text>
+  <rect x="190" y="70" width="56" height="40" rx="4" fill="#dbeafe" stroke="#1d4ed8" stroke-width="1.5"/>
+  <text x="218.0" y="95.0" text-anchor="middle" fill="#111">3</text>
+  <text x="218" y="124" text-anchor="middle" fill="#6b7280" font-size="11">0</text>
+  <rect x="250" y="70" width="56" height="40" rx="4" fill="#dbeafe" stroke="#1d4ed8" stroke-width="1.5"/>
+  <text x="278.0" y="95.0" text-anchor="middle" fill="#111">2</text>
+  <text x="278" y="124" text-anchor="middle" fill="#6b7280" font-size="11">1</text>
+  <rect x="310" y="70" width="56" height="40" rx="4" fill="#dbeafe" stroke="#1d4ed8" stroke-width="1.5"/>
+  <text x="338.0" y="95.0" text-anchor="middle" fill="#111">1</text>
+  <text x="338" y="124" text-anchor="middle" fill="#6b7280" font-size="11">2</text>
+  <rect x="370" y="70" width="56" height="40" rx="4" fill="#dbeafe" stroke="#1d4ed8" stroke-width="1.5"/>
+  <text x="398.0" y="95.0" text-anchor="middle" fill="#111">5</text>
+  <text x="398" y="124" text-anchor="middle" fill="#6b7280" font-size="11">3</text>
+  <rect x="430" y="70" width="56" height="40" rx="4" fill="#dbeafe" stroke="#1d4ed8" stroke-width="1.5"/>
+  <text x="458.0" y="95.0" text-anchor="middle" fill="#111">6</text>
+  <text x="458" y="124" text-anchor="middle" fill="#6b7280" font-size="11">4</text>
+  <rect x="490" y="70" width="56" height="40" rx="4" fill="#ffedd5" stroke="#c2410c" stroke-width="1.5"/>
+  <text x="518.0" y="95.0" text-anchor="middle" fill="#111" font-weight="700">4</text>
+  <text x="518" y="124" text-anchor="middle" fill="#6b7280" font-size="11">5</text>
+  <text x="518" y="142" text-anchor="middle" fill="#c2410c" font-size="12" font-weight="700">pivot</text>
+  <text x="20" y="186" text-anchor="start" fill="#111" font-weight="700">after partition</text>
+  <text x="20" y="204" text-anchor="start" fill="#374151" font-size="12">4 sits at index 3</text>
+  <text x="20" y="220" text-anchor="start" fill="#374151" font-size="12">3 &lt; 4: go right</text>
+  <rect x="190" y="170" width="56" height="40" rx="4" fill="#f9fafb" stroke="#4b5563" stroke-width="1.5"/>
+  <text x="218.0" y="195.0" text-anchor="middle" fill="#9ca3af">3</text>
+  <text x="218" y="224" text-anchor="middle" fill="#6b7280" font-size="11">0</text>
+  <rect x="250" y="170" width="56" height="40" rx="4" fill="#f9fafb" stroke="#4b5563" stroke-width="1.5"/>
+  <text x="278.0" y="195.0" text-anchor="middle" fill="#9ca3af">2</text>
+  <text x="278" y="224" text-anchor="middle" fill="#6b7280" font-size="11">1</text>
+  <rect x="310" y="170" width="56" height="40" rx="4" fill="#f9fafb" stroke="#4b5563" stroke-width="1.5"/>
+  <text x="338.0" y="195.0" text-anchor="middle" fill="#9ca3af">1</text>
+  <text x="338" y="224" text-anchor="middle" fill="#6b7280" font-size="11">2</text>
+  <rect x="370" y="170" width="56" height="40" rx="4" fill="#dcfce7" stroke="#15803d" stroke-width="1.5"/>
+  <text x="398.0" y="195.0" text-anchor="middle" fill="#111" font-weight="700">4</text>
+  <text x="398" y="224" text-anchor="middle" fill="#6b7280" font-size="11">3</text>
+  <rect x="430" y="170" width="56" height="40" rx="4" fill="#dbeafe" stroke="#1d4ed8" stroke-width="1.5"/>
+  <text x="458.0" y="195.0" text-anchor="middle" fill="#111">6</text>
+  <text x="458" y="224" text-anchor="middle" fill="#6b7280" font-size="11">4</text>
+  <rect x="490" y="170" width="56" height="40" rx="4" fill="#dbeafe" stroke="#1d4ed8" stroke-width="1.5"/>
+  <text x="518.0" y="195.0" text-anchor="middle" fill="#111">5</text>
+  <text x="518" y="224" text-anchor="middle" fill="#6b7280" font-size="11">5</text>
+  <text x="278" y="242" text-anchor="middle" fill="#4b5563" font-size="12" font-weight="700">&lt; pivot</text>
+  <text x="398" y="242" text-anchor="middle" fill="#15803d" font-size="12" font-weight="700">= pivot</text>
+  <text x="488" y="242" text-anchor="middle" fill="#1d4ed8" font-size="12" font-weight="700">&gt; pivot</text>
+  <text x="20" y="286" text-anchor="start" fill="#111" font-weight="700">partition [4..5]</text>
+  <text x="20" y="304" text-anchor="start" fill="#374151" font-size="12">pivot 5 at index 4</text>
+  <text x="20" y="320" text-anchor="start" fill="#374151" font-size="12">= target: answer 5</text>
+  <rect x="190" y="270" width="56" height="40" rx="4" fill="#f9fafb" stroke="#4b5563" stroke-width="1.5"/>
+  <text x="218.0" y="295.0" text-anchor="middle" fill="#9ca3af">3</text>
+  <text x="218" y="324" text-anchor="middle" fill="#6b7280" font-size="11">0</text>
+  <rect x="250" y="270" width="56" height="40" rx="4" fill="#f9fafb" stroke="#4b5563" stroke-width="1.5"/>
+  <text x="278.0" y="295.0" text-anchor="middle" fill="#9ca3af">2</text>
+  <text x="278" y="324" text-anchor="middle" fill="#6b7280" font-size="11">1</text>
+  <rect x="310" y="270" width="56" height="40" rx="4" fill="#f9fafb" stroke="#4b5563" stroke-width="1.5"/>
+  <text x="338.0" y="295.0" text-anchor="middle" fill="#9ca3af">1</text>
+  <text x="338" y="324" text-anchor="middle" fill="#6b7280" font-size="11">2</text>
+  <rect x="370" y="270" width="56" height="40" rx="4" fill="#f9fafb" stroke="#4b5563" stroke-width="1.5"/>
+  <text x="398.0" y="295.0" text-anchor="middle" fill="#9ca3af">4</text>
+  <text x="398" y="324" text-anchor="middle" fill="#6b7280" font-size="11">3</text>
+  <rect x="430" y="270" width="56" height="40" rx="4" fill="#dcfce7" stroke="#15803d" stroke-width="1.5"/>
+  <text x="458.0" y="295.0" text-anchor="middle" fill="#111" font-weight="700">5</text>
+  <text x="458" y="324" text-anchor="middle" fill="#6b7280" font-size="11">4</text>
+  <rect x="490" y="270" width="56" height="40" rx="4" fill="#f9fafb" stroke="#4b5563" stroke-width="1.5"/>
+  <text x="518.0" y="295.0" text-anchor="middle" fill="#9ca3af">6</text>
+  <text x="518" y="324" text-anchor="middle" fill="#6b7280" font-size="11">5</text>
+  <text x="458" y="342" text-anchor="middle" fill="#15803d" font-size="12" font-weight="700">answer</text>
+</svg>

@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="620" height="345" viewBox="0 0 620 345" font-family="Segoe UI, Arial, sans-serif" font-size="14">
+  <defs>
+    <marker id="m-blue" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 0L10 5L0 10z" fill="#1d4ed8"/></marker>
+    <marker id="m-green" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 0L10 5L0 10z" fill="#15803d"/></marker>
+    <marker id="m-orange" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 0L10 5L0 10z" fill="#c2410c"/></marker>
+    <marker id="m-purple" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 0L10 5L0 10z" fill="#7e22ce"/></marker>
+    <marker id="m-red" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 0L10 5L0 10z" fill="#b91c1c"/></marker>
+    <marker id="m-grey" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 0L10 5L0 10z" fill="#4b5563"/></marker>
+  </defs>
+  <rect x="0" y="0" width="620" height="345" fill="#ffffff"/>
+  <text x="20" y="28" text-anchor="start" fill="#374151" font-weight="700">heights = [2, 1, 5, 6, 2, 3]</text>
+  <rect x="110" y="190" width="64" height="60" rx="0" fill="#dbeafe" stroke="#1d4ed8" stroke-width="2"/>
+  <text x="142" y="182" text-anchor="middle" fill="#111" font-weight="700">2</text>
+  <text x="142" y="268" text-anchor="middle" fill="#374151" font-size="12">i = 0</text>
+  <rect x="174" y="220" width="64" height="30" rx="0" fill="#fecaca" stroke="#b91c1c" stroke-width="2"/>
+  <text x="206" y="212" text-anchor="middle" fill="#111" font-weight="700">1</text>
+  <text x="206" y="268" text-anchor="middle" fill="#374151" font-size="12">i = 1</text>
+  <rect x="238" y="100" width="64" height="150" rx="0" fill="#dbeafe" stroke="#1d4ed8" stroke-width="2"/>
+  <text x="270" y="92" text-anchor="middle" fill="#111" font-weight="700">5</text>
+  <text x="270" y="268" text-anchor="middle" fill="#374151" font-size="12">i = 2</text>
+  <rect x="302" y="70" width="64" height="180" rx="0" fill="#dbeafe" stroke="#1d4ed8" stroke-width="2"/>
+  <text x="334" y="62" text-anchor="middle" fill="#111" font-weight="700">6</text>
+  <text x="334" y="268" text-anchor="middle" fill="#374151" font-size="12">i = 3</text>
+  <rect x="366" y="190" width="64" height="60" rx="0" fill="#fecaca" stroke="#b91c1c" stroke-width="2"/>
+  <text x="398" y="182" text-anchor="middle" fill="#111" font-weight="700">2</text>
+  <text x="398" y="268" text-anchor="middle" fill="#374151" font-size="12">i = 4</text>
+  <rect x="430" y="160" width="64" height="90" rx="0" fill="#dbeafe" stroke="#1d4ed8" stroke-width="2"/>
+  <text x="462" y="152" text-anchor="middle" fill="#111" font-weight="700">3</text>
+  <text x="462" y="268" text-anchor="middle" fill="#374151" font-size="12">i = 5</text>
+  <rect x="238" y="100" width="128" height="150" rx="0" fill="#fdba74" stroke="#c2410c" stroke-width="3" stroke-dasharray="7 4" fill-opacity="0.6"/>
+  <text x="302" y="180" text-anchor="middle" fill="#111" font-weight="700">area = 5 x 2 = 10</text>
+  <line x1="60" y1="250" x2="560" y2="250" stroke="#4b5563" stroke-width="2"/>
+  <text x="206" y="290" text-anchor="middle" fill="#b91c1c" font-size="13" font-weight="700">previous smaller</text>
+  <text x="398" y="290" text-anchor="middle" fill="#b91c1c" font-size="13" font-weight="700">next smaller</text>
+  <text x="310" y="318" text-anchor="middle" fill="#374151" font-size="13">Bar 2 (height 5) can stretch over indices 2..3: width = 4 - 1 - 1 = 2, area = 5 x 2 = 10.</text>
+  <text x="310" y="336" text-anchor="middle" fill="#374151" font-size="13">The red bars (index 1 and index 4) are the first shorter bars on each side. They stop it.</text>
+</svg>

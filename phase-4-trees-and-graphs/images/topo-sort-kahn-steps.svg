@@ -1,0 +1,132 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="740" height="440" viewBox="0 0 740 440" font-family="Segoe UI, Arial, sans-serif" font-size="14">
+  <defs>
+    <marker id="m_blue" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#1d4ed8"/></marker>
+    <marker id="m_green" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#15803d"/></marker>
+    <marker id="m_orange" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#c2410c"/></marker>
+    <marker id="m_purple" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#7e22ce"/></marker>
+    <marker id="m_red" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#b91c1c"/></marker>
+    <marker id="m_grey" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#4b5563"/></marker>
+    <marker id="m_white" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#4b5563"/></marker>
+    </defs>
+  <rect x="0" y="0" width="740" height="440" fill="#ffffff"/>
+  <text x="70" y="34" text-anchor="middle" font-weight="700" fill="#111">step</text>
+  <text x="250" y="34" text-anchor="middle" font-weight="700" fill="#111">in-degree of node</text>
+  <text x="150" y="56" text-anchor="middle" font-weight="700" fill="#1d4ed8">0</text>
+  <text x="190" y="56" text-anchor="middle" font-weight="700" fill="#1d4ed8">1</text>
+  <text x="230" y="56" text-anchor="middle" font-weight="700" fill="#1d4ed8">2</text>
+  <text x="270" y="56" text-anchor="middle" font-weight="700" fill="#1d4ed8">3</text>
+  <text x="310" y="56" text-anchor="middle" font-weight="700" fill="#1d4ed8">4</text>
+  <text x="350" y="56" text-anchor="middle" font-weight="700" fill="#1d4ed8">5</text>
+  <text x="450" y="56" text-anchor="middle" font-weight="700" fill="#111">queue after</text>
+  <text x="620" y="56" text-anchor="middle" font-weight="700" fill="#111">order so far</text>
+  <text x="70" y="91" text-anchor="middle" font-weight="700" fill="#374151">start</text>
+  <rect x="130" y="68" width="40" height="34" fill="#ffffff" stroke="#4b5563" stroke-width="1.5"/>
+  <text x="150" y="90" text-anchor="middle" fill="#111">0</text>
+  <rect x="170" y="68" width="40" height="34" fill="#ffffff" stroke="#4b5563" stroke-width="1.5"/>
+  <text x="190" y="90" text-anchor="middle" fill="#111">0</text>
+  <rect x="210" y="68" width="40" height="34" fill="#ffffff" stroke="#4b5563" stroke-width="1.5"/>
+  <text x="230" y="90" text-anchor="middle" fill="#111">2</text>
+  <rect x="250" y="68" width="40" height="34" fill="#ffffff" stroke="#4b5563" stroke-width="1.5"/>
+  <text x="270" y="90" text-anchor="middle" fill="#111">1</text>
+  <rect x="290" y="68" width="40" height="34" fill="#ffffff" stroke="#4b5563" stroke-width="1.5"/>
+  <text x="310" y="90" text-anchor="middle" fill="#111">1</text>
+  <rect x="330" y="68" width="40" height="34" fill="#ffffff" stroke="#4b5563" stroke-width="1.5"/>
+  <text x="350" y="90" text-anchor="middle" fill="#111">2</text>
+  <text x="450" y="91" text-anchor="middle" fill="#111">[0, 1]</text>
+  <text x="620" y="91" text-anchor="middle" fill="#111">-</text>
+  <text x="70" y="135" text-anchor="middle" font-weight="700" fill="#374151">pop 0</text>
+  <rect x="130" y="112" width="40" height="34" fill="#86efac" stroke="#15803d" stroke-width="1.5"/>
+  <text x="150" y="134" text-anchor="middle" fill="#111">0</text>
+  <rect x="170" y="112" width="40" height="34" fill="#ffffff" stroke="#4b5563" stroke-width="1.5"/>
+  <text x="190" y="134" text-anchor="middle" fill="#111">0</text>
+  <rect x="210" y="112" width="40" height="34" fill="#fdba74" stroke="#c2410c" stroke-width="1.5"/>
+  <text x="230" y="134" text-anchor="middle" font-weight="700" fill="#111">1</text>
+  <rect x="250" y="112" width="40" height="34" fill="#ffffff" stroke="#4b5563" stroke-width="1.5"/>
+  <text x="270" y="134" text-anchor="middle" fill="#111">1</text>
+  <rect x="290" y="112" width="40" height="34" fill="#ffffff" stroke="#4b5563" stroke-width="1.5"/>
+  <text x="310" y="134" text-anchor="middle" fill="#111">1</text>
+  <rect x="330" y="112" width="40" height="34" fill="#ffffff" stroke="#4b5563" stroke-width="1.5"/>
+  <text x="350" y="134" text-anchor="middle" fill="#111">2</text>
+  <text x="450" y="135" text-anchor="middle" fill="#111">[1]</text>
+  <text x="620" y="135" text-anchor="middle" fill="#111">0</text>
+  <text x="70" y="179" text-anchor="middle" font-weight="700" fill="#374151">pop 1</text>
+  <rect x="130" y="156" width="40" height="34" fill="#86efac" stroke="#15803d" stroke-width="1.5"/>
+  <text x="150" y="178" text-anchor="middle" fill="#111">0</text>
+  <rect x="170" y="156" width="40" height="34" fill="#86efac" stroke="#15803d" stroke-width="1.5"/>
+  <text x="190" y="178" text-anchor="middle" fill="#111">0</text>
+  <rect x="210" y="156" width="40" height="34" fill="#fdba74" stroke="#c2410c" stroke-width="1.5"/>
+  <text x="230" y="178" text-anchor="middle" font-weight="700" fill="#111">0</text>
+  <rect x="250" y="156" width="40" height="34" fill="#ffffff" stroke="#4b5563" stroke-width="1.5"/>
+  <text x="270" y="178" text-anchor="middle" fill="#111">1</text>
+  <rect x="290" y="156" width="40" height="34" fill="#ffffff" stroke="#4b5563" stroke-width="1.5"/>
+  <text x="310" y="178" text-anchor="middle" fill="#111">1</text>
+  <rect x="330" y="156" width="40" height="34" fill="#ffffff" stroke="#4b5563" stroke-width="1.5"/>
+  <text x="350" y="178" text-anchor="middle" fill="#111">2</text>
+  <text x="450" y="179" text-anchor="middle" fill="#111">[2]</text>
+  <text x="620" y="179" text-anchor="middle" fill="#111">0 1</text>
+  <text x="70" y="223" text-anchor="middle" font-weight="700" fill="#374151">pop 2</text>
+  <rect x="130" y="200" width="40" height="34" fill="#86efac" stroke="#15803d" stroke-width="1.5"/>
+  <text x="150" y="222" text-anchor="middle" fill="#111">0</text>
+  <rect x="170" y="200" width="40" height="34" fill="#86efac" stroke="#15803d" stroke-width="1.5"/>
+  <text x="190" y="222" text-anchor="middle" fill="#111">0</text>
+  <rect x="210" y="200" width="40" height="34" fill="#86efac" stroke="#15803d" stroke-width="1.5"/>
+  <text x="230" y="222" text-anchor="middle" fill="#111">0</text>
+  <rect x="250" y="200" width="40" height="34" fill="#fdba74" stroke="#c2410c" stroke-width="1.5"/>
+  <text x="270" y="222" text-anchor="middle" font-weight="700" fill="#111">0</text>
+  <rect x="290" y="200" width="40" height="34" fill="#fdba74" stroke="#c2410c" stroke-width="1.5"/>
+  <text x="310" y="222" text-anchor="middle" font-weight="700" fill="#111">0</text>
+  <rect x="330" y="200" width="40" height="34" fill="#ffffff" stroke="#4b5563" stroke-width="1.5"/>
+  <text x="350" y="222" text-anchor="middle" fill="#111">2</text>
+  <text x="450" y="223" text-anchor="middle" fill="#111">[3, 4]</text>
+  <text x="620" y="223" text-anchor="middle" fill="#111">0 1 2</text>
+  <text x="70" y="267" text-anchor="middle" font-weight="700" fill="#374151">pop 3</text>
+  <rect x="130" y="244" width="40" height="34" fill="#86efac" stroke="#15803d" stroke-width="1.5"/>
+  <text x="150" y="266" text-anchor="middle" fill="#111">0</text>
+  <rect x="170" y="244" width="40" height="34" fill="#86efac" stroke="#15803d" stroke-width="1.5"/>
+  <text x="190" y="266" text-anchor="middle" fill="#111">0</text>
+  <rect x="210" y="244" width="40" height="34" fill="#86efac" stroke="#15803d" stroke-width="1.5"/>
+  <text x="230" y="266" text-anchor="middle" fill="#111">0</text>
+  <rect x="250" y="244" width="40" height="34" fill="#86efac" stroke="#15803d" stroke-width="1.5"/>
+  <text x="270" y="266" text-anchor="middle" fill="#111">0</text>
+  <rect x="290" y="244" width="40" height="34" fill="#ffffff" stroke="#4b5563" stroke-width="1.5"/>
+  <text x="310" y="266" text-anchor="middle" fill="#111">0</text>
+  <rect x="330" y="244" width="40" height="34" fill="#fdba74" stroke="#c2410c" stroke-width="1.5"/>
+  <text x="350" y="266" text-anchor="middle" font-weight="700" fill="#111">1</text>
+  <text x="450" y="267" text-anchor="middle" fill="#111">[4]</text>
+  <text x="620" y="267" text-anchor="middle" fill="#111">0 1 2 3</text>
+  <text x="70" y="311" text-anchor="middle" font-weight="700" fill="#374151">pop 4</text>
+  <rect x="130" y="288" width="40" height="34" fill="#86efac" stroke="#15803d" stroke-width="1.5"/>
+  <text x="150" y="310" text-anchor="middle" fill="#111">0</text>
+  <rect x="170" y="288" width="40" height="34" fill="#86efac" stroke="#15803d" stroke-width="1.5"/>
+  <text x="190" y="310" text-anchor="middle" fill="#111">0</text>
+  <rect x="210" y="288" width="40" height="34" fill="#86efac" stroke="#15803d" stroke-width="1.5"/>
+  <text x="230" y="310" text-anchor="middle" fill="#111">0</text>
+  <rect x="250" y="288" width="40" height="34" fill="#86efac" stroke="#15803d" stroke-width="1.5"/>
+  <text x="270" y="310" text-anchor="middle" fill="#111">0</text>
+  <rect x="290" y="288" width="40" height="34" fill="#86efac" stroke="#15803d" stroke-width="1.5"/>
+  <text x="310" y="310" text-anchor="middle" fill="#111">0</text>
+  <rect x="330" y="288" width="40" height="34" fill="#fdba74" stroke="#c2410c" stroke-width="1.5"/>
+  <text x="350" y="310" text-anchor="middle" font-weight="700" fill="#111">0</text>
+  <text x="450" y="311" text-anchor="middle" fill="#111">[5]</text>
+  <text x="620" y="311" text-anchor="middle" fill="#111">0 1 2 3 4</text>
+  <text x="70" y="355" text-anchor="middle" font-weight="700" fill="#374151">pop 5</text>
+  <rect x="130" y="332" width="40" height="34" fill="#86efac" stroke="#15803d" stroke-width="1.5"/>
+  <text x="150" y="354" text-anchor="middle" fill="#111">0</text>
+  <rect x="170" y="332" width="40" height="34" fill="#86efac" stroke="#15803d" stroke-width="1.5"/>
+  <text x="190" y="354" text-anchor="middle" fill="#111">0</text>
+  <rect x="210" y="332" width="40" height="34" fill="#86efac" stroke="#15803d" stroke-width="1.5"/>
+  <text x="230" y="354" text-anchor="middle" fill="#111">0</text>
+  <rect x="250" y="332" width="40" height="34" fill="#86efac" stroke="#15803d" stroke-width="1.5"/>
+  <text x="270" y="354" text-anchor="middle" fill="#111">0</text>
+  <rect x="290" y="332" width="40" height="34" fill="#86efac" stroke="#15803d" stroke-width="1.5"/>
+  <text x="310" y="354" text-anchor="middle" fill="#111">0</text>
+  <rect x="330" y="332" width="40" height="34" fill="#86efac" stroke="#15803d" stroke-width="1.5"/>
+  <text x="350" y="354" text-anchor="middle" fill="#111">0</text>
+  <text x="450" y="355" text-anchor="middle" fill="#111">[ ]</text>
+  <text x="620" y="355" text-anchor="middle" fill="#111">0 1 2 3 4 5</text>
+  <rect x="60" y="392" width="22" height="22" fill="#fdba74" stroke="#c2410c" stroke-width="1.5"/>
+  <text x="90" y="408" font-size="13" fill="#374151">in-degree decreased this step</text>
+  <rect x="320" y="392" width="22" height="22" fill="#86efac" stroke="#15803d" stroke-width="1.5"/>
+  <text x="350" y="408" font-size="13" fill="#374151">node already written to the order</text>
+  <text x="60" y="434" font-size="13" fill="#374151">A node enters the queue at the moment its in-degree hits 0.</text>
+</svg>

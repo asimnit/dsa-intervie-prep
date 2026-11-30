@@ -1,0 +1,106 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="700" height="620" viewBox="0 0 700 620" font-family="Segoe UI, Arial, sans-serif" font-size="14">
+  <defs>
+    <marker id="m-blue" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 0L10 5L0 10z" fill="#1d4ed8"/></marker>
+    <marker id="m-green" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 0L10 5L0 10z" fill="#15803d"/></marker>
+    <marker id="m-orange" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 0L10 5L0 10z" fill="#c2410c"/></marker>
+    <marker id="m-purple" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 0L10 5L0 10z" fill="#7e22ce"/></marker>
+    <marker id="m-red" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 0L10 5L0 10z" fill="#b91c1c"/></marker>
+    <marker id="m-grey" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 0L10 5L0 10z" fill="#4b5563"/></marker>
+  </defs>
+  <rect x="0" y="0" width="700" height="620" fill="#ffffff"/>
+  <text x="20" y="34" text-anchor="start" fill="#374151" font-weight="700">start: prev = null, curr = 1</text>
+  <text x="70" y="73" text-anchor="middle" fill="#374151">null</text>
+  <text x="640" y="73" text-anchor="middle" fill="#374151">null</text>
+  <rect x="130" y="50" width="64" height="36" rx="4" fill="#dbeafe" stroke="#1d4ed8" stroke-width="2"/>
+  <text x="162" y="73" text-anchor="middle" fill="#111" font-weight="700">1</text>
+  <rect x="250" y="50" width="64" height="36" rx="4" fill="#f9fafb" stroke="#4b5563" stroke-width="2"/>
+  <text x="282" y="73" text-anchor="middle" fill="#111" font-weight="700">2</text>
+  <rect x="370" y="50" width="64" height="36" rx="4" fill="#f9fafb" stroke="#4b5563" stroke-width="2"/>
+  <text x="402" y="73" text-anchor="middle" fill="#111" font-weight="700">3</text>
+  <rect x="490" y="50" width="64" height="36" rx="4" fill="#f9fafb" stroke="#4b5563" stroke-width="2"/>
+  <text x="522" y="73" text-anchor="middle" fill="#111" font-weight="700">4</text>
+  <line x1="196" y1="68" x2="246" y2="68" stroke="#4b5563" stroke-width="2" marker-end="url(#m-grey)"/>
+  <line x1="316" y1="68" x2="366" y2="68" stroke="#4b5563" stroke-width="2" marker-end="url(#m-grey)"/>
+  <line x1="436" y1="68" x2="486" y2="68" stroke="#4b5563" stroke-width="2" marker-end="url(#m-grey)"/>
+  <line x1="556" y1="68" x2="618" y2="68" stroke="#4b5563" stroke-width="2" marker-end="url(#m-grey)"/>
+  <line x1="70" y1="110" x2="70" y2="91" stroke="#c2410c" stroke-width="2" marker-end="url(#m-orange)"/>
+  <text x="70" y="127" text-anchor="middle" fill="#c2410c" font-size="13" font-weight="700">prev</text>
+  <line x1="162" y1="110" x2="162" y2="91" stroke="#1d4ed8" stroke-width="2" marker-end="url(#m-blue)"/>
+  <text x="162" y="127" text-anchor="middle" fill="#1d4ed8" font-size="13" font-weight="700">curr</text>
+  <text x="20" y="150" text-anchor="start" fill="#374151" font-weight="700">after step 1: 1.next = null</text>
+  <text x="70" y="189" text-anchor="middle" fill="#374151">null</text>
+  <text x="640" y="189" text-anchor="middle" fill="#374151">null</text>
+  <rect x="130" y="166" width="64" height="36" rx="4" fill="#dcfce7" stroke="#15803d" stroke-width="2"/>
+  <text x="162" y="189" text-anchor="middle" fill="#111" font-weight="700">1</text>
+  <rect x="250" y="166" width="64" height="36" rx="4" fill="#dbeafe" stroke="#1d4ed8" stroke-width="2"/>
+  <text x="282" y="189" text-anchor="middle" fill="#111" font-weight="700">2</text>
+  <rect x="370" y="166" width="64" height="36" rx="4" fill="#f9fafb" stroke="#4b5563" stroke-width="2"/>
+  <text x="402" y="189" text-anchor="middle" fill="#111" font-weight="700">3</text>
+  <rect x="490" y="166" width="64" height="36" rx="4" fill="#f9fafb" stroke="#4b5563" stroke-width="2"/>
+  <text x="522" y="189" text-anchor="middle" fill="#111" font-weight="700">4</text>
+  <line x1="128" y1="184" x2="92" y2="184" stroke="#15803d" stroke-width="2" marker-end="url(#m-green)"/>
+  <line x1="316" y1="184" x2="366" y2="184" stroke="#4b5563" stroke-width="2" marker-end="url(#m-grey)"/>
+  <line x1="436" y1="184" x2="486" y2="184" stroke="#4b5563" stroke-width="2" marker-end="url(#m-grey)"/>
+  <line x1="556" y1="184" x2="618" y2="184" stroke="#4b5563" stroke-width="2" marker-end="url(#m-grey)"/>
+  <line x1="162" y1="226" x2="162" y2="207" stroke="#c2410c" stroke-width="2" marker-end="url(#m-orange)"/>
+  <text x="162" y="243" text-anchor="middle" fill="#c2410c" font-size="13" font-weight="700">prev</text>
+  <line x1="282" y1="226" x2="282" y2="207" stroke="#1d4ed8" stroke-width="2" marker-end="url(#m-blue)"/>
+  <text x="282" y="243" text-anchor="middle" fill="#1d4ed8" font-size="13" font-weight="700">curr</text>
+  <text x="20" y="266" text-anchor="start" fill="#374151" font-weight="700">after step 2: 2.next = 1</text>
+  <text x="70" y="305" text-anchor="middle" fill="#374151">null</text>
+  <text x="640" y="305" text-anchor="middle" fill="#374151">null</text>
+  <rect x="130" y="282" width="64" height="36" rx="4" fill="#dcfce7" stroke="#15803d" stroke-width="2"/>
+  <text x="162" y="305" text-anchor="middle" fill="#111" font-weight="700">1</text>
+  <rect x="250" y="282" width="64" height="36" rx="4" fill="#dcfce7" stroke="#15803d" stroke-width="2"/>
+  <text x="282" y="305" text-anchor="middle" fill="#111" font-weight="700">2</text>
+  <rect x="370" y="282" width="64" height="36" rx="4" fill="#dbeafe" stroke="#1d4ed8" stroke-width="2"/>
+  <text x="402" y="305" text-anchor="middle" fill="#111" font-weight="700">3</text>
+  <rect x="490" y="282" width="64" height="36" rx="4" fill="#f9fafb" stroke="#4b5563" stroke-width="2"/>
+  <text x="522" y="305" text-anchor="middle" fill="#111" font-weight="700">4</text>
+  <line x1="128" y1="300" x2="92" y2="300" stroke="#15803d" stroke-width="2" marker-end="url(#m-green)"/>
+  <line x1="248" y1="300" x2="198" y2="300" stroke="#15803d" stroke-width="2" marker-end="url(#m-green)"/>
+  <line x1="436" y1="300" x2="486" y2="300" stroke="#4b5563" stroke-width="2" marker-end="url(#m-grey)"/>
+  <line x1="556" y1="300" x2="618" y2="300" stroke="#4b5563" stroke-width="2" marker-end="url(#m-grey)"/>
+  <line x1="282" y1="342" x2="282" y2="323" stroke="#c2410c" stroke-width="2" marker-end="url(#m-orange)"/>
+  <text x="282" y="359" text-anchor="middle" fill="#c2410c" font-size="13" font-weight="700">prev</text>
+  <line x1="402" y1="342" x2="402" y2="323" stroke="#1d4ed8" stroke-width="2" marker-end="url(#m-blue)"/>
+  <text x="402" y="359" text-anchor="middle" fill="#1d4ed8" font-size="13" font-weight="700">curr</text>
+  <text x="20" y="382" text-anchor="start" fill="#374151" font-weight="700">after step 3: 3.next = 2</text>
+  <text x="70" y="421" text-anchor="middle" fill="#374151">null</text>
+  <text x="640" y="421" text-anchor="middle" fill="#374151">null</text>
+  <rect x="130" y="398" width="64" height="36" rx="4" fill="#dcfce7" stroke="#15803d" stroke-width="2"/>
+  <text x="162" y="421" text-anchor="middle" fill="#111" font-weight="700">1</text>
+  <rect x="250" y="398" width="64" height="36" rx="4" fill="#dcfce7" stroke="#15803d" stroke-width="2"/>
+  <text x="282" y="421" text-anchor="middle" fill="#111" font-weight="700">2</text>
+  <rect x="370" y="398" width="64" height="36" rx="4" fill="#dcfce7" stroke="#15803d" stroke-width="2"/>
+  <text x="402" y="421" text-anchor="middle" fill="#111" font-weight="700">3</text>
+  <rect x="490" y="398" width="64" height="36" rx="4" fill="#dbeafe" stroke="#1d4ed8" stroke-width="2"/>
+  <text x="522" y="421" text-anchor="middle" fill="#111" font-weight="700">4</text>
+  <line x1="128" y1="416" x2="92" y2="416" stroke="#15803d" stroke-width="2" marker-end="url(#m-green)"/>
+  <line x1="248" y1="416" x2="198" y2="416" stroke="#15803d" stroke-width="2" marker-end="url(#m-green)"/>
+  <line x1="368" y1="416" x2="318" y2="416" stroke="#15803d" stroke-width="2" marker-end="url(#m-green)"/>
+  <line x1="556" y1="416" x2="618" y2="416" stroke="#4b5563" stroke-width="2" marker-end="url(#m-grey)"/>
+  <line x1="402" y1="458" x2="402" y2="439" stroke="#c2410c" stroke-width="2" marker-end="url(#m-orange)"/>
+  <text x="402" y="475" text-anchor="middle" fill="#c2410c" font-size="13" font-weight="700">prev</text>
+  <line x1="522" y1="458" x2="522" y2="439" stroke="#1d4ed8" stroke-width="2" marker-end="url(#m-blue)"/>
+  <text x="522" y="475" text-anchor="middle" fill="#1d4ed8" font-size="13" font-weight="700">curr</text>
+  <text x="20" y="498" text-anchor="start" fill="#374151" font-weight="700">after step 4: 4.next = 3. curr is null, so return prev (node 4)</text>
+  <text x="70" y="537" text-anchor="middle" fill="#374151">null</text>
+  <text x="640" y="537" text-anchor="middle" fill="#374151">null</text>
+  <rect x="130" y="514" width="64" height="36" rx="4" fill="#dcfce7" stroke="#15803d" stroke-width="2"/>
+  <text x="162" y="537" text-anchor="middle" fill="#111" font-weight="700">1</text>
+  <rect x="250" y="514" width="64" height="36" rx="4" fill="#dcfce7" stroke="#15803d" stroke-width="2"/>
+  <text x="282" y="537" text-anchor="middle" fill="#111" font-weight="700">2</text>
+  <rect x="370" y="514" width="64" height="36" rx="4" fill="#dcfce7" stroke="#15803d" stroke-width="2"/>
+  <text x="402" y="537" text-anchor="middle" fill="#111" font-weight="700">3</text>
+  <rect x="490" y="514" width="64" height="36" rx="4" fill="#dcfce7" stroke="#15803d" stroke-width="2"/>
+  <text x="522" y="537" text-anchor="middle" fill="#111" font-weight="700">4</text>
+  <line x1="128" y1="532" x2="92" y2="532" stroke="#15803d" stroke-width="2" marker-end="url(#m-green)"/>
+  <line x1="248" y1="532" x2="198" y2="532" stroke="#15803d" stroke-width="2" marker-end="url(#m-green)"/>
+  <line x1="368" y1="532" x2="318" y2="532" stroke="#15803d" stroke-width="2" marker-end="url(#m-green)"/>
+  <line x1="488" y1="532" x2="438" y2="532" stroke="#15803d" stroke-width="2" marker-end="url(#m-green)"/>
+  <line x1="522" y1="574" x2="522" y2="555" stroke="#c2410c" stroke-width="2" marker-end="url(#m-orange)"/>
+  <text x="522" y="591" text-anchor="middle" fill="#c2410c" font-size="13" font-weight="700">prev</text>
+  <line x1="640" y1="574" x2="640" y2="555" stroke="#1d4ed8" stroke-width="2" marker-end="url(#m-blue)"/>
+  <text x="640" y="591" text-anchor="middle" fill="#1d4ed8" font-size="13" font-weight="700">curr</text>
+</svg>

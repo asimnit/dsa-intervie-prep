@@ -1,0 +1,104 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="500" viewBox="0 0 720 500" font-family="Segoe UI, Arial, sans-serif" font-size="14">
+  <defs>
+    <marker id="m-blue" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 0L10 5L0 10z" fill="#1d4ed8"/></marker>
+    <marker id="m-green" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 0L10 5L0 10z" fill="#15803d"/></marker>
+    <marker id="m-orange" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 0L10 5L0 10z" fill="#c2410c"/></marker>
+    <marker id="m-purple" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 0L10 5L0 10z" fill="#7e22ce"/></marker>
+    <marker id="m-red" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 0L10 5L0 10z" fill="#b91c1c"/></marker>
+    <marker id="m-grey" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 0L10 5L0 10z" fill="#4b5563"/></marker>
+  </defs>
+  <rect x="0" y="0" width="720" height="500" fill="#ffffff"/>
+  <text x="20" y="30" text-anchor="start" fill="#374151" font-weight="700">start: slow and fast both sit on the dummy node D</text>
+  <rect x="50" y="60" width="60" height="36" rx="4" fill="#f3e8ff" stroke="#7e22ce" stroke-width="2"/>
+  <text x="80" y="83" text-anchor="middle" fill="#111" font-weight="700">D</text>
+  <rect x="150" y="60" width="60" height="36" rx="4" fill="#f9fafb" stroke="#4b5563" stroke-width="2"/>
+  <text x="180" y="83" text-anchor="middle" fill="#111" font-weight="700">1</text>
+  <rect x="250" y="60" width="60" height="36" rx="4" fill="#f9fafb" stroke="#4b5563" stroke-width="2"/>
+  <text x="280" y="83" text-anchor="middle" fill="#111" font-weight="700">2</text>
+  <rect x="350" y="60" width="60" height="36" rx="4" fill="#f9fafb" stroke="#4b5563" stroke-width="2"/>
+  <text x="380" y="83" text-anchor="middle" fill="#111" font-weight="700">3</text>
+  <rect x="450" y="60" width="60" height="36" rx="4" fill="#f9fafb" stroke="#4b5563" stroke-width="2"/>
+  <text x="480" y="83" text-anchor="middle" fill="#111" font-weight="700">4</text>
+  <rect x="550" y="60" width="60" height="36" rx="4" fill="#f9fafb" stroke="#4b5563" stroke-width="2"/>
+  <text x="580" y="83" text-anchor="middle" fill="#111" font-weight="700">5</text>
+  <line x1="112" y1="78" x2="146" y2="78" stroke="#4b5563" stroke-width="2" marker-end="url(#m-grey)"/>
+  <line x1="212" y1="78" x2="246" y2="78" stroke="#4b5563" stroke-width="2" marker-end="url(#m-grey)"/>
+  <line x1="312" y1="78" x2="346" y2="78" stroke="#4b5563" stroke-width="2" marker-end="url(#m-grey)"/>
+  <line x1="412" y1="78" x2="446" y2="78" stroke="#4b5563" stroke-width="2" marker-end="url(#m-grey)"/>
+  <line x1="512" y1="78" x2="546" y2="78" stroke="#4b5563" stroke-width="2" marker-end="url(#m-grey)"/>
+  <line x1="612" y1="78" x2="650" y2="78" stroke="#4b5563" stroke-width="2" marker-end="url(#m-grey)"/>
+  <text x="672" y="83" text-anchor="middle" fill="#374151">null</text>
+  <line x1="80" y1="120" x2="80" y2="101" stroke="#1d4ed8" stroke-width="2" marker-end="url(#m-blue)"/>
+  <text x="80" y="137" text-anchor="middle" fill="#1d4ed8" font-size="13" font-weight="700">slow, fast</text>
+  <text x="20" y="150" text-anchor="start" fill="#374151" font-weight="700">move fast n + 1 = 3 steps ahead</text>
+  <rect x="50" y="180" width="60" height="36" rx="4" fill="#f3e8ff" stroke="#7e22ce" stroke-width="2"/>
+  <text x="80" y="203" text-anchor="middle" fill="#111" font-weight="700">D</text>
+  <rect x="150" y="180" width="60" height="36" rx="4" fill="#f9fafb" stroke="#4b5563" stroke-width="2"/>
+  <text x="180" y="203" text-anchor="middle" fill="#111" font-weight="700">1</text>
+  <rect x="250" y="180" width="60" height="36" rx="4" fill="#f9fafb" stroke="#4b5563" stroke-width="2"/>
+  <text x="280" y="203" text-anchor="middle" fill="#111" font-weight="700">2</text>
+  <rect x="350" y="180" width="60" height="36" rx="4" fill="#f9fafb" stroke="#4b5563" stroke-width="2"/>
+  <text x="380" y="203" text-anchor="middle" fill="#111" font-weight="700">3</text>
+  <rect x="450" y="180" width="60" height="36" rx="4" fill="#f9fafb" stroke="#4b5563" stroke-width="2"/>
+  <text x="480" y="203" text-anchor="middle" fill="#111" font-weight="700">4</text>
+  <rect x="550" y="180" width="60" height="36" rx="4" fill="#f9fafb" stroke="#4b5563" stroke-width="2"/>
+  <text x="580" y="203" text-anchor="middle" fill="#111" font-weight="700">5</text>
+  <line x1="112" y1="198" x2="146" y2="198" stroke="#4b5563" stroke-width="2" marker-end="url(#m-grey)"/>
+  <line x1="212" y1="198" x2="246" y2="198" stroke="#4b5563" stroke-width="2" marker-end="url(#m-grey)"/>
+  <line x1="312" y1="198" x2="346" y2="198" stroke="#4b5563" stroke-width="2" marker-end="url(#m-grey)"/>
+  <line x1="412" y1="198" x2="446" y2="198" stroke="#4b5563" stroke-width="2" marker-end="url(#m-grey)"/>
+  <line x1="512" y1="198" x2="546" y2="198" stroke="#4b5563" stroke-width="2" marker-end="url(#m-grey)"/>
+  <line x1="612" y1="198" x2="650" y2="198" stroke="#4b5563" stroke-width="2" marker-end="url(#m-grey)"/>
+  <text x="672" y="203" text-anchor="middle" fill="#374151">null</text>
+  <line x1="80" y1="240" x2="80" y2="221" stroke="#1d4ed8" stroke-width="2" marker-end="url(#m-blue)"/>
+  <text x="80" y="257" text-anchor="middle" fill="#1d4ed8" font-size="13" font-weight="700">slow</text>
+  <line x1="380" y1="240" x2="380" y2="221" stroke="#c2410c" stroke-width="2" marker-end="url(#m-orange)"/>
+  <text x="380" y="257" text-anchor="middle" fill="#c2410c" font-size="13" font-weight="700">fast</text>
+  <text x="20" y="270" text-anchor="start" fill="#374151" font-weight="700">move both one step at a time until fast is null (3 more steps)</text>
+  <rect x="50" y="300" width="60" height="36" rx="4" fill="#f3e8ff" stroke="#7e22ce" stroke-width="2"/>
+  <text x="80" y="323" text-anchor="middle" fill="#111" font-weight="700">D</text>
+  <rect x="150" y="300" width="60" height="36" rx="4" fill="#f9fafb" stroke="#4b5563" stroke-width="2"/>
+  <text x="180" y="323" text-anchor="middle" fill="#111" font-weight="700">1</text>
+  <rect x="250" y="300" width="60" height="36" rx="4" fill="#f9fafb" stroke="#4b5563" stroke-width="2"/>
+  <text x="280" y="323" text-anchor="middle" fill="#111" font-weight="700">2</text>
+  <rect x="350" y="300" width="60" height="36" rx="4" fill="#f9fafb" stroke="#4b5563" stroke-width="2"/>
+  <text x="380" y="323" text-anchor="middle" fill="#111" font-weight="700">3</text>
+  <rect x="450" y="300" width="60" height="36" rx="4" fill="#f9fafb" stroke="#4b5563" stroke-width="2"/>
+  <text x="480" y="323" text-anchor="middle" fill="#111" font-weight="700">4</text>
+  <rect x="550" y="300" width="60" height="36" rx="4" fill="#f9fafb" stroke="#4b5563" stroke-width="2"/>
+  <text x="580" y="323" text-anchor="middle" fill="#111" font-weight="700">5</text>
+  <line x1="112" y1="318" x2="146" y2="318" stroke="#4b5563" stroke-width="2" marker-end="url(#m-grey)"/>
+  <line x1="212" y1="318" x2="246" y2="318" stroke="#4b5563" stroke-width="2" marker-end="url(#m-grey)"/>
+  <line x1="312" y1="318" x2="346" y2="318" stroke="#4b5563" stroke-width="2" marker-end="url(#m-grey)"/>
+  <line x1="412" y1="318" x2="446" y2="318" stroke="#4b5563" stroke-width="2" marker-end="url(#m-grey)"/>
+  <line x1="512" y1="318" x2="546" y2="318" stroke="#4b5563" stroke-width="2" marker-end="url(#m-grey)"/>
+  <line x1="612" y1="318" x2="650" y2="318" stroke="#4b5563" stroke-width="2" marker-end="url(#m-grey)"/>
+  <text x="672" y="323" text-anchor="middle" fill="#374151">null</text>
+  <line x1="380" y1="360" x2="380" y2="341" stroke="#1d4ed8" stroke-width="2" marker-end="url(#m-blue)"/>
+  <text x="380" y="377" text-anchor="middle" fill="#1d4ed8" font-size="13" font-weight="700">slow</text>
+  <line x1="672" y1="360" x2="672" y2="341" stroke="#c2410c" stroke-width="2" marker-end="url(#m-orange)"/>
+  <text x="672" y="377" text-anchor="middle" fill="#c2410c" font-size="13" font-weight="700">fast</text>
+  <text x="20" y="390" text-anchor="start" fill="#374151" font-weight="700">slow.next = slow.next.next: node 4 is unlinked. return dummy.next</text>
+  <rect x="50" y="420" width="60" height="36" rx="4" fill="#f3e8ff" stroke="#7e22ce" stroke-width="2"/>
+  <text x="80" y="443" text-anchor="middle" fill="#111" font-weight="700">D</text>
+  <rect x="150" y="420" width="60" height="36" rx="4" fill="#f9fafb" stroke="#4b5563" stroke-width="2"/>
+  <text x="180" y="443" text-anchor="middle" fill="#111" font-weight="700">1</text>
+  <rect x="250" y="420" width="60" height="36" rx="4" fill="#f9fafb" stroke="#4b5563" stroke-width="2"/>
+  <text x="280" y="443" text-anchor="middle" fill="#111" font-weight="700">2</text>
+  <rect x="350" y="420" width="60" height="36" rx="4" fill="#f9fafb" stroke="#4b5563" stroke-width="2"/>
+  <text x="380" y="443" text-anchor="middle" fill="#111" font-weight="700">3</text>
+  <rect x="450" y="420" width="60" height="36" rx="4" fill="#fecaca" stroke="#b91c1c" stroke-width="2"/>
+  <text x="480" y="443" text-anchor="middle" fill="#111" font-weight="700">4</text>
+  <rect x="550" y="420" width="60" height="36" rx="4" fill="#f9fafb" stroke="#4b5563" stroke-width="2"/>
+  <text x="580" y="443" text-anchor="middle" fill="#111" font-weight="700">5</text>
+  <line x1="112" y1="438" x2="146" y2="438" stroke="#4b5563" stroke-width="2" marker-end="url(#m-grey)"/>
+  <line x1="212" y1="438" x2="246" y2="438" stroke="#4b5563" stroke-width="2" marker-end="url(#m-grey)"/>
+  <line x1="312" y1="438" x2="346" y2="438" stroke="#4b5563" stroke-width="2" marker-end="url(#m-grey)"/>
+  <line x1="512" y1="438" x2="546" y2="438" stroke="#4b5563" stroke-width="2" marker-end="url(#m-grey)"/>
+  <line x1="612" y1="438" x2="650" y2="438" stroke="#4b5563" stroke-width="2" marker-end="url(#m-grey)"/>
+  <text x="672" y="443" text-anchor="middle" fill="#374151">null</text>
+  <path d="M 390 418 C 420 394, 540 394, 572 416" fill="none" stroke="#15803d" stroke-width="2.5" marker-end="url(#m-green)"/>
+  <line x1="380" y1="480" x2="380" y2="461" stroke="#1d4ed8" stroke-width="2" marker-end="url(#m-blue)"/>
+  <text x="380" y="497" text-anchor="middle" fill="#1d4ed8" font-size="13" font-weight="700">slow</text>
+  <text x="480" y="497" text-anchor="middle" fill="#b91c1c" font-size="13" font-weight="700">removed</text>
+</svg>

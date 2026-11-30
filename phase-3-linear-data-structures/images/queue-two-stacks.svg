@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="730" height="290" viewBox="0 0 730 290" font-family="Segoe UI, Arial, sans-serif" font-size="14">
+  <defs>
+    <marker id="m-blue" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 0L10 5L0 10z" fill="#1d4ed8"/></marker>
+    <marker id="m-green" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 0L10 5L0 10z" fill="#15803d"/></marker>
+    <marker id="m-orange" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 0L10 5L0 10z" fill="#c2410c"/></marker>
+    <marker id="m-purple" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 0L10 5L0 10z" fill="#7e22ce"/></marker>
+    <marker id="m-red" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 0L10 5L0 10z" fill="#b91c1c"/></marker>
+    <marker id="m-grey" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 0L10 5L0 10z" fill="#4b5563"/></marker>
+  </defs>
+  <rect x="0" y="0" width="730" height="290" fill="#ffffff"/>
+  <text x="125" y="26" text-anchor="middle" fill="#374151" font-size="13" font-weight="700">push 1, push 2, push 3</text>
+  <text x="125" y="44" text-anchor="middle" fill="#374151" font-size="13" font-weight="700">everything lands on "in"</text>
+  <path d="M 37.0 124 L 37.0 220 L 103.0 220 L 103.0 124" fill="none" stroke="#4b5563" stroke-width="2"/>
+  <rect x="42" y="188" width="56" height="28" rx="4" fill="#dbeafe" stroke="#1d4ed8" stroke-width="2"/>
+  <text x="70" y="207" text-anchor="middle" fill="#111" font-weight="700">1</text>
+  <rect x="42" y="158" width="56" height="28" rx="4" fill="#dbeafe" stroke="#1d4ed8" stroke-width="2"/>
+  <text x="70" y="177" text-anchor="middle" fill="#111" font-weight="700">2</text>
+  <rect x="42" y="128" width="56" height="28" rx="4" fill="#dbeafe" stroke="#1d4ed8" stroke-width="2"/>
+  <text x="70" y="147" text-anchor="middle" fill="#111" font-weight="700">3</text>
+  <path d="M 147.0 124 L 147.0 220 L 213.0 220 L 213.0 124" fill="none" stroke="#4b5563" stroke-width="2"/>
+  <text x="70" y="242" text-anchor="middle" fill="#1d4ed8" font-weight="700">in</text>
+  <text x="180" y="242" text-anchor="middle" fill="#15803d" font-weight="700">out</text>
+  <text x="125" y="270" text-anchor="middle" fill="#374151" font-size="13">front of the queue (1) is buried</text>
+  <text x="365" y="26" text-anchor="middle" fill="#374151" font-size="13" font-weight="700">pop: "out" is empty, so pour</text>
+  <text x="365" y="44" text-anchor="middle" fill="#374151" font-size="13" font-weight="700">all of "in" into "out"</text>
+  <path d="M 277.0 124 L 277.0 220 L 343.0 220 L 343.0 124" fill="none" stroke="#4b5563" stroke-width="2"/>
+  <path d="M 387.0 124 L 387.0 220 L 453.0 220 L 453.0 124" fill="none" stroke="#4b5563" stroke-width="2"/>
+  <rect x="392" y="188" width="56" height="28" rx="4" fill="#dcfce7" stroke="#15803d" stroke-width="2"/>
+  <text x="420" y="207" text-anchor="middle" fill="#111" font-weight="700">3</text>
+  <rect x="392" y="158" width="56" height="28" rx="4" fill="#dcfce7" stroke="#15803d" stroke-width="2"/>
+  <text x="420" y="177" text-anchor="middle" fill="#111" font-weight="700">2</text>
+  <rect x="392" y="128" width="56" height="28" rx="4" fill="#ffedd5" stroke="#c2410c" stroke-width="2"/>
+  <text x="420" y="147" text-anchor="middle" fill="#111" font-weight="700">1</text>
+  <text x="310" y="242" text-anchor="middle" fill="#1d4ed8" font-weight="700">in</text>
+  <text x="420" y="242" text-anchor="middle" fill="#15803d" font-weight="700">out</text>
+  <text x="365" y="270" text-anchor="middle" fill="#374151" font-size="13">pop returns 1 (the oldest)</text>
+  <text x="605" y="26" text-anchor="middle" fill="#374151" font-size="13" font-weight="700">push 4, then pop</text>
+  <text x="605" y="44" text-anchor="middle" fill="#374151" font-size="13" font-weight="700">"out" is not empty: no pour</text>
+  <path d="M 517.0 124 L 517.0 220 L 583.0 220 L 583.0 124" fill="none" stroke="#4b5563" stroke-width="2"/>
+  <rect x="522" y="188" width="56" height="28" rx="4" fill="#dbeafe" stroke="#1d4ed8" stroke-width="2"/>
+  <text x="550" y="207" text-anchor="middle" fill="#111" font-weight="700">4</text>
+  <path d="M 627.0 124 L 627.0 220 L 693.0 220 L 693.0 124" fill="none" stroke="#4b5563" stroke-width="2"/>
+  <rect x="632" y="188" width="56" height="28" rx="4" fill="#dcfce7" stroke="#15803d" stroke-width="2"/>
+  <text x="660" y="207" text-anchor="middle" fill="#111" font-weight="700">3</text>
+  <rect x="632" y="158" width="56" height="28" rx="4" fill="#ffedd5" stroke="#c2410c" stroke-width="2"/>
+  <text x="660" y="177" text-anchor="middle" fill="#111" font-weight="700">2</text>
+  <text x="550" y="242" text-anchor="middle" fill="#1d4ed8" font-weight="700">in</text>
+  <text x="660" y="242" text-anchor="middle" fill="#15803d" font-weight="700">out</text>
+  <text x="605" y="270" text-anchor="middle" fill="#374151" font-size="13">pop returns 2</text>
+  <path d="M 310 108 Q 365 66 417 106" fill="none" stroke="#c2410c" stroke-width="2.5" marker-end="url(#m-orange)"/>
+  <text x="365" y="80" text-anchor="middle" fill="#c2410c" font-size="13" font-weight="700">pour</text>
+  <line x1="245" y1="60" x2="245" y2="250" stroke="#4b5563" stroke-width="1" stroke-dasharray="4 4"/>
+  <line x1="485" y1="60" x2="485" y2="250" stroke="#4b5563" stroke-width="1" stroke-dasharray="4 4"/>
+</svg>

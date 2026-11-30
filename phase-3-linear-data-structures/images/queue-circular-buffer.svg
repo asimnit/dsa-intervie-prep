@@ -1,0 +1,94 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="480" viewBox="0 0 640 480" font-family="Segoe UI, Arial, sans-serif" font-size="14">
+  <defs>
+    <marker id="m-blue" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 0L10 5L0 10z" fill="#1d4ed8"/></marker>
+    <marker id="m-green" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 0L10 5L0 10z" fill="#15803d"/></marker>
+    <marker id="m-orange" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 0L10 5L0 10z" fill="#c2410c"/></marker>
+    <marker id="m-purple" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 0L10 5L0 10z" fill="#7e22ce"/></marker>
+    <marker id="m-red" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 0L10 5L0 10z" fill="#b91c1c"/></marker>
+    <marker id="m-grey" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 0L10 5L0 10z" fill="#4b5563"/></marker>
+  </defs>
+  <rect x="0" y="0" width="640" height="480" fill="#ffffff"/>
+  <text x="20" y="54" text-anchor="start" fill="#111" font-weight="700">enqueue 1, 2, 3</text>
+  <text x="20" y="74" text-anchor="start" fill="#374151">head = 0, size = 3</text>
+  <text x="256" y="30" text-anchor="middle" fill="#374151" font-size="12">0</text>
+  <rect x="220" y="36" width="72" height="36" rx="4" fill="#dbeafe" stroke="#1d4ed8" stroke-width="2"/>
+  <text x="256" y="59" text-anchor="middle" fill="#111" font-weight="700">1</text>
+  <text x="328" y="30" text-anchor="middle" fill="#374151" font-size="12">1</text>
+  <rect x="292" y="36" width="72" height="36" rx="4" fill="#dbeafe" stroke="#1d4ed8" stroke-width="2"/>
+  <text x="328" y="59" text-anchor="middle" fill="#111" font-weight="700">2</text>
+  <text x="400" y="30" text-anchor="middle" fill="#374151" font-size="12">2</text>
+  <rect x="364" y="36" width="72" height="36" rx="4" fill="#dbeafe" stroke="#1d4ed8" stroke-width="2"/>
+  <text x="400" y="59" text-anchor="middle" fill="#111" font-weight="700">3</text>
+  <text x="472" y="30" text-anchor="middle" fill="#374151" font-size="12">3</text>
+  <rect x="436" y="36" width="72" height="36" rx="4" fill="#f9fafb" stroke="#4b5563" stroke-width="2"/>
+  <text x="472" y="59" text-anchor="middle" fill="#111" font-weight="700"></text>
+  <text x="544" y="30" text-anchor="middle" fill="#374151" font-size="12">4</text>
+  <rect x="508" y="36" width="72" height="36" rx="4" fill="#f9fafb" stroke="#4b5563" stroke-width="2"/>
+  <text x="544" y="59" text-anchor="middle" fill="#111" font-weight="700"></text>
+  <line x1="256" y1="96" x2="256" y2="77" stroke="#1d4ed8" stroke-width="2" marker-end="url(#m-blue)"/>
+  <text x="256" y="113" text-anchor="middle" fill="#1d4ed8" font-size="13" font-weight="700">head</text>
+  <line x1="472" y1="96" x2="472" y2="77" stroke="#c2410c" stroke-width="2" marker-end="url(#m-orange)"/>
+  <text x="472" y="113" text-anchor="middle" fill="#c2410c" font-size="13" font-weight="700">write</text>
+  <text x="20" y="162" text-anchor="start" fill="#111" font-weight="700">dequeue twice</text>
+  <text x="20" y="182" text-anchor="start" fill="#374151">head = 2, size = 1</text>
+  <text x="256" y="138" text-anchor="middle" fill="#374151" font-size="12">0</text>
+  <rect x="220" y="144" width="72" height="36" rx="4" fill="#f9fafb" stroke="#4b5563" stroke-width="2"/>
+  <text x="256" y="167" text-anchor="middle" fill="#111" font-weight="700"></text>
+  <text x="328" y="138" text-anchor="middle" fill="#374151" font-size="12">1</text>
+  <rect x="292" y="144" width="72" height="36" rx="4" fill="#f9fafb" stroke="#4b5563" stroke-width="2"/>
+  <text x="328" y="167" text-anchor="middle" fill="#111" font-weight="700"></text>
+  <text x="400" y="138" text-anchor="middle" fill="#374151" font-size="12">2</text>
+  <rect x="364" y="144" width="72" height="36" rx="4" fill="#dbeafe" stroke="#1d4ed8" stroke-width="2"/>
+  <text x="400" y="167" text-anchor="middle" fill="#111" font-weight="700">3</text>
+  <text x="472" y="138" text-anchor="middle" fill="#374151" font-size="12">3</text>
+  <rect x="436" y="144" width="72" height="36" rx="4" fill="#f9fafb" stroke="#4b5563" stroke-width="2"/>
+  <text x="472" y="167" text-anchor="middle" fill="#111" font-weight="700"></text>
+  <text x="544" y="138" text-anchor="middle" fill="#374151" font-size="12">4</text>
+  <rect x="508" y="144" width="72" height="36" rx="4" fill="#f9fafb" stroke="#4b5563" stroke-width="2"/>
+  <text x="544" y="167" text-anchor="middle" fill="#111" font-weight="700"></text>
+  <line x1="400" y1="204" x2="400" y2="185" stroke="#1d4ed8" stroke-width="2" marker-end="url(#m-blue)"/>
+  <text x="400" y="221" text-anchor="middle" fill="#1d4ed8" font-size="13" font-weight="700">head</text>
+  <line x1="472" y1="204" x2="472" y2="185" stroke="#c2410c" stroke-width="2" marker-end="url(#m-orange)"/>
+  <text x="472" y="221" text-anchor="middle" fill="#c2410c" font-size="13" font-weight="700">write</text>
+  <text x="20" y="270" text-anchor="start" fill="#111" font-weight="700">enqueue 4, 5, 6</text>
+  <text x="20" y="290" text-anchor="start" fill="#374151">6 wraps to index 0</text>
+  <text x="256" y="246" text-anchor="middle" fill="#374151" font-size="12">0</text>
+  <rect x="220" y="252" width="72" height="36" rx="4" fill="#dbeafe" stroke="#1d4ed8" stroke-width="2"/>
+  <text x="256" y="275" text-anchor="middle" fill="#111" font-weight="700">6</text>
+  <text x="328" y="246" text-anchor="middle" fill="#374151" font-size="12">1</text>
+  <rect x="292" y="252" width="72" height="36" rx="4" fill="#f9fafb" stroke="#4b5563" stroke-width="2"/>
+  <text x="328" y="275" text-anchor="middle" fill="#111" font-weight="700"></text>
+  <text x="400" y="246" text-anchor="middle" fill="#374151" font-size="12">2</text>
+  <rect x="364" y="252" width="72" height="36" rx="4" fill="#dbeafe" stroke="#1d4ed8" stroke-width="2"/>
+  <text x="400" y="275" text-anchor="middle" fill="#111" font-weight="700">3</text>
+  <text x="472" y="246" text-anchor="middle" fill="#374151" font-size="12">3</text>
+  <rect x="436" y="252" width="72" height="36" rx="4" fill="#dbeafe" stroke="#1d4ed8" stroke-width="2"/>
+  <text x="472" y="275" text-anchor="middle" fill="#111" font-weight="700">4</text>
+  <text x="544" y="246" text-anchor="middle" fill="#374151" font-size="12">4</text>
+  <rect x="508" y="252" width="72" height="36" rx="4" fill="#dbeafe" stroke="#1d4ed8" stroke-width="2"/>
+  <text x="544" y="275" text-anchor="middle" fill="#111" font-weight="700">5</text>
+  <line x1="400" y1="312" x2="400" y2="293" stroke="#1d4ed8" stroke-width="2" marker-end="url(#m-blue)"/>
+  <text x="400" y="329" text-anchor="middle" fill="#1d4ed8" font-size="13" font-weight="700">head</text>
+  <line x1="328" y1="312" x2="328" y2="293" stroke="#c2410c" stroke-width="2" marker-end="url(#m-orange)"/>
+  <text x="328" y="329" text-anchor="middle" fill="#c2410c" font-size="13" font-weight="700">write</text>
+  <text x="20" y="378" text-anchor="start" fill="#111" font-weight="700">enqueue 7</text>
+  <text x="20" y="398" text-anchor="start" fill="#374151">size = 5: full</text>
+  <text x="256" y="354" text-anchor="middle" fill="#374151" font-size="12">0</text>
+  <rect x="220" y="360" width="72" height="36" rx="4" fill="#dbeafe" stroke="#1d4ed8" stroke-width="2"/>
+  <text x="256" y="383" text-anchor="middle" fill="#111" font-weight="700">6</text>
+  <text x="328" y="354" text-anchor="middle" fill="#374151" font-size="12">1</text>
+  <rect x="292" y="360" width="72" height="36" rx="4" fill="#dbeafe" stroke="#1d4ed8" stroke-width="2"/>
+  <text x="328" y="383" text-anchor="middle" fill="#111" font-weight="700">7</text>
+  <text x="400" y="354" text-anchor="middle" fill="#374151" font-size="12">2</text>
+  <rect x="364" y="360" width="72" height="36" rx="4" fill="#dbeafe" stroke="#1d4ed8" stroke-width="2"/>
+  <text x="400" y="383" text-anchor="middle" fill="#111" font-weight="700">3</text>
+  <text x="472" y="354" text-anchor="middle" fill="#374151" font-size="12">3</text>
+  <rect x="436" y="360" width="72" height="36" rx="4" fill="#dbeafe" stroke="#1d4ed8" stroke-width="2"/>
+  <text x="472" y="383" text-anchor="middle" fill="#111" font-weight="700">4</text>
+  <text x="544" y="354" text-anchor="middle" fill="#374151" font-size="12">4</text>
+  <rect x="508" y="360" width="72" height="36" rx="4" fill="#dbeafe" stroke="#1d4ed8" stroke-width="2"/>
+  <text x="544" y="383" text-anchor="middle" fill="#111" font-weight="700">5</text>
+  <line x1="400" y1="420" x2="400" y2="401" stroke="#7e22ce" stroke-width="2" marker-end="url(#m-purple)"/>
+  <text x="400" y="437" text-anchor="middle" fill="#7e22ce" font-size="13" font-weight="700">head = write</text>
+  <text x="320" y="462" text-anchor="middle" fill="#374151" font-size="13">write = (head + size) % capacity.  Indices wrap with % instead of shifting elements.</text>
+</svg>

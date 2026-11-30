@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="310" viewBox="0 0 760 310" font-family="Segoe UI, Arial, sans-serif" font-size="14">
+  <defs>
+    <marker id="ar" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#4b5563"/></marker>
+  </defs>
+  <rect x="0" y="0" width="760" height="310" fill="#ffffff"/>
+  <text x="380" y="28" text-anchor="middle" fill="#111" font-size="16" font-weight="700">Subarray sum equals k = 7: look for an earlier prefix equal to P[j] - k</text>
+  <text x="104" y="95" text-anchor="end" fill="#374151" font-size="14">nums</text>
+  <text x="104" y="185" text-anchor="end" fill="#374151" font-size="14">prefix P</text>
+  <text x="180.0" y="62" text-anchor="middle" fill="#374151" font-size="12">0</text>
+  <text x="240.0" y="62" text-anchor="middle" fill="#374151" font-size="12">1</text>
+  <text x="300.0" y="62" text-anchor="middle" fill="#374151" font-size="12">2</text>
+  <text x="360.0" y="62" text-anchor="middle" fill="#374151" font-size="12">3</text>
+  <text x="420.0" y="62" text-anchor="middle" fill="#374151" font-size="12">4</text>
+  <text x="480.0" y="62" text-anchor="middle" fill="#374151" font-size="12">5</text>
+  <text x="540.0" y="62" text-anchor="middle" fill="#374151" font-size="12">6</text>
+  <text x="600.0" y="62" text-anchor="middle" fill="#374151" font-size="12">7</text>
+  <rect x="150.0" y="70" width="60" height="40" fill="#ffffff" stroke="#4b5563" stroke-width="1.5"/>
+  <text x="180.0" y="95.0" text-anchor="middle" fill="#111" font-size="15" font-weight="700">3</text>
+  <rect x="210.0" y="70" width="60" height="40" fill="#ffffff" stroke="#4b5563" stroke-width="1.5"/>
+  <text x="240.0" y="95.0" text-anchor="middle" fill="#111" font-size="15" font-weight="700">4</text>
+  <rect x="270.0" y="70" width="60" height="40" fill="#dcfce7" stroke="#15803d" stroke-width="1.5"/>
+  <text x="300.0" y="95.0" text-anchor="middle" fill="#111" font-size="15" font-weight="700">7</text>
+  <rect x="330.0" y="70" width="60" height="40" fill="#dcfce7" stroke="#15803d" stroke-width="1.5"/>
+  <text x="360.0" y="95.0" text-anchor="middle" fill="#111" font-size="15" font-weight="700">2</text>
+  <rect x="390.0" y="70" width="60" height="40" fill="#dcfce7" stroke="#15803d" stroke-width="1.5"/>
+  <text x="420.0" y="95.0" text-anchor="middle" fill="#111" font-size="15" font-weight="700">-3</text>
+  <rect x="450.0" y="70" width="60" height="40" fill="#dcfce7" stroke="#15803d" stroke-width="1.5"/>
+  <text x="480.0" y="95.0" text-anchor="middle" fill="#111" font-size="15" font-weight="700">1</text>
+  <rect x="510.0" y="70" width="60" height="40" fill="#ffffff" stroke="#4b5563" stroke-width="1.5"/>
+  <text x="540.0" y="95.0" text-anchor="middle" fill="#111" font-size="15" font-weight="700">4</text>
+  <rect x="570.0" y="70" width="60" height="40" fill="#ffffff" stroke="#4b5563" stroke-width="1.5"/>
+  <text x="600.0" y="95.0" text-anchor="middle" fill="#111" font-size="15" font-weight="700">2</text>
+  <rect x="120" y="160" width="60" height="40" fill="#ffffff" stroke="#4b5563" stroke-width="1.5"/>
+  <text x="150.0" y="185.0" text-anchor="middle" fill="#111" font-size="15" font-weight="700">0</text>
+  <rect x="180" y="160" width="60" height="40" fill="#ffffff" stroke="#4b5563" stroke-width="1.5"/>
+  <text x="210.0" y="185.0" text-anchor="middle" fill="#111" font-size="15" font-weight="700">3</text>
+  <rect x="240" y="160" width="60" height="40" fill="#ffedd5" stroke="#c2410c" stroke-width="1.5"/>
+  <text x="270.0" y="185.0" text-anchor="middle" fill="#111" font-size="15" font-weight="700">7</text>
+  <rect x="300" y="160" width="60" height="40" fill="#ffffff" stroke="#4b5563" stroke-width="1.5"/>
+  <text x="330.0" y="185.0" text-anchor="middle" fill="#111" font-size="15" font-weight="700">14</text>
+  <rect x="360" y="160" width="60" height="40" fill="#ffffff" stroke="#4b5563" stroke-width="1.5"/>
+  <text x="390.0" y="185.0" text-anchor="middle" fill="#111" font-size="15" font-weight="700">16</text>
+  <rect x="420" y="160" width="60" height="40" fill="#ffffff" stroke="#4b5563" stroke-width="1.5"/>
+  <text x="450.0" y="185.0" text-anchor="middle" fill="#111" font-size="15" font-weight="700">13</text>
+  <rect x="480" y="160" width="60" height="40" fill="#dbeafe" stroke="#1d4ed8" stroke-width="1.5"/>
+  <text x="510.0" y="185.0" text-anchor="middle" fill="#111" font-size="15" font-weight="700">14</text>
+  <rect x="540" y="160" width="60" height="40" fill="#ffffff" stroke="#4b5563" stroke-width="1.5"/>
+  <text x="570.0" y="185.0" text-anchor="middle" fill="#111" font-size="15" font-weight="700">18</text>
+  <rect x="600" y="160" width="60" height="40" fill="#ffffff" stroke="#4b5563" stroke-width="1.5"/>
+  <text x="630.0" y="185.0" text-anchor="middle" fill="#111" font-size="15" font-weight="700">20</text>
+  <text x="150.0" y="218" text-anchor="middle" fill="#374151" font-size="12">P[0]</text>
+  <text x="210.0" y="218" text-anchor="middle" fill="#374151" font-size="12">P[1]</text>
+  <text x="270.0" y="218" text-anchor="middle" fill="#374151" font-size="12">P[2]</text>
+  <text x="330.0" y="218" text-anchor="middle" fill="#374151" font-size="12">P[3]</text>
+  <text x="390.0" y="218" text-anchor="middle" fill="#374151" font-size="12">P[4]</text>
+  <text x="450.0" y="218" text-anchor="middle" fill="#374151" font-size="12">P[5]</text>
+  <text x="510.0" y="218" text-anchor="middle" fill="#374151" font-size="12">P[6]</text>
+  <text x="570.0" y="218" text-anchor="middle" fill="#374151" font-size="12">P[7]</text>
+  <text x="630.0" y="218" text-anchor="middle" fill="#374151" font-size="12">P[8]</text>
+  <line x1="270.0" y1="112" x2="270.0" y2="158" stroke="#c2410c" stroke-width="2" stroke-dasharray="5 4"/>
+  <line x1="510.0" y1="112" x2="510.0" y2="158" stroke="#1d4ed8" stroke-width="2" stroke-dasharray="5 4"/>
+  <text x="380" y="252" text-anchor="middle" fill="#111" font-size="14" font-weight="700">P[6] - P[2] = 14 - 7 = 7 = k, so nums[2..5] sums to k</text>
+  <text x="380" y="276" text-anchor="middle" fill="#374151" font-size="14">Standing at P[6] = 14, ask the map: how many earlier prefixes equal 14 - 7 = 7?</text>
+</svg>

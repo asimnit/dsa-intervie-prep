@@ -1,0 +1,149 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="600" viewBox="0 0 760 600" font-family="Segoe UI, Arial, sans-serif" font-size="14">
+  <defs>
+    <marker id="ar" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#4b5563"/></marker>
+  </defs>
+  <rect x="0" y="0" width="760" height="600" fill="#ffffff"/>
+  <text x="380" y="28" text-anchor="middle" fill="#111" font-size="16" font-weight="700">Shortest subarray with sum &gt;= 7: grow until valid, shrink while valid</text>
+  <text x="138.0" y="60" text-anchor="middle" fill="#374151" font-size="12">0</text>
+  <text x="194.0" y="60" text-anchor="middle" fill="#374151" font-size="12">1</text>
+  <text x="250.0" y="60" text-anchor="middle" fill="#374151" font-size="12">2</text>
+  <text x="306.0" y="60" text-anchor="middle" fill="#374151" font-size="12">3</text>
+  <text x="362.0" y="60" text-anchor="middle" fill="#374151" font-size="12">4</text>
+  <text x="418.0" y="60" text-anchor="middle" fill="#374151" font-size="12">5</text>
+  <text x="20" y="93" text-anchor="start" fill="#374151" font-size="14">L=0 R=2</text>
+  <rect x="110" y="70" width="56" height="36" fill="#ffedd5" stroke="#c2410c" stroke-width="1.5"/>
+  <text x="138.0" y="93.0" text-anchor="middle" fill="#111" font-size="15" font-weight="700">2</text>
+  <rect x="166" y="70" width="56" height="36" fill="#ffedd5" stroke="#c2410c" stroke-width="1.5"/>
+  <text x="194.0" y="93.0" text-anchor="middle" fill="#111" font-size="15" font-weight="700">3</text>
+  <rect x="222" y="70" width="56" height="36" fill="#ffedd5" stroke="#c2410c" stroke-width="1.5"/>
+  <text x="250.0" y="93.0" text-anchor="middle" fill="#111" font-size="15" font-weight="700">1</text>
+  <rect x="278" y="70" width="56" height="36" fill="#ffffff" stroke="#4b5563" stroke-width="1.5"/>
+  <text x="306.0" y="93.0" text-anchor="middle" fill="#111" font-size="15" font-weight="700">2</text>
+  <rect x="334" y="70" width="56" height="36" fill="#ffffff" stroke="#4b5563" stroke-width="1.5"/>
+  <text x="362.0" y="93.0" text-anchor="middle" fill="#111" font-size="15" font-weight="700">4</text>
+  <rect x="390" y="70" width="56" height="36" fill="#ffffff" stroke="#4b5563" stroke-width="1.5"/>
+  <text x="418.0" y="93.0" text-anchor="middle" fill="#111" font-size="15" font-weight="700">3</text>
+  <rect x="110" y="70" width="168" height="36" fill="none" stroke="#c2410c" stroke-width="3.5"/>
+  <text x="466" y="93" text-anchor="start" fill="#374151" font-size="13">sum 6 &lt; 7: grow R</text>
+  <text x="20" y="149" text-anchor="start" fill="#374151" font-size="14">L=0 R=3</text>
+  <rect x="110" y="126" width="56" height="36" fill="#dcfce7" stroke="#15803d" stroke-width="1.5"/>
+  <text x="138.0" y="149.0" text-anchor="middle" fill="#111" font-size="15" font-weight="700">2</text>
+  <rect x="166" y="126" width="56" height="36" fill="#dcfce7" stroke="#15803d" stroke-width="1.5"/>
+  <text x="194.0" y="149.0" text-anchor="middle" fill="#111" font-size="15" font-weight="700">3</text>
+  <rect x="222" y="126" width="56" height="36" fill="#dcfce7" stroke="#15803d" stroke-width="1.5"/>
+  <text x="250.0" y="149.0" text-anchor="middle" fill="#111" font-size="15" font-weight="700">1</text>
+  <rect x="278" y="126" width="56" height="36" fill="#dcfce7" stroke="#15803d" stroke-width="1.5"/>
+  <text x="306.0" y="149.0" text-anchor="middle" fill="#111" font-size="15" font-weight="700">2</text>
+  <rect x="334" y="126" width="56" height="36" fill="#ffffff" stroke="#4b5563" stroke-width="1.5"/>
+  <text x="362.0" y="149.0" text-anchor="middle" fill="#111" font-size="15" font-weight="700">4</text>
+  <rect x="390" y="126" width="56" height="36" fill="#ffffff" stroke="#4b5563" stroke-width="1.5"/>
+  <text x="418.0" y="149.0" text-anchor="middle" fill="#111" font-size="15" font-weight="700">3</text>
+  <rect x="110" y="126" width="224" height="36" fill="none" stroke="#15803d" stroke-width="3.5"/>
+  <text x="466" y="149" text-anchor="start" fill="#15803d" font-size="13" font-weight="700">sum 8 &gt;= 7: length 4, best = 4, shrink L</text>
+  <text x="20" y="205" text-anchor="start" fill="#374151" font-size="14">L=1 R=3</text>
+  <rect x="110" y="182" width="56" height="36" fill="#f9fafb" stroke="#9ca3af" stroke-width="1.5"/>
+  <text x="138.0" y="205.0" text-anchor="middle" fill="#9ca3af" font-size="15" font-weight="700">2</text>
+  <rect x="166" y="182" width="56" height="36" fill="#ffedd5" stroke="#c2410c" stroke-width="1.5"/>
+  <text x="194.0" y="205.0" text-anchor="middle" fill="#111" font-size="15" font-weight="700">3</text>
+  <rect x="222" y="182" width="56" height="36" fill="#ffedd5" stroke="#c2410c" stroke-width="1.5"/>
+  <text x="250.0" y="205.0" text-anchor="middle" fill="#111" font-size="15" font-weight="700">1</text>
+  <rect x="278" y="182" width="56" height="36" fill="#ffedd5" stroke="#c2410c" stroke-width="1.5"/>
+  <text x="306.0" y="205.0" text-anchor="middle" fill="#111" font-size="15" font-weight="700">2</text>
+  <rect x="334" y="182" width="56" height="36" fill="#ffffff" stroke="#4b5563" stroke-width="1.5"/>
+  <text x="362.0" y="205.0" text-anchor="middle" fill="#111" font-size="15" font-weight="700">4</text>
+  <rect x="390" y="182" width="56" height="36" fill="#ffffff" stroke="#4b5563" stroke-width="1.5"/>
+  <text x="418.0" y="205.0" text-anchor="middle" fill="#111" font-size="15" font-weight="700">3</text>
+  <rect x="166" y="182" width="168" height="36" fill="none" stroke="#c2410c" stroke-width="3.5"/>
+  <text x="466" y="205" text-anchor="start" fill="#374151" font-size="13">sum 6 &lt; 7: grow R</text>
+  <text x="20" y="261" text-anchor="start" fill="#374151" font-size="14">L=1 R=4</text>
+  <rect x="110" y="238" width="56" height="36" fill="#f9fafb" stroke="#9ca3af" stroke-width="1.5"/>
+  <text x="138.0" y="261.0" text-anchor="middle" fill="#9ca3af" font-size="15" font-weight="700">2</text>
+  <rect x="166" y="238" width="56" height="36" fill="#dcfce7" stroke="#15803d" stroke-width="1.5"/>
+  <text x="194.0" y="261.0" text-anchor="middle" fill="#111" font-size="15" font-weight="700">3</text>
+  <rect x="222" y="238" width="56" height="36" fill="#dcfce7" stroke="#15803d" stroke-width="1.5"/>
+  <text x="250.0" y="261.0" text-anchor="middle" fill="#111" font-size="15" font-weight="700">1</text>
+  <rect x="278" y="238" width="56" height="36" fill="#dcfce7" stroke="#15803d" stroke-width="1.5"/>
+  <text x="306.0" y="261.0" text-anchor="middle" fill="#111" font-size="15" font-weight="700">2</text>
+  <rect x="334" y="238" width="56" height="36" fill="#dcfce7" stroke="#15803d" stroke-width="1.5"/>
+  <text x="362.0" y="261.0" text-anchor="middle" fill="#111" font-size="15" font-weight="700">4</text>
+  <rect x="390" y="238" width="56" height="36" fill="#ffffff" stroke="#4b5563" stroke-width="1.5"/>
+  <text x="418.0" y="261.0" text-anchor="middle" fill="#111" font-size="15" font-weight="700">3</text>
+  <rect x="166" y="238" width="224" height="36" fill="none" stroke="#15803d" stroke-width="3.5"/>
+  <text x="466" y="261" text-anchor="start" fill="#15803d" font-size="13" font-weight="700">sum 10 &gt;= 7: length 4, shrink L</text>
+  <text x="20" y="317" text-anchor="start" fill="#374151" font-size="14">L=2 R=4</text>
+  <rect x="110" y="294" width="56" height="36" fill="#f9fafb" stroke="#9ca3af" stroke-width="1.5"/>
+  <text x="138.0" y="317.0" text-anchor="middle" fill="#9ca3af" font-size="15" font-weight="700">2</text>
+  <rect x="166" y="294" width="56" height="36" fill="#f9fafb" stroke="#9ca3af" stroke-width="1.5"/>
+  <text x="194.0" y="317.0" text-anchor="middle" fill="#9ca3af" font-size="15" font-weight="700">3</text>
+  <rect x="222" y="294" width="56" height="36" fill="#dcfce7" stroke="#15803d" stroke-width="1.5"/>
+  <text x="250.0" y="317.0" text-anchor="middle" fill="#111" font-size="15" font-weight="700">1</text>
+  <rect x="278" y="294" width="56" height="36" fill="#dcfce7" stroke="#15803d" stroke-width="1.5"/>
+  <text x="306.0" y="317.0" text-anchor="middle" fill="#111" font-size="15" font-weight="700">2</text>
+  <rect x="334" y="294" width="56" height="36" fill="#dcfce7" stroke="#15803d" stroke-width="1.5"/>
+  <text x="362.0" y="317.0" text-anchor="middle" fill="#111" font-size="15" font-weight="700">4</text>
+  <rect x="390" y="294" width="56" height="36" fill="#ffffff" stroke="#4b5563" stroke-width="1.5"/>
+  <text x="418.0" y="317.0" text-anchor="middle" fill="#111" font-size="15" font-weight="700">3</text>
+  <rect x="222" y="294" width="168" height="36" fill="none" stroke="#15803d" stroke-width="3.5"/>
+  <text x="466" y="317" text-anchor="start" fill="#15803d" font-size="13" font-weight="700">sum 7 &gt;= 7: length 3, best = 3, shrink L</text>
+  <text x="20" y="373" text-anchor="start" fill="#374151" font-size="14">L=3 R=4</text>
+  <rect x="110" y="350" width="56" height="36" fill="#f9fafb" stroke="#9ca3af" stroke-width="1.5"/>
+  <text x="138.0" y="373.0" text-anchor="middle" fill="#9ca3af" font-size="15" font-weight="700">2</text>
+  <rect x="166" y="350" width="56" height="36" fill="#f9fafb" stroke="#9ca3af" stroke-width="1.5"/>
+  <text x="194.0" y="373.0" text-anchor="middle" fill="#9ca3af" font-size="15" font-weight="700">3</text>
+  <rect x="222" y="350" width="56" height="36" fill="#f9fafb" stroke="#9ca3af" stroke-width="1.5"/>
+  <text x="250.0" y="373.0" text-anchor="middle" fill="#9ca3af" font-size="15" font-weight="700">1</text>
+  <rect x="278" y="350" width="56" height="36" fill="#ffedd5" stroke="#c2410c" stroke-width="1.5"/>
+  <text x="306.0" y="373.0" text-anchor="middle" fill="#111" font-size="15" font-weight="700">2</text>
+  <rect x="334" y="350" width="56" height="36" fill="#ffedd5" stroke="#c2410c" stroke-width="1.5"/>
+  <text x="362.0" y="373.0" text-anchor="middle" fill="#111" font-size="15" font-weight="700">4</text>
+  <rect x="390" y="350" width="56" height="36" fill="#ffffff" stroke="#4b5563" stroke-width="1.5"/>
+  <text x="418.0" y="373.0" text-anchor="middle" fill="#111" font-size="15" font-weight="700">3</text>
+  <rect x="278" y="350" width="112" height="36" fill="none" stroke="#c2410c" stroke-width="3.5"/>
+  <text x="466" y="373" text-anchor="start" fill="#374151" font-size="13">sum 6 &lt; 7: grow R</text>
+  <text x="20" y="429" text-anchor="start" fill="#374151" font-size="14">L=3 R=5</text>
+  <rect x="110" y="406" width="56" height="36" fill="#f9fafb" stroke="#9ca3af" stroke-width="1.5"/>
+  <text x="138.0" y="429.0" text-anchor="middle" fill="#9ca3af" font-size="15" font-weight="700">2</text>
+  <rect x="166" y="406" width="56" height="36" fill="#f9fafb" stroke="#9ca3af" stroke-width="1.5"/>
+  <text x="194.0" y="429.0" text-anchor="middle" fill="#9ca3af" font-size="15" font-weight="700">3</text>
+  <rect x="222" y="406" width="56" height="36" fill="#f9fafb" stroke="#9ca3af" stroke-width="1.5"/>
+  <text x="250.0" y="429.0" text-anchor="middle" fill="#9ca3af" font-size="15" font-weight="700">1</text>
+  <rect x="278" y="406" width="56" height="36" fill="#dcfce7" stroke="#15803d" stroke-width="1.5"/>
+  <text x="306.0" y="429.0" text-anchor="middle" fill="#111" font-size="15" font-weight="700">2</text>
+  <rect x="334" y="406" width="56" height="36" fill="#dcfce7" stroke="#15803d" stroke-width="1.5"/>
+  <text x="362.0" y="429.0" text-anchor="middle" fill="#111" font-size="15" font-weight="700">4</text>
+  <rect x="390" y="406" width="56" height="36" fill="#dcfce7" stroke="#15803d" stroke-width="1.5"/>
+  <text x="418.0" y="429.0" text-anchor="middle" fill="#111" font-size="15" font-weight="700">3</text>
+  <rect x="278" y="406" width="168" height="36" fill="none" stroke="#15803d" stroke-width="3.5"/>
+  <text x="466" y="429" text-anchor="start" fill="#15803d" font-size="13" font-weight="700">sum 9 &gt;= 7: length 3, shrink L</text>
+  <text x="20" y="485" text-anchor="start" fill="#374151" font-size="14">L=4 R=5</text>
+  <rect x="110" y="462" width="56" height="36" fill="#f9fafb" stroke="#9ca3af" stroke-width="1.5"/>
+  <text x="138.0" y="485.0" text-anchor="middle" fill="#9ca3af" font-size="15" font-weight="700">2</text>
+  <rect x="166" y="462" width="56" height="36" fill="#f9fafb" stroke="#9ca3af" stroke-width="1.5"/>
+  <text x="194.0" y="485.0" text-anchor="middle" fill="#9ca3af" font-size="15" font-weight="700">3</text>
+  <rect x="222" y="462" width="56" height="36" fill="#f9fafb" stroke="#9ca3af" stroke-width="1.5"/>
+  <text x="250.0" y="485.0" text-anchor="middle" fill="#9ca3af" font-size="15" font-weight="700">1</text>
+  <rect x="278" y="462" width="56" height="36" fill="#f9fafb" stroke="#9ca3af" stroke-width="1.5"/>
+  <text x="306.0" y="485.0" text-anchor="middle" fill="#9ca3af" font-size="15" font-weight="700">2</text>
+  <rect x="334" y="462" width="56" height="36" fill="#dcfce7" stroke="#15803d" stroke-width="1.5"/>
+  <text x="362.0" y="485.0" text-anchor="middle" fill="#111" font-size="15" font-weight="700">4</text>
+  <rect x="390" y="462" width="56" height="36" fill="#dcfce7" stroke="#15803d" stroke-width="1.5"/>
+  <text x="418.0" y="485.0" text-anchor="middle" fill="#111" font-size="15" font-weight="700">3</text>
+  <rect x="334" y="462" width="112" height="36" fill="none" stroke="#15803d" stroke-width="3.5"/>
+  <text x="466" y="485" text-anchor="start" fill="#15803d" font-size="13" font-weight="700">sum 7 &gt;= 7: length 2, best = 2, shrink L</text>
+  <text x="20" y="541" text-anchor="start" fill="#374151" font-size="14">L=5 R=5</text>
+  <rect x="110" y="518" width="56" height="36" fill="#f9fafb" stroke="#9ca3af" stroke-width="1.5"/>
+  <text x="138.0" y="541.0" text-anchor="middle" fill="#9ca3af" font-size="15" font-weight="700">2</text>
+  <rect x="166" y="518" width="56" height="36" fill="#f9fafb" stroke="#9ca3af" stroke-width="1.5"/>
+  <text x="194.0" y="541.0" text-anchor="middle" fill="#9ca3af" font-size="15" font-weight="700">3</text>
+  <rect x="222" y="518" width="56" height="36" fill="#f9fafb" stroke="#9ca3af" stroke-width="1.5"/>
+  <text x="250.0" y="541.0" text-anchor="middle" fill="#9ca3af" font-size="15" font-weight="700">1</text>
+  <rect x="278" y="518" width="56" height="36" fill="#f9fafb" stroke="#9ca3af" stroke-width="1.5"/>
+  <text x="306.0" y="541.0" text-anchor="middle" fill="#9ca3af" font-size="15" font-weight="700">2</text>
+  <rect x="334" y="518" width="56" height="36" fill="#f9fafb" stroke="#9ca3af" stroke-width="1.5"/>
+  <text x="362.0" y="541.0" text-anchor="middle" fill="#9ca3af" font-size="15" font-weight="700">4</text>
+  <rect x="390" y="518" width="56" height="36" fill="#ffedd5" stroke="#c2410c" stroke-width="1.5"/>
+  <text x="418.0" y="541.0" text-anchor="middle" fill="#111" font-size="15" font-weight="700">3</text>
+  <rect x="390" y="518" width="56" height="36" fill="none" stroke="#c2410c" stroke-width="3.5"/>
+  <text x="466" y="541" text-anchor="start" fill="#374151" font-size="13">sum 3 &lt; 7 and R is at the end: stop</text>
+  <text x="110" y="584" text-anchor="start" fill="#374151" font-size="13">green window = valid (record its length), orange window = not valid yet</text>
+</svg>
