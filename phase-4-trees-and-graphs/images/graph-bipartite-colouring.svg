@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="740" height="340" viewBox="0 0 740 340" font-family="Segoe UI, Arial, sans-serif" font-size="14">
+  <defs><marker id="ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#b91c1c"/></marker></defs>
+  <rect x="0" y="0" width="740" height="340" fill="#ffffff"/>
+  <text x="20" y="28" text-anchor="start" fill="#111" font-weight="700">Bipartite check: give every edge two different colours, or find an edge that cannot</text>
+  <text x="20" y="62" text-anchor="start" fill="#15803d" font-size="13" font-weight="700">4-cycle: works</text>
+  <line x1="90" y1="120" x2="210" y2="120" stroke="#9ca3af" stroke-width="1.5"/>
+  <line x1="210" y1="120" x2="210" y2="220" stroke="#9ca3af" stroke-width="1.5"/>
+  <line x1="210" y1="220" x2="90" y2="220" stroke="#9ca3af" stroke-width="1.5"/>
+  <line x1="90" y1="220" x2="90" y2="120" stroke="#9ca3af" stroke-width="1.5"/>
+  <circle cx="90" cy="120" r="17" fill="#dbeafe" stroke="#1d4ed8" stroke-width="1.5"/>
+  <text x="90" y="125" text-anchor="middle" fill="#111">0</text>
+  <circle cx="210" cy="120" r="17" fill="#ffedd5" stroke="#c2410c" stroke-width="1.5"/>
+  <text x="210" y="125" text-anchor="middle" fill="#111">1</text>
+  <circle cx="210" cy="220" r="17" fill="#dbeafe" stroke="#1d4ed8" stroke-width="1.5"/>
+  <text x="210" y="225" text-anchor="middle" fill="#111">2</text>
+  <circle cx="90" cy="220" r="17" fill="#ffedd5" stroke="#c2410c" stroke-width="1.5"/>
+  <text x="90" y="225" text-anchor="middle" fill="#111">3</text>
+  <text x="150" y="262" text-anchor="middle" fill="#374151" font-size="12">BFS: 0 gets colour 0, 1 and 3 get 1,</text>
+  <text x="150" y="280" text-anchor="middle" fill="#374151" font-size="12">2 gets 0. Every edge joins two colours.</text>
+  <text x="150" y="298" text-anchor="middle" fill="#15803d" font-size="12" font-weight="700">result: bipartite</text>
+  <text x="420" y="62" text-anchor="start" fill="#b91c1c" font-size="13" font-weight="700">triangle: fails</text>
+  <line x1="500" y1="200" x2="640" y2="200" stroke="#9ca3af" stroke-width="1.5"/>
+  <line x1="500" y1="200" x2="570" y2="110" stroke="#9ca3af" stroke-width="1.5"/>
+  <line x1="640" y1="200" x2="570" y2="110" stroke="#b91c1c" stroke-width="2.5" stroke-dasharray="5 4"/>
+  <circle cx="500" cy="200" r="17" fill="#dbeafe" stroke="#1d4ed8" stroke-width="1.5"/>
+  <text x="500" y="205" text-anchor="middle" fill="#111">0</text>
+  <circle cx="640" cy="200" r="17" fill="#ffedd5" stroke="#c2410c" stroke-width="1.5"/>
+  <text x="640" y="205" text-anchor="middle" fill="#111">1</text>
+  <circle cx="570" cy="110" r="17" fill="#ffedd5" stroke="#c2410c" stroke-width="1.5"/>
+  <text x="570" y="115" text-anchor="middle" fill="#111">2</text>
+  <text x="570" y="248" text-anchor="middle" fill="#374151" font-size="12">0 gets colour 0, so 1 and 2 get colour 1.</text>
+  <text x="570" y="266" text-anchor="middle" fill="#374151" font-size="12">Then 1 looks at 2: same colour,</text>
+  <text x="570" y="284" text-anchor="middle" fill="#b91c1c" font-size="12" font-weight="700">the dashed edge breaks the rule.</text>
+  <text x="570" y="302" text-anchor="middle" fill="#b91c1c" font-size="12" font-weight="700">result: not bipartite</text>
+  <text x="20" y="326" text-anchor="start" fill="#374151" font-size="12">Blue = colour 0, orange = colour 1. A graph is bipartite exactly when it has no odd cycle.</text>
+</svg>

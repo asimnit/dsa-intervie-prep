@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="300" viewBox="0 0 760 300" font-family="Segoe UI, Arial, sans-serif" font-size="14">
+  <rect x="0" y="0" width="760" height="300" fill="#ffffff"/>
+  <text x="380" y="28" text-anchor="middle" fill="#111" font-size="16" font-weight="700">Building P: the new cell, plus the block above, plus the block on the left, minus the corner</text>
+
+  <text x="60" y="64" fill="#1d4ed8" font-size="13" font-weight="700">above = P[r][c+1] = corner + top strip</text>
+
+  <rect x="60" y="80" width="150" height="90" fill="#f3e8ff" stroke="#7e22ce" stroke-width="2"/>
+  <text x="135" y="120" text-anchor="middle" fill="#111" font-weight="700">corner</text>
+  <text x="135" y="140" text-anchor="middle" fill="#7e22ce" font-size="13" font-weight="700">P[r][c]</text>
+
+  <rect x="210" y="80" width="120" height="90" fill="#dbeafe" stroke="#1d4ed8" stroke-width="2"/>
+  <text x="270" y="130" text-anchor="middle" fill="#111" font-weight="700">top strip</text>
+
+  <rect x="60" y="170" width="150" height="60" fill="#ffedd5" stroke="#c2410c" stroke-width="2"/>
+  <text x="135" y="206" text-anchor="middle" fill="#111" font-weight="700">left strip</text>
+
+  <rect x="210" y="170" width="120" height="60" fill="#dcfce7" stroke="#15803d" stroke-width="2.5"/>
+  <text x="270" y="195" text-anchor="middle" fill="#111" font-weight="700">new cell</text>
+  <text x="270" y="213" text-anchor="middle" fill="#15803d" font-size="13" font-weight="700">a[r][c]</text>
+
+  <rect x="56" y="76" width="278" height="98" fill="none" stroke="#1d4ed8" stroke-width="2" stroke-dasharray="7 4"/>
+  <rect x="50" y="72" width="164" height="162" fill="none" stroke="#c2410c" stroke-width="2" stroke-dasharray="7 4"/>
+  <text x="60" y="250" fill="#c2410c" font-size="13" font-weight="700">left = P[r+1][c] = corner + left strip</text>
+
+  <text x="380" y="100" fill="#111" font-weight="700">The big block P[r+1][c+1] is made of:</text>
+  <text x="380" y="124" fill="#374151" font-size="13">corner + top strip + left strip + new cell</text>
+  <text x="380" y="156" fill="#374151" font-size="13">above + left = (corner + top strip) + (corner + left strip)</text>
+  <text x="380" y="176" fill="#b91c1c" font-size="13" font-weight="700">the corner is counted twice, so subtract it once</text>
+  <text x="380" y="198" fill="#374151" font-size="13">then add the new cell, which is in neither block</text>
+
+  <text x="380" y="286" text-anchor="middle" fill="#111" font-weight="700">P[r+1][c+1] = a[r][c] + P[r][c+1] + P[r+1][c] - P[r][c]</text>
+</svg>

@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="936" height="370" viewBox="0 0 936 370" font-family="Segoe UI, Arial, sans-serif" font-size="14">
+<defs><marker id="a" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#c2410c"/></marker><marker id="b" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#1d4ed8"/></marker></defs>
+<rect width="936" height="370" fill="#fff"/>
+<text x="468.0" y="26" text-anchor="middle" font-size="15" font-weight="700" fill="#111">Word Break on "leetcode": can(i) looks at earlier prefixes, so the table is filled left to right</text>
+<text x="20" y="100" text-anchor="start" font-size="12" fill="#6b7280">each state reads</text>
+<text x="20" y="116" text-anchor="start" font-size="12" fill="#6b7280">smaller states</text>
+<path d="M854 138 C 854 46.0, 518 46.0, 518 134" fill="none" stroke="#c2410c" stroke-width="2" marker-end="url(#a)"/>
+<path d="M518 138 C 518 46.0, 182 46.0, 182 134" fill="none" stroke="#c2410c" stroke-width="2" marker-end="url(#a)"/>
+<rect x="150" y="142" width="64" height="38" rx="5" fill="#e5e7eb" stroke="#6b7280" stroke-width="2"/>
+<text x="182" y="166" text-anchor="middle" font-size="13" font-weight="700" fill="#111">can(0)</text>
+<rect x="234" y="142" width="64" height="38" rx="5" fill="#bfdbfe" stroke="#1d4ed8" stroke-width="2"/>
+<text x="266" y="166" text-anchor="middle" font-size="13" font-weight="700" fill="#111">can(1)</text>
+<rect x="318" y="142" width="64" height="38" rx="5" fill="#bfdbfe" stroke="#1d4ed8" stroke-width="2"/>
+<text x="350" y="166" text-anchor="middle" font-size="13" font-weight="700" fill="#111">can(2)</text>
+<rect x="402" y="142" width="64" height="38" rx="5" fill="#bfdbfe" stroke="#1d4ed8" stroke-width="2"/>
+<text x="434" y="166" text-anchor="middle" font-size="13" font-weight="700" fill="#111">can(3)</text>
+<rect x="486" y="142" width="64" height="38" rx="5" fill="#bfdbfe" stroke="#1d4ed8" stroke-width="2"/>
+<text x="518" y="166" text-anchor="middle" font-size="13" font-weight="700" fill="#111">can(4)</text>
+<rect x="570" y="142" width="64" height="38" rx="5" fill="#bfdbfe" stroke="#1d4ed8" stroke-width="2"/>
+<text x="602" y="166" text-anchor="middle" font-size="13" font-weight="700" fill="#111">can(5)</text>
+<rect x="654" y="142" width="64" height="38" rx="5" fill="#bfdbfe" stroke="#1d4ed8" stroke-width="2"/>
+<text x="686" y="166" text-anchor="middle" font-size="13" font-weight="700" fill="#111">can(6)</text>
+<rect x="738" y="142" width="64" height="38" rx="5" fill="#bfdbfe" stroke="#1d4ed8" stroke-width="2"/>
+<text x="770" y="166" text-anchor="middle" font-size="13" font-weight="700" fill="#111">can(7)</text>
+<rect x="822" y="142" width="64" height="38" rx="5" fill="#bfdbfe" stroke="#1d4ed8" stroke-width="2"/>
+<text x="854" y="166" text-anchor="middle" font-size="13" font-weight="700" fill="#111">can(8)</text>
+<text x="20" y="215" text-anchor="start" font-size="13" font-weight="700" fill="#111">Top-down memo:</text>
+<text x="20" y="232" text-anchor="start" font-size="12" fill="#6b7280">answer stored #</text>
+<text x="20" y="262" text-anchor="start" font-size="13" font-weight="700" fill="#111">Bottom-up table:</text>
+<text x="20" y="279" text-anchor="start" font-size="12" fill="#6b7280">cell filled #</text>
+<text x="182" y="226" text-anchor="middle" font-size="13" fill="#6b7280">base</text>
+<text x="182" y="273" text-anchor="middle" font-size="13" fill="#6b7280">preset</text>
+<text x="266" y="228" text-anchor="middle" font-size="16" font-weight="700" fill="#c2410c">1</text>
+<text x="266" y="275" text-anchor="middle" font-size="16" font-weight="700" fill="#15803d">1</text>
+<text x="350" y="228" text-anchor="middle" font-size="16" font-weight="700" fill="#c2410c">2</text>
+<text x="350" y="275" text-anchor="middle" font-size="16" font-weight="700" fill="#15803d">2</text>
+<text x="434" y="228" text-anchor="middle" font-size="16" font-weight="700" fill="#c2410c">3</text>
+<text x="434" y="275" text-anchor="middle" font-size="16" font-weight="700" fill="#15803d">3</text>
+<text x="518" y="228" text-anchor="middle" font-size="16" font-weight="700" fill="#c2410c">4</text>
+<text x="518" y="275" text-anchor="middle" font-size="16" font-weight="700" fill="#15803d">4</text>
+<text x="602" y="228" text-anchor="middle" font-size="16" font-weight="700" fill="#c2410c">5</text>
+<text x="602" y="275" text-anchor="middle" font-size="16" font-weight="700" fill="#15803d">5</text>
+<text x="686" y="228" text-anchor="middle" font-size="16" font-weight="700" fill="#c2410c">6</text>
+<text x="686" y="275" text-anchor="middle" font-size="16" font-weight="700" fill="#15803d">6</text>
+<text x="770" y="228" text-anchor="middle" font-size="16" font-weight="700" fill="#c2410c">7</text>
+<text x="770" y="275" text-anchor="middle" font-size="16" font-weight="700" fill="#15803d">7</text>
+<text x="854" y="228" text-anchor="middle" font-size="16" font-weight="700" fill="#c2410c">8</text>
+<text x="854" y="275" text-anchor="middle" font-size="16" font-weight="700" fill="#15803d">8</text>
+<text x="20" y="318" text-anchor="start" font-size="13" fill="#374151">can(8) tries every cut j &lt; 8. The cut that works is j = 4 ("code"), and can(4) works through j = 0 ("leet"). Other cuts are drawn in the code, not here.</text>
+<text x="20" y="338" text-anchor="start" font-size="13" fill="#374151">Every call goes to a smaller prefix, so the smaller can(j) are stored first. The table loop is i = 1 .. 8 with dp[0] = true set first.</text>
+</svg>

@@ -1,0 +1,116 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="780" height="470" viewBox="0 0 780 470" font-family="Segoe UI, Arial, sans-serif" font-size="14">
+<defs><marker id="m" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#111"/></marker></defs>
+<rect width="780" height="470" fill="#ffffff"/>
+<text x="390.0" y="26" text-anchor="middle" font-size="16" font-weight="700" fill="#111">Every cell on one diagonal has the same number</text>
+<text x="212" y="48" text-anchor="middle" font-size="15" font-weight="700" fill="#111">"\" diagonals (down and right)</text>
+<text x="212" y="68" text-anchor="middle" font-size="13" fill="#374151">number = r - c</text>
+<text x="128.0" y="92" text-anchor="middle" font-size="12" fill="#6b7280">c0</text>
+<text x="184.0" y="92" text-anchor="middle" font-size="12" fill="#6b7280">c1</text>
+<text x="240.0" y="92" text-anchor="middle" font-size="12" fill="#6b7280">c2</text>
+<text x="296.0" y="92" text-anchor="middle" font-size="12" fill="#6b7280">c3</text>
+<text x="88" y="132.0" text-anchor="middle" font-size="12" fill="#6b7280">r0</text>
+<rect x="100" y="100" width="56" height="56" fill="#bbf7d0" stroke="#4b5563" stroke-width="1.5"/>
+<text x="128.0" y="133.0" text-anchor="middle" font-size="16" font-weight="700" fill="#111">0</text>
+<rect x="156" y="100" width="56" height="56" fill="#fef08a" stroke="#4b5563" stroke-width="1.5"/>
+<text x="184.0" y="133.0" text-anchor="middle" font-size="16" font-weight="700" fill="#111">-1</text>
+<rect x="212" y="100" width="56" height="56" fill="#fed7aa" stroke="#4b5563" stroke-width="1.5"/>
+<text x="240.0" y="133.0" text-anchor="middle" font-size="16" font-weight="700" fill="#111">-2</text>
+<rect x="268" y="100" width="56" height="56" fill="#fecaca" stroke="#4b5563" stroke-width="1.5"/>
+<text x="296.0" y="133.0" text-anchor="middle" font-size="16" font-weight="700" fill="#111">-3</text>
+<text x="88" y="188.0" text-anchor="middle" font-size="12" fill="#6b7280">r1</text>
+<rect x="100" y="156" width="56" height="56" fill="#a5f3fc" stroke="#4b5563" stroke-width="1.5"/>
+<text x="128.0" y="189.0" text-anchor="middle" font-size="16" font-weight="700" fill="#111">1</text>
+<rect x="156" y="156" width="56" height="56" fill="#bbf7d0" stroke="#4b5563" stroke-width="1.5"/>
+<text x="184.0" y="189.0" text-anchor="middle" font-size="16" font-weight="700" fill="#111">0</text>
+<rect x="212" y="156" width="56" height="56" fill="#fef08a" stroke="#4b5563" stroke-width="1.5"/>
+<text x="240.0" y="189.0" text-anchor="middle" font-size="16" font-weight="700" fill="#111">-1</text>
+<rect x="268" y="156" width="56" height="56" fill="#fed7aa" stroke="#4b5563" stroke-width="1.5"/>
+<text x="296.0" y="189.0" text-anchor="middle" font-size="16" font-weight="700" fill="#111">-2</text>
+<text x="88" y="244.0" text-anchor="middle" font-size="12" fill="#6b7280">r2</text>
+<rect x="100" y="212" width="56" height="56" fill="#bfdbfe" stroke="#4b5563" stroke-width="1.5"/>
+<text x="128.0" y="245.0" text-anchor="middle" font-size="16" font-weight="700" fill="#111">2</text>
+<rect x="156" y="212" width="56" height="56" fill="#a5f3fc" stroke="#4b5563" stroke-width="1.5"/>
+<text x="184.0" y="245.0" text-anchor="middle" font-size="16" font-weight="700" fill="#111">1</text>
+<rect x="212" y="212" width="56" height="56" fill="#bbf7d0" stroke="#4b5563" stroke-width="1.5"/>
+<text x="240.0" y="245.0" text-anchor="middle" font-size="16" font-weight="700" fill="#111">0</text>
+<rect x="268" y="212" width="56" height="56" fill="#fef08a" stroke="#4b5563" stroke-width="1.5"/>
+<text x="296.0" y="245.0" text-anchor="middle" font-size="16" font-weight="700" fill="#111">-1</text>
+<text x="88" y="300.0" text-anchor="middle" font-size="12" fill="#6b7280">r3</text>
+<rect x="100" y="268" width="56" height="56" fill="#e9d5ff" stroke="#4b5563" stroke-width="1.5"/>
+<text x="128.0" y="301.0" text-anchor="middle" font-size="16" font-weight="700" fill="#111">3</text>
+<rect x="156" y="268" width="56" height="56" fill="#bfdbfe" stroke="#4b5563" stroke-width="1.5"/>
+<text x="184.0" y="301.0" text-anchor="middle" font-size="16" font-weight="700" fill="#111">2</text>
+<rect x="212" y="268" width="56" height="56" fill="#a5f3fc" stroke="#4b5563" stroke-width="1.5"/>
+<text x="240.0" y="301.0" text-anchor="middle" font-size="16" font-weight="700" fill="#111">1</text>
+<rect x="268" y="268" width="56" height="56" fill="#bbf7d0" stroke="#4b5563" stroke-width="1.5"/>
+<text x="296.0" y="301.0" text-anchor="middle" font-size="16" font-weight="700" fill="#111">0</text>
+<line x1="112" y1="112" x2="312" y2="312" stroke="#111" stroke-width="3" marker-end="url(#m)"/>
+<text x="542" y="48" text-anchor="middle" font-size="15" font-weight="700" fill="#111">"/" diagonals (down and left)</text>
+<text x="542" y="68" text-anchor="middle" font-size="13" fill="#374151">number = r + c</text>
+<text x="458.0" y="92" text-anchor="middle" font-size="12" fill="#6b7280">c0</text>
+<text x="514.0" y="92" text-anchor="middle" font-size="12" fill="#6b7280">c1</text>
+<text x="570.0" y="92" text-anchor="middle" font-size="12" fill="#6b7280">c2</text>
+<text x="626.0" y="92" text-anchor="middle" font-size="12" fill="#6b7280">c3</text>
+<text x="418" y="132.0" text-anchor="middle" font-size="12" fill="#6b7280">r0</text>
+<rect x="430" y="100" width="56" height="56" fill="#fecaca" stroke="#4b5563" stroke-width="1.5"/>
+<text x="458.0" y="133.0" text-anchor="middle" font-size="16" font-weight="700" fill="#111">0</text>
+<rect x="486" y="100" width="56" height="56" fill="#fed7aa" stroke="#4b5563" stroke-width="1.5"/>
+<text x="514.0" y="133.0" text-anchor="middle" font-size="16" font-weight="700" fill="#111">1</text>
+<rect x="542" y="100" width="56" height="56" fill="#fef08a" stroke="#4b5563" stroke-width="1.5"/>
+<text x="570.0" y="133.0" text-anchor="middle" font-size="16" font-weight="700" fill="#111">2</text>
+<rect x="598" y="100" width="56" height="56" fill="#bbf7d0" stroke="#4b5563" stroke-width="1.5"/>
+<text x="626.0" y="133.0" text-anchor="middle" font-size="16" font-weight="700" fill="#111">3</text>
+<text x="418" y="188.0" text-anchor="middle" font-size="12" fill="#6b7280">r1</text>
+<rect x="430" y="156" width="56" height="56" fill="#fed7aa" stroke="#4b5563" stroke-width="1.5"/>
+<text x="458.0" y="189.0" text-anchor="middle" font-size="16" font-weight="700" fill="#111">1</text>
+<rect x="486" y="156" width="56" height="56" fill="#fef08a" stroke="#4b5563" stroke-width="1.5"/>
+<text x="514.0" y="189.0" text-anchor="middle" font-size="16" font-weight="700" fill="#111">2</text>
+<rect x="542" y="156" width="56" height="56" fill="#bbf7d0" stroke="#4b5563" stroke-width="1.5"/>
+<text x="570.0" y="189.0" text-anchor="middle" font-size="16" font-weight="700" fill="#111">3</text>
+<rect x="598" y="156" width="56" height="56" fill="#a5f3fc" stroke="#4b5563" stroke-width="1.5"/>
+<text x="626.0" y="189.0" text-anchor="middle" font-size="16" font-weight="700" fill="#111">4</text>
+<text x="418" y="244.0" text-anchor="middle" font-size="12" fill="#6b7280">r2</text>
+<rect x="430" y="212" width="56" height="56" fill="#fef08a" stroke="#4b5563" stroke-width="1.5"/>
+<text x="458.0" y="245.0" text-anchor="middle" font-size="16" font-weight="700" fill="#111">2</text>
+<rect x="486" y="212" width="56" height="56" fill="#bbf7d0" stroke="#4b5563" stroke-width="1.5"/>
+<text x="514.0" y="245.0" text-anchor="middle" font-size="16" font-weight="700" fill="#111">3</text>
+<rect x="542" y="212" width="56" height="56" fill="#a5f3fc" stroke="#4b5563" stroke-width="1.5"/>
+<text x="570.0" y="245.0" text-anchor="middle" font-size="16" font-weight="700" fill="#111">4</text>
+<rect x="598" y="212" width="56" height="56" fill="#bfdbfe" stroke="#4b5563" stroke-width="1.5"/>
+<text x="626.0" y="245.0" text-anchor="middle" font-size="16" font-weight="700" fill="#111">5</text>
+<text x="418" y="300.0" text-anchor="middle" font-size="12" fill="#6b7280">r3</text>
+<rect x="430" y="268" width="56" height="56" fill="#bbf7d0" stroke="#4b5563" stroke-width="1.5"/>
+<text x="458.0" y="301.0" text-anchor="middle" font-size="16" font-weight="700" fill="#111">3</text>
+<rect x="486" y="268" width="56" height="56" fill="#a5f3fc" stroke="#4b5563" stroke-width="1.5"/>
+<text x="514.0" y="301.0" text-anchor="middle" font-size="16" font-weight="700" fill="#111">4</text>
+<rect x="542" y="268" width="56" height="56" fill="#bfdbfe" stroke="#4b5563" stroke-width="1.5"/>
+<text x="570.0" y="301.0" text-anchor="middle" font-size="16" font-weight="700" fill="#111">5</text>
+<rect x="598" y="268" width="56" height="56" fill="#e9d5ff" stroke="#4b5563" stroke-width="1.5"/>
+<text x="626.0" y="301.0" text-anchor="middle" font-size="16" font-weight="700" fill="#111">6</text>
+<line x1="642" y1="112" x2="442" y2="312" stroke="#111" stroke-width="3" marker-end="url(#m)"/>
+<text x="100" y="370" text-anchor="start" font-size="13" font-weight="700" fill="#111">r - c</text>
+<text x="100" y="400" text-anchor="start" font-size="13" font-weight="700" fill="#111">index</text>
+<rect x="170" y="350" width="50" height="26" fill="#fecaca" stroke="#4b5563"/>
+<text x="195" y="368" text-anchor="middle" font-size="14" font-weight="700" fill="#111">-3</text>
+<text x="195" y="400" text-anchor="middle" font-size="14" font-weight="700" fill="#15803d">0</text>
+<rect x="228" y="350" width="50" height="26" fill="#fed7aa" stroke="#4b5563"/>
+<text x="253" y="368" text-anchor="middle" font-size="14" font-weight="700" fill="#111">-2</text>
+<text x="253" y="400" text-anchor="middle" font-size="14" font-weight="700" fill="#15803d">1</text>
+<rect x="286" y="350" width="50" height="26" fill="#fef08a" stroke="#4b5563"/>
+<text x="311" y="368" text-anchor="middle" font-size="14" font-weight="700" fill="#111">-1</text>
+<text x="311" y="400" text-anchor="middle" font-size="14" font-weight="700" fill="#15803d">2</text>
+<rect x="344" y="350" width="50" height="26" fill="#bbf7d0" stroke="#4b5563"/>
+<text x="369" y="368" text-anchor="middle" font-size="14" font-weight="700" fill="#111">0</text>
+<text x="369" y="400" text-anchor="middle" font-size="14" font-weight="700" fill="#15803d">3</text>
+<rect x="402" y="350" width="50" height="26" fill="#a5f3fc" stroke="#4b5563"/>
+<text x="427" y="368" text-anchor="middle" font-size="14" font-weight="700" fill="#111">1</text>
+<text x="427" y="400" text-anchor="middle" font-size="14" font-weight="700" fill="#15803d">4</text>
+<rect x="460" y="350" width="50" height="26" fill="#bfdbfe" stroke="#4b5563"/>
+<text x="485" y="368" text-anchor="middle" font-size="14" font-weight="700" fill="#111">2</text>
+<text x="485" y="400" text-anchor="middle" font-size="14" font-weight="700" fill="#15803d">5</text>
+<rect x="518" y="350" width="50" height="26" fill="#e9d5ff" stroke="#4b5563"/>
+<text x="543" y="368" text-anchor="middle" font-size="14" font-weight="700" fill="#111">3</text>
+<text x="543" y="400" text-anchor="middle" font-size="14" font-weight="700" fill="#15803d">6</text>
+<text x="390.0" y="432" text-anchor="middle" font-size="13" fill="#374151">r - c runs from -3 to 3, which cannot index an array. Add n - 1 = 3: index = r - c + n - 1 runs from 0 to 6.</text>
+<text x="390.0" y="454" text-anchor="middle" font-size="13" fill="#374151">r + c already runs from 0 to 6, so it needs no shift. Both arrays have 2n - 1 = 7 slots.</text>
+</svg>

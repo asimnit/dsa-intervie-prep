@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="440" viewBox="0 0 760 440" font-family="Segoe UI, Arial, sans-serif" font-size="14">
+  <defs>
+    <marker id="ag" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#4b5563"/></marker>
+    <marker id="ak" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#15803d"/></marker>
+  </defs>
+  <style>
+    .n { fill: #dbeafe; stroke: #1d4ed8; stroke-width: 2; }
+    .t { fill: #dcfce7; stroke: #15803d; stroke-width: 2.5; }
+    .d { fill: #f9fafb; stroke: #9ca3af; stroke-width: 1.5; stroke-dasharray: 5 3; }
+    .v { fill: #111; font-weight: 700; font-size: 14px; text-anchor: middle; }
+    .vg { fill: #15803d; font-weight: 700; font-size: 14px; text-anchor: middle; }
+    .e { fill: #374151; font-size: 13px; font-weight: 700; }
+    .s { fill: #6b7280; font-size: 12px; text-anchor: middle; }
+    .ar { stroke: #4b5563; stroke-width: 2; }
+    .ark { stroke: #15803d; stroke-width: 2.5; }
+  </style>
+  <rect x="0" y="0" width="760" height="440" fill="#ffffff"/>
+  <text x="380" y="26" text-anchor="middle" fill="#111" font-size="16" font-weight="700">Word Break decision tree: s = catsanddog, words = cat cats and sand dog</text>
+
+  <rect x="280" y="50" width="200" height="40" rx="8" class="n"/>
+  <text x="380" y="75" class="v">can(10)  catsanddog</text>
+  <rect x="540" y="50" width="200" height="40" rx="8" class="d"/>
+  <text x="640" y="67" class="s">other last pieces (g, og, ...)</text>
+  <text x="640" y="82" class="s">are not words: skipped</text>
+  <line x1="480" y1="70" x2="538" y2="70" stroke="#9ca3af" stroke-width="1.5" stroke-dasharray="5 3"/>
+
+  <line x1="380" y1="90" x2="380" y2="138" class="ar" marker-end="url(#ag)"/>
+  <text x="392" y="120" class="e">last word: dog</text>
+
+  <rect x="280" y="140" width="200" height="40" rx="8" class="n"/>
+  <text x="380" y="165" class="v">can(7)  catsand</text>
+  <rect x="540" y="140" width="200" height="40" rx="8" class="d"/>
+  <text x="640" y="157" class="s">other last pieces (d, nd, ...)</text>
+  <text x="640" y="172" class="s">are not words: skipped</text>
+  <line x1="480" y1="160" x2="538" y2="160" stroke="#9ca3af" stroke-width="1.5" stroke-dasharray="5 3"/>
+
+  <line x1="340" y1="180" x2="262" y2="248" class="ar" marker-end="url(#ag)"/>
+  <text x="280" y="222" text-anchor="end" class="e">last word: and</text>
+  <line x1="420" y1="180" x2="498" y2="248" class="ar" marker-end="url(#ag)"/>
+  <text x="478" y="222" class="e">last word: sand</text>
+
+  <rect x="150" y="250" width="200" height="40" rx="8" class="n"/>
+  <text x="250" y="275" class="v">can(4)  cats</text>
+  <rect x="410" y="250" width="200" height="40" rx="8" class="n"/>
+  <text x="510" y="275" class="v">can(3)  cat</text>
+
+  <line x1="250" y1="290" x2="250" y2="348" class="ark" marker-end="url(#ak)"/>
+  <text x="262" y="326" class="e">last word: cats</text>
+  <line x1="510" y1="290" x2="510" y2="348" class="ark" marker-end="url(#ak)"/>
+  <text x="522" y="326" class="e">last word: cat</text>
+
+  <rect x="150" y="350" width="200" height="40" rx="8" class="t"/>
+  <text x="250" y="375" class="vg">can(0)  empty: TRUE</text>
+  <rect x="410" y="350" width="200" height="40" rx="8" class="t"/>
+  <text x="510" y="375" class="vg">can(0)  empty: TRUE</text>
+
+  <text x="380" y="418" text-anchor="middle" fill="#111" font-size="13" font-weight="700">TRUE travels back up to can(10). The first TRUE is enough, so the search can stop there.</text>
+</svg>

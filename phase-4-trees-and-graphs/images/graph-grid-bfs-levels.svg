@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="740" height="360" viewBox="0 0 740 360" font-family="Segoe UI, Arial, sans-serif" font-size="14">
+  <defs><marker id="ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#b91c1c"/></marker></defs>
+  <rect x="0" y="0" width="740" height="360" fill="#ffffff"/>
+  <text x="20" y="28" text-anchor="start" fill="#111" font-weight="700">Grid BFS from (0, 0): each pass handles exactly sz cells, the level</text>
+  <text x="20" y="58" text-anchor="start" fill="#374151" font-size="12" font-weight="700">cell = level at which BFS reaches it</text>
+  <rect x="40" y="76" width="44" height="44" rx="3" fill="#ffedd5" stroke="#c2410c" stroke-width="1.5"/>
+  <text x="62.0" y="103.0" text-anchor="middle" fill="#111">0</text>
+  <rect x="90" y="76" width="44" height="44" rx="3" fill="#dbeafe" stroke="#1d4ed8" stroke-width="1.5"/>
+  <text x="112.0" y="103.0" text-anchor="middle" fill="#111">1</text>
+  <rect x="140" y="76" width="44" height="44" rx="3" fill="#dcfce7" stroke="#15803d" stroke-width="1.5"/>
+  <text x="162.0" y="103.0" text-anchor="middle" fill="#111">2</text>
+  <rect x="40" y="126" width="44" height="44" rx="3" fill="#dbeafe" stroke="#1d4ed8" stroke-width="1.5"/>
+  <text x="62.0" y="153.0" text-anchor="middle" fill="#111">1</text>
+  <rect x="90" y="126" width="44" height="44" rx="3" fill="#dcfce7" stroke="#15803d" stroke-width="1.5"/>
+  <text x="112.0" y="153.0" text-anchor="middle" fill="#111">2</text>
+  <rect x="140" y="126" width="44" height="44" rx="3" fill="#f3e8ff" stroke="#7e22ce" stroke-width="1.5"/>
+  <text x="162.0" y="153.0" text-anchor="middle" fill="#111">3</text>
+  <rect x="40" y="176" width="44" height="44" rx="3" fill="#dcfce7" stroke="#15803d" stroke-width="1.5"/>
+  <text x="62.0" y="203.0" text-anchor="middle" fill="#111">2</text>
+  <rect x="90" y="176" width="44" height="44" rx="3" fill="#f3e8ff" stroke="#7e22ce" stroke-width="1.5"/>
+  <text x="112.0" y="203.0" text-anchor="middle" fill="#111">3</text>
+  <rect x="140" y="176" width="44" height="44" rx="3" fill="#f9fafb" stroke="#4b5563" stroke-width="1.5"/>
+  <text x="162.0" y="203.0" text-anchor="middle" fill="#111">4</text>
+  <text x="40" y="244" text-anchor="start" fill="#374151" font-size="12">directions in order: up, down, left, right</text>
+  <text x="40" y="262" text-anchor="start" fill="#374151" font-size="12">seen[][] is set when a cell is pushed</text>
+  <text x="300" y="58" text-anchor="start" fill="#374151" font-size="12" font-weight="700">queue at the start of each pass</text>
+  <text x="300" y="96" text-anchor="start" fill="#374151" font-size="13" font-weight="700">level 0</text>
+  <rect x="372" y="76" width="56" height="28" rx="3" fill="#ffedd5" stroke="#c2410c" stroke-width="1.5"/>
+  <text x="400.0" y="95.0" text-anchor="middle" fill="#111">(0,0)</text>
+  <text x="568" y="96" text-anchor="start" fill="#374151" font-size="12">sz = 1</text>
+  <text x="300" y="140" text-anchor="start" fill="#374151" font-size="13" font-weight="700">level 1</text>
+  <rect x="372" y="120" width="56" height="28" rx="3" fill="#dbeafe" stroke="#1d4ed8" stroke-width="1.5"/>
+  <text x="400.0" y="139.0" text-anchor="middle" fill="#111">(1,0)</text>
+  <rect x="434" y="120" width="56" height="28" rx="3" fill="#dbeafe" stroke="#1d4ed8" stroke-width="1.5"/>
+  <text x="462.0" y="139.0" text-anchor="middle" fill="#111">(0,1)</text>
+  <text x="568" y="140" text-anchor="start" fill="#374151" font-size="12">sz = 2</text>
+  <text x="300" y="184" text-anchor="start" fill="#374151" font-size="13" font-weight="700">level 2</text>
+  <rect x="372" y="164" width="56" height="28" rx="3" fill="#dcfce7" stroke="#15803d" stroke-width="1.5"/>
+  <text x="400.0" y="183.0" text-anchor="middle" fill="#111">(2,0)</text>
+  <rect x="434" y="164" width="56" height="28" rx="3" fill="#dcfce7" stroke="#15803d" stroke-width="1.5"/>
+  <text x="462.0" y="183.0" text-anchor="middle" fill="#111">(1,1)</text>
+  <rect x="496" y="164" width="56" height="28" rx="3" fill="#dcfce7" stroke="#15803d" stroke-width="1.5"/>
+  <text x="524.0" y="183.0" text-anchor="middle" fill="#111">(0,2)</text>
+  <text x="568" y="184" text-anchor="start" fill="#374151" font-size="12">sz = 3</text>
+  <text x="300" y="228" text-anchor="start" fill="#374151" font-size="13" font-weight="700">level 3</text>
+  <rect x="372" y="208" width="56" height="28" rx="3" fill="#f3e8ff" stroke="#7e22ce" stroke-width="1.5"/>
+  <text x="400.0" y="227.0" text-anchor="middle" fill="#111">(2,1)</text>
+  <rect x="434" y="208" width="56" height="28" rx="3" fill="#f3e8ff" stroke="#7e22ce" stroke-width="1.5"/>
+  <text x="462.0" y="227.0" text-anchor="middle" fill="#111">(1,2)</text>
+  <text x="568" y="228" text-anchor="start" fill="#374151" font-size="12">sz = 2</text>
+  <text x="300" y="272" text-anchor="start" fill="#374151" font-size="13" font-weight="700">level 4</text>
+  <rect x="372" y="252" width="56" height="28" rx="3" fill="#f9fafb" stroke="#4b5563" stroke-width="1.5"/>
+  <text x="400.0" y="271.0" text-anchor="middle" fill="#111">(2,2)</text>
+  <text x="568" y="272" text-anchor="start" fill="#374151" font-size="12">sz = 1</text>
+  <text x="300" y="312" text-anchor="start" fill="#374151" font-size="12">sz = q.size() is read before the inner loop, so cells pushed during the pass</text>
+  <text x="300" y="330" text-anchor="start" fill="#374151" font-size="12">wait for the next pass. If the target is (2, 2), the answer is level 4.</text>
+</svg>

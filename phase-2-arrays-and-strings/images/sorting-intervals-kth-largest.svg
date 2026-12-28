@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="740" height="370" viewBox="0 0 740 370" font-family="Segoe UI, Arial, sans-serif" font-size="14">
+  <rect x="0" y="0" width="740" height="370" fill="#ffffff"/>
+  <text x="20" y="28" text-anchor="start" fill="#111" font-weight="700">Kth Largest: [3, 2, 1, 5, 6, 4], k = 2 (n = 6)</text>
+
+  <text x="20" y="58" text-anchor="start" fill="#111" font-weight="700">1. If it were sorted, the answer sits at index n - k</text>
+  <text x="20" y="96" text-anchor="start" fill="#374151" font-size="12">sorted</text>
+  <text x="518" y="82" text-anchor="middle" fill="#6b7280" font-size="12">k = 1</text>
+  <text x="458" y="82" text-anchor="middle" fill="#7e22ce" font-size="12" font-weight="700">k = 2</text>
+  <rect x="190" y="88" width="56" height="40" rx="4" fill="#f9fafb" stroke="#4b5563" stroke-width="1.5"/>
+  <text x="218" y="113" text-anchor="middle" fill="#9ca3af">1</text>
+  <rect x="250" y="88" width="56" height="40" rx="4" fill="#f9fafb" stroke="#4b5563" stroke-width="1.5"/>
+  <text x="278" y="113" text-anchor="middle" fill="#9ca3af">2</text>
+  <rect x="310" y="88" width="56" height="40" rx="4" fill="#f9fafb" stroke="#4b5563" stroke-width="1.5"/>
+  <text x="338" y="113" text-anchor="middle" fill="#9ca3af">3</text>
+  <rect x="370" y="88" width="56" height="40" rx="4" fill="#f9fafb" stroke="#4b5563" stroke-width="1.5"/>
+  <text x="398" y="113" text-anchor="middle" fill="#9ca3af">4</text>
+  <rect x="430" y="88" width="56" height="40" rx="4" fill="#f3e8ff" stroke="#7e22ce" stroke-width="2"/>
+  <text x="458" y="113" text-anchor="middle" fill="#111" font-weight="700">5</text>
+  <rect x="490" y="88" width="56" height="40" rx="4" fill="#f9fafb" stroke="#4b5563" stroke-width="1.5"/>
+  <text x="518" y="113" text-anchor="middle" fill="#9ca3af">6</text>
+  <text x="218" y="144" text-anchor="middle" fill="#6b7280" font-size="11">0</text>
+  <text x="278" y="144" text-anchor="middle" fill="#6b7280" font-size="11">1</text>
+  <text x="338" y="144" text-anchor="middle" fill="#6b7280" font-size="11">2</text>
+  <text x="398" y="144" text-anchor="middle" fill="#6b7280" font-size="11">3</text>
+  <text x="458" y="144" text-anchor="middle" fill="#7e22ce" font-size="11" font-weight="700">4</text>
+  <text x="518" y="144" text-anchor="middle" fill="#6b7280" font-size="11">5</text>
+  <text x="565" y="106" text-anchor="start" fill="#7e22ce" font-size="13" font-weight="700">target = n - k</text>
+  <text x="565" y="124" text-anchor="start" fill="#7e22ce" font-size="13" font-weight="700">= 6 - 2 = 4</text>
+
+  <text x="20" y="178" text-anchor="start" fill="#111" font-weight="700">2. One partition step (pivot 4) sorts nothing, it only builds three zones</text>
+  <text x="20" y="220" text-anchor="start" fill="#374151" font-size="12">after step</text>
+  <text x="458" y="200" text-anchor="middle" fill="#7e22ce" font-size="12" font-weight="700">target 4</text>
+  <rect x="190" y="208" width="56" height="40" rx="4" fill="#f9fafb" stroke="#4b5563" stroke-width="1.5"/>
+  <text x="218" y="233" text-anchor="middle" fill="#9ca3af">3</text>
+  <rect x="250" y="208" width="56" height="40" rx="4" fill="#f9fafb" stroke="#4b5563" stroke-width="1.5"/>
+  <text x="278" y="233" text-anchor="middle" fill="#9ca3af">2</text>
+  <rect x="310" y="208" width="56" height="40" rx="4" fill="#f9fafb" stroke="#4b5563" stroke-width="1.5"/>
+  <text x="338" y="233" text-anchor="middle" fill="#9ca3af">1</text>
+  <rect x="370" y="208" width="56" height="40" rx="4" fill="#dcfce7" stroke="#15803d" stroke-width="1.5"/>
+  <text x="398" y="233" text-anchor="middle" fill="#111" font-weight="700">4</text>
+  <rect x="430" y="208" width="56" height="40" rx="4" fill="#dbeafe" stroke="#1d4ed8" stroke-width="2"/>
+  <text x="458" y="233" text-anchor="middle" fill="#111">6</text>
+  <rect x="490" y="208" width="56" height="40" rx="4" fill="#dbeafe" stroke="#1d4ed8" stroke-width="1.5"/>
+  <text x="518" y="233" text-anchor="middle" fill="#111">5</text>
+  <text x="398" y="266" text-anchor="middle" fill="#15803d" font-size="12" font-weight="700">lt = gt = 3</text>
+  <text x="278" y="284" text-anchor="middle" fill="#4b5563" font-size="12" font-weight="700">&lt; pivot (indexes 0..2)</text>
+  <text x="398" y="284" text-anchor="middle" fill="#15803d" font-size="12" font-weight="700">= pivot</text>
+  <text x="488" y="284" text-anchor="middle" fill="#1d4ed8" font-size="12" font-weight="700">&gt; pivot</text>
+
+  <text x="20" y="316" text-anchor="start" fill="#374151" font-size="13">target &lt; lt: the answer is in the left zone, so hi = lt - 1</text>
+  <text x="20" y="336" text-anchor="start" fill="#374151" font-size="13">lt &lt;= target &lt;= gt: it equals the pivot, return pivot</text>
+  <text x="20" y="356" text-anchor="start" fill="#7e22ce" font-size="13" font-weight="700">target &gt; gt: the answer is in the right zone, so lo = gt + 1   (here 4 &gt; 3, so we keep only [4..5])</text>
+</svg>

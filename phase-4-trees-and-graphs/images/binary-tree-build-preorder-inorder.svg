@@ -1,0 +1,69 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="740" height="380" viewBox="0 0 740 380" font-family="Segoe UI, Arial, sans-serif" font-size="14">
+  <rect x="0" y="0" width="740" height="380" fill="#ffffff"/>
+  <text x="20" y="28" text-anchor="start" fill="#111" font-weight="700">Build from preorder [3, 9, 20, 15, 7] and inorder [9, 3, 15, 20, 7]</text>
+  <text x="20" y="56" text-anchor="start" fill="#7e22ce" font-size="13" font-weight="700">step 1</text>
+  <text x="20" y="87" text-anchor="start" fill="#374151" font-size="12" font-weight="700">preorder</text>
+  <rect x="120" y="68" width="44" height="28" rx="3" fill="#ffedd5" stroke="#c2410c" stroke-width="1.5"/>
+  <text x="142.0" y="87.0" text-anchor="middle" fill="#111">3</text>
+  <rect x="170" y="68" width="44" height="28" rx="3" fill="#f9fafb" stroke="#4b5563" stroke-width="1.5"/>
+  <text x="192.0" y="87.0" text-anchor="middle" fill="#111">9</text>
+  <rect x="220" y="68" width="44" height="28" rx="3" fill="#f9fafb" stroke="#4b5563" stroke-width="1.5"/>
+  <text x="242.0" y="87.0" text-anchor="middle" fill="#111">20</text>
+  <rect x="270" y="68" width="44" height="28" rx="3" fill="#f9fafb" stroke="#4b5563" stroke-width="1.5"/>
+  <text x="292.0" y="87.0" text-anchor="middle" fill="#111">15</text>
+  <rect x="320" y="68" width="44" height="28" rx="3" fill="#f9fafb" stroke="#4b5563" stroke-width="1.5"/>
+  <text x="342.0" y="87.0" text-anchor="middle" fill="#111">7</text>
+  <text x="20" y="129" text-anchor="start" fill="#374151" font-size="12" font-weight="700">inorder</text>
+  <rect x="120" y="110" width="44" height="28" rx="3" fill="#dbeafe" stroke="#1d4ed8" stroke-width="1.5"/>
+  <text x="142.0" y="129.0" text-anchor="middle" fill="#111">9</text>
+  <rect x="170" y="110" width="44" height="28" rx="3" fill="#ffedd5" stroke="#c2410c" stroke-width="1.5"/>
+  <text x="192.0" y="129.0" text-anchor="middle" fill="#111">3</text>
+  <rect x="220" y="110" width="44" height="28" rx="3" fill="#dcfce7" stroke="#15803d" stroke-width="1.5"/>
+  <text x="242.0" y="129.0" text-anchor="middle" fill="#111">15</text>
+  <rect x="270" y="110" width="44" height="28" rx="3" fill="#dcfce7" stroke="#15803d" stroke-width="1.5"/>
+  <text x="292.0" y="129.0" text-anchor="middle" fill="#111">20</text>
+  <rect x="320" y="110" width="44" height="28" rx="3" fill="#dcfce7" stroke="#15803d" stroke-width="1.5"/>
+  <text x="342.0" y="129.0" text-anchor="middle" fill="#111">7</text>
+  <text x="20" y="166" text-anchor="start" fill="#374151" font-size="12">root = first of preorder = 3. In inorder, 3 splits the rest:</text>
+  <text x="20" y="184" text-anchor="start" fill="#374151" font-size="12">left = [9] (1 node), right = [15, 20, 7].</text>
+  <text x="20" y="222" text-anchor="start" fill="#7e22ce" font-size="13" font-weight="700">step 2 (the right part)</text>
+  <text x="20" y="253" text-anchor="start" fill="#374151" font-size="12" font-weight="700">preorder</text>
+  <rect x="120" y="234" width="44" height="28" rx="3" fill="#f3f4f6" stroke="#d1d5db" stroke-width="1.5"/>
+  <text x="142.0" y="253.0" text-anchor="middle" fill="#9ca3af">3</text>
+  <rect x="170" y="234" width="44" height="28" rx="3" fill="#f3f4f6" stroke="#d1d5db" stroke-width="1.5"/>
+  <text x="192.0" y="253.0" text-anchor="middle" fill="#9ca3af">9</text>
+  <rect x="220" y="234" width="44" height="28" rx="3" fill="#ffedd5" stroke="#c2410c" stroke-width="1.5"/>
+  <text x="242.0" y="253.0" text-anchor="middle" fill="#111">20</text>
+  <rect x="270" y="234" width="44" height="28" rx="3" fill="#f9fafb" stroke="#4b5563" stroke-width="1.5"/>
+  <text x="292.0" y="253.0" text-anchor="middle" fill="#111">15</text>
+  <rect x="320" y="234" width="44" height="28" rx="3" fill="#f9fafb" stroke="#4b5563" stroke-width="1.5"/>
+  <text x="342.0" y="253.0" text-anchor="middle" fill="#111">7</text>
+  <text x="20" y="295" text-anchor="start" fill="#374151" font-size="12" font-weight="700">inorder</text>
+  <rect x="120" y="276" width="44" height="28" rx="3" fill="#f3f4f6" stroke="#d1d5db" stroke-width="1.5"/>
+  <text x="142.0" y="295.0" text-anchor="middle" fill="#9ca3af">9</text>
+  <rect x="170" y="276" width="44" height="28" rx="3" fill="#f3f4f6" stroke="#d1d5db" stroke-width="1.5"/>
+  <text x="192.0" y="295.0" text-anchor="middle" fill="#9ca3af">3</text>
+  <rect x="220" y="276" width="44" height="28" rx="3" fill="#dbeafe" stroke="#1d4ed8" stroke-width="1.5"/>
+  <text x="242.0" y="295.0" text-anchor="middle" fill="#111">15</text>
+  <rect x="270" y="276" width="44" height="28" rx="3" fill="#ffedd5" stroke="#c2410c" stroke-width="1.5"/>
+  <text x="292.0" y="295.0" text-anchor="middle" fill="#111">20</text>
+  <rect x="320" y="276" width="44" height="28" rx="3" fill="#dcfce7" stroke="#15803d" stroke-width="1.5"/>
+  <text x="342.0" y="295.0" text-anchor="middle" fill="#111">7</text>
+  <text x="20" y="332" text-anchor="start" fill="#374151" font-size="12">9 used pre[1], so the next root is pre[2] = 20. In inorder [15, 20, 7]:</text>
+  <text x="20" y="350" text-anchor="start" fill="#374151" font-size="12">left = [15], right = [7]. Both are single nodes, so they are leaves.</text>
+  <text x="560" y="62" text-anchor="start" fill="#374151" font-size="13" font-weight="700">result</text>
+  <line x1="620" y1="100" x2="570" y2="170" stroke="#9ca3af" stroke-width="1.5"/>
+  <line x1="620" y1="100" x2="670" y2="170" stroke="#9ca3af" stroke-width="1.5"/>
+  <line x1="670" y1="170" x2="640" y2="240" stroke="#9ca3af" stroke-width="1.5"/>
+  <line x1="670" y1="170" x2="700" y2="240" stroke="#9ca3af" stroke-width="1.5"/>
+  <circle cx="620" cy="100" r="18" fill="#ffedd5" stroke="#c2410c" stroke-width="1.5"/>
+  <text x="620" y="105" text-anchor="middle" fill="#111">3</text>
+  <circle cx="570" cy="170" r="18" fill="#dbeafe" stroke="#1d4ed8" stroke-width="1.5"/>
+  <text x="570" y="175" text-anchor="middle" fill="#111">9</text>
+  <circle cx="670" cy="170" r="18" fill="#ffedd5" stroke="#c2410c" stroke-width="1.5"/>
+  <text x="670" y="175" text-anchor="middle" fill="#111">20</text>
+  <circle cx="640" cy="240" r="18" fill="#dbeafe" stroke="#1d4ed8" stroke-width="1.5"/>
+  <text x="640" y="245" text-anchor="middle" fill="#111">15</text>
+  <circle cx="700" cy="240" r="18" fill="#dcfce7" stroke="#15803d" stroke-width="1.5"/>
+  <text x="700" y="245" text-anchor="middle" fill="#111">7</text>
+</svg>

@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="740" height="330" viewBox="0 0 740 330" font-family="Segoe UI, Arial, sans-serif" font-size="14">
+  <defs><marker id="ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#b91c1c"/></marker></defs>
+  <rect x="0" y="0" width="740" height="330" fill="#ffffff"/>
+  <text x="20" y="28" text-anchor="start" fill="#111" font-weight="700">Undirected cycle check: a visited neighbour that is not the parent closes a cycle</text>
+  <text x="20" y="62" text-anchor="start" fill="#15803d" font-size="13" font-weight="700">tree: no cycle</text>
+  <line x1="80" y1="140" x2="170" y2="140" stroke="#9ca3af" stroke-width="1.5"/>
+  <line x1="170" y1="140" x2="260" y2="140" stroke="#9ca3af" stroke-width="1.5"/>
+  <circle cx="80" cy="140" r="17" fill="#dcfce7" stroke="#15803d" stroke-width="1.5"/>
+  <text x="80" y="145" text-anchor="middle" fill="#111">0</text>
+  <circle cx="170" cy="140" r="17" fill="#dcfce7" stroke="#15803d" stroke-width="1.5"/>
+  <text x="170" y="145" text-anchor="middle" fill="#111">1</text>
+  <circle cx="260" cy="140" r="17" fill="#dcfce7" stroke="#15803d" stroke-width="1.5"/>
+  <text x="260" y="145" text-anchor="middle" fill="#111">2</text>
+  <text x="170" y="200" text-anchor="middle" fill="#374151" font-size="12">dfs(2, parent = 1): neighbour 1 is visited</text>
+  <text x="170" y="218" text-anchor="middle" fill="#374151" font-size="12">but it is the parent, so ignore it</text>
+  <text x="170" y="236" text-anchor="middle" fill="#15803d" font-size="12" font-weight="700">result: no cycle</text>
+  <text x="400" y="62" text-anchor="start" fill="#b91c1c" font-size="13" font-weight="700">triangle: cycle</text>
+  <line x1="480" y1="160" x2="600" y2="160" stroke="#9ca3af" stroke-width="1.5"/>
+  <line x1="600" y1="160" x2="540" y2="90" stroke="#9ca3af" stroke-width="1.5"/>
+  <line x1="540" y1="90" x2="480" y2="160" stroke="#b91c1c" stroke-width="2.5" stroke-dasharray="5 4"/>
+  <circle cx="480" cy="160" r="17" fill="#ffedd5" stroke="#c2410c" stroke-width="1.5"/>
+  <text x="480" y="165" text-anchor="middle" fill="#111">0</text>
+  <circle cx="600" cy="160" r="17" fill="#ffedd5" stroke="#c2410c" stroke-width="1.5"/>
+  <text x="600" y="165" text-anchor="middle" fill="#111">1</text>
+  <circle cx="540" cy="90" r="17" fill="#fee2e2" stroke="#b91c1c" stroke-width="1.5"/>
+  <text x="540" y="95" text-anchor="middle" fill="#111">2</text>
+  <text x="540" y="200" text-anchor="middle" fill="#374151" font-size="12">dfs(0) -> dfs(1, parent 0) -> dfs(2, parent 1)</text>
+  <text x="540" y="218" text-anchor="middle" fill="#374151" font-size="12">at 2: neighbour 0 is visited and is not the parent (1)</text>
+  <text x="540" y="236" text-anchor="middle" fill="#b91c1c" font-size="12" font-weight="700">the dashed edge 2-0 closes a cycle</text>
+  <text x="20" y="290" text-anchor="start" fill="#374151" font-size="12">Why the parent is skipped: in an undirected graph every edge is stored twice, so a node always sees the node it came from as visited.</text>
+  <text x="20" y="308" text-anchor="start" fill="#374151" font-size="12">That visit is the same edge walked backwards, not a cycle. Any other visited neighbour is a second path to the same node.</text>
+</svg>

@@ -4,7 +4,7 @@ Study material for the coding / DSA rounds of Software Engineer interviews, orga
 
 Content targets both mid-level (SDE II) and senior (SDE III / Staff) bars. Senior-leaning material is marked with **[Senior]**. All code is **C++17**, written the way you would write it in an interview (`class Solution`, STL only).
 
-**Status:** 11 of 37 topics written. Topics marked *Planned* are linked as soon as they are written.
+**Status:** 16 of 37 topics written. Topics marked *Planned* are linked as soon as they are written.
 
 ## What is a DSA round?
 
@@ -99,8 +99,8 @@ Concept docs 1.1 to 1.3 skip the problem sections and focus on reference tables,
 | --- | --- | --- | --- | --- | --- |
 | 3.1 | [Linked list](phase-3-linear-data-structures/3.1-linked-list.md) | P0 | dummy head, in-place reversal, fast and slow pointers, splitting and merging lists | Reverse Linked List (206), Merge Two Sorted Lists (21), Linked List Cycle II (142), Remove Nth Node From End of List (19), Reorder List (143), Reverse Nodes in k-Group (25) | Ready |
 | 3.2 | [Stack & monotonic stack](phase-3-linear-data-structures/3.2-stack-and-monotonic-stack.md) | P0 | matching and nesting, expression evaluation, min stack, next greater / smaller element | Valid Parentheses (20), Min Stack (155), Evaluate Reverse Polish Notation (150), Daily Temperatures (739), Decode String (394), Largest Rectangle in Histogram (84) | Ready |
-| 3.3 | Queue & deque | P1 | queue from stacks, circular buffer, monotonic deque, deque-optimised DP | Implement Queue using Stacks (232), Number of Recent Calls (933), Design Circular Queue (622), Jump Game VI (1696), Sliding Window Maximum (239), Shortest Subarray with Sum at Least K (862) | Planned |
-| 3.4 | Heap & top-K | P0 | binary heap, `priority_queue`, size-K heap, K-way merge, two heaps | Kth Largest Element in a Stream (703), Last Stone Weight (1046), K Closest Points to Origin (973), Top K Frequent Elements (347), Merge k Sorted Lists (23), Find Median from Data Stream (295) | Planned |
+| 3.3 | [Queue & deque](phase-3-linear-data-structures/3.3-queue-and-deque.md) | P1 | queue from stacks, circular buffer, monotonic deque, deque-optimised DP | Implement Queue using Stacks (232), Number of Recent Calls (933), Design Circular Queue (622), Jump Game VI (1696), Sliding Window Maximum (239), Shortest Subarray with Sum at Least K (862) | Ready |
+| 3.4 | [Heap & top-K](phase-3-linear-data-structures/3.4-heap-and-top-k.md) | P0 | binary heap, `priority_queue`, size-K heap, K-way merge, two heaps | Kth Largest Element in a Stream (703), Last Stone Weight (1046), K Closest Points to Origin (973), Top K Frequent Elements (347), Merge k Sorted Lists (23), Find Median from Data Stream (295) | Ready |
 
 **Interview questions:** Prove Floyd's cycle detection finds the cycle start. Why is a monotonic stack O(n) despite the inner loop? Why a min-heap for the K *largest* elements? Heap or quickselect for top-K, and when?
 
@@ -108,11 +108,11 @@ Concept docs 1.1 to 1.3 skip the problem sections and focus on reference tables,
 
 | # | Pattern | Priority | Key concepts | Section 7 problems (LeetCode #) | Status |
 | --- | --- | --- | --- | --- | --- |
-| 4.1 | Binary tree traversals | P0 | DFS orders, level-order BFS, "return info up" recursion, LCA, building a tree from traversals, serialisation | Maximum Depth of Binary Tree (104), Diameter of Binary Tree (543), Binary Tree Level Order Traversal (102), Lowest Common Ancestor of a Binary Tree (236), Construct Binary Tree from Preorder and Inorder Traversal (105), Binary Tree Maximum Path Sum (124) | Planned |
+| 4.1 | [Binary tree traversals](phase-4-trees-and-graphs/4.1-binary-tree-traversals.md) | P0 | DFS orders, level-order BFS, "return info up" recursion, LCA, building a tree from traversals, serialisation | Maximum Depth of Binary Tree (104), Diameter of Binary Tree (543), Binary Tree Level Order Traversal (102), Lowest Common Ancestor of a Binary Tree (236), Construct Binary Tree from Preorder and Inorder Traversal (105), Binary Tree Maximum Path Sum (124) | Ready |
 | 4.2 | Binary search tree | P1 | BST invariant, inorder = sorted, search / insert / delete, `map` and `set` as balanced BSTs | Search in a Binary Search Tree (700), Convert Sorted Array to BST (108), Validate BST (98), Kth Smallest Element in a BST (230), Lowest Common Ancestor of a BST (235), Delete Node in a BST (450) | Planned |
 | 4.3 | Trie | P1 | prefix tree, wildcard search, trie + backtracking, bitwise trie | Implement Trie (208), Replace Words (648), Design Add and Search Words (211), Search Suggestions System (1268), Maximum XOR of Two Numbers (421), Word Search II (212) | Planned |
 | 4.4 | [Graph BFS & DFS](phase-4-trees-and-graphs/4.4-graph-bfs-dfs.md) | P0 | representations, grids as graphs, multi-source BFS, cycle detection, bipartite check | Flood Fill (733), Number of Islands (200), Rotting Oranges (994), Clone Graph (133), Is Graph Bipartite? (785), Word Ladder (127) | Ready |
-| 4.5 | Topological sort | P0 | in-degree, Kahn's algorithm, DFS postorder, three-colour cycle detection | Find the Town Judge (997), Course Schedule (207), Course Schedule II (210), Find Eventual Safe States (802), Minimum Height Trees (310), Alien Dictionary (269*) | Planned |
+| 4.5 | [Topological sort](phase-4-trees-and-graphs/4.5-topological-sort.md) | P0 | in-degree, Kahn's algorithm, DFS postorder, three-colour cycle detection | Find the Town Judge (997), Course Schedule (207), Course Schedule II (210), Find Eventual Safe States (802), Minimum Height Trees (310), Alien Dictionary (269*) | Ready |
 | 4.6 | Union-Find | P1 | path compression, union by size / rank, dynamic connectivity, grouping by equivalence | Find if Path Exists in Graph (1971), Number of Provinces (547), Redundant Connection (684), Accounts Merge (721), Satisfiability of Equality Equations (990), Remove Max Number of Edges to Keep Graph Fully Traversable (1579) | Planned |
 | 4.7 | Shortest paths & MST | P1 | Dijkstra, 0-1 BFS, Kruskal, Prim; **[Senior]** Bellman-Ford, Floyd-Warshall, negative edges | Network Delay Time (743), Find the City With the Smallest Number of Neighbors (1334), Cheapest Flights Within K Stops (787), Min Cost to Connect All Points (1584), Path With Minimum Effort (1631), Minimum Cost to Make at Least One Valid Path in a Grid (1368) | Planned |
 
@@ -123,7 +123,7 @@ Concept docs 1.1 to 1.3 skip the problem sections and focus on reference tables,
 | # | Pattern | Priority | Key concepts | Section 7 problems (LeetCode #) | Status |
 | --- | --- | --- | --- | --- | --- |
 | 5.1 | [Recursion & backtracking](phase-5-recursion-dp-and-greedy/5.1-recursion-and-backtracking.md) | P0 | choose / explore / un-choose, subsets vs. permutations, duplicates, pruning, grid backtracking | Subsets (78), Permutations (46), Combination Sum (39), Subsets II (90), Word Search (79), N-Queens (51) | Ready |
-| 5.2 | DP I: the method and 1D DP | P0 | state, recurrence, memoization vs. tabulation, take-or-skip, Kadane, LIS in O(n log n) | Climbing Stairs (70), House Robber (198), Maximum Subarray (53), Decode Ways (91), Word Break (139), Longest Increasing Subsequence (300) | Planned |
+| 5.2 | [DP I: the method and 1D DP](phase-5-recursion-dp-and-greedy/5.2-dp-method-and-1d-dp.md) | P0 | state, recurrence, memoization vs. tabulation, take-or-skip, Kadane, LIS in O(n log n) | Climbing Stairs (70), House Robber (198), Maximum Subarray (53), Decode Ways (91), Word Break (139), Longest Increasing Subsequence (300) | Ready |
 | 5.3 | DP II: grids and strings | P1 | grid paths, LCS family, edit distance, palindromic subsequences, pattern matching | Pascal's Triangle (118), Unique Paths (62), Longest Common Subsequence (1143), Longest Palindromic Subsequence (516), Edit Distance (72), Regular Expression Matching (10) | Planned |
 | 5.4 | DP III: knapsack | P0 | 0/1 vs. unbounded, subset sum, combinations vs. permutations, loop direction and loop order | Partition Equal Subset Sum (416), Coin Change (322), Coin Change II (518), Target Sum (494), Combination Sum IV (377), Ones and Zeroes (474) | Planned |
 | 5.5 | Greedy | P1 | greedy-choice property, exchange argument, greedy vs. DP, two-pass greedy | Assign Cookies (455), Best Time to Buy and Sell Stock II (122), Jump Game (55), Jump Game II (45), Gas Station (134), Candy (135) | Planned |
@@ -172,7 +172,7 @@ The fastest way to find the right doc from a phrase in the problem statement.
 | "palindromic substring", "parse", "reverse the words" | String techniques | 2.9 |
 | "linked list", "cycle", "middle", "reverse" | Linked list | [3.1](phase-3-linear-data-structures/3.1-linked-list.md) |
 | "matching brackets", "next greater / smaller element" | Stack / monotonic stack | [3.2](phase-3-linear-data-structures/3.2-stack-and-monotonic-stack.md) |
-| "maximum of every window of size K" | Monotonic deque | 3.3 |
+| "maximum of every window of size K" | Monotonic deque | [3.3](phase-3-linear-data-structures/3.3-queue-and-deque.md) |
 | "top K", "K closest", "median of a stream", "merge K sorted" | Heap | 3.4 |
 | "binary tree", "depth", "path", "ancestor" | Tree DFS / BFS | 4.1 |
 | "BST", "sorted order", "floor / ceiling of a key" | BST, `map` / `set` | 4.2 |
@@ -361,17 +361,17 @@ Follow-ups asked after almost any DSA problem:
 
 - [ ] [3.1 Linked list](phase-3-linear-data-structures/3.1-linked-list.md)
 - [ ] [3.2 Stack & monotonic stack](phase-3-linear-data-structures/3.2-stack-and-monotonic-stack.md)
-- [ ] 3.3 Queue & deque
-- [ ] 3.4 Heap & top-K
+- [ ] [3.3 Queue & deque](phase-3-linear-data-structures/3.3-queue-and-deque.md)
+- [ ] [3.4 Heap & top-K](phase-3-linear-data-structures/3.4-heap-and-top-k.md)
 - [ ] Checkpoint 3
 
 ### Phase 4 - Trees & Graphs
 
-- [ ] 4.1 Binary tree traversals
+- [ ] [4.1 Binary tree traversals](phase-4-trees-and-graphs/4.1-binary-tree-traversals.md)
 - [ ] 4.2 Binary search tree
 - [ ] 4.3 Trie
 - [ ] [4.4 Graph BFS & DFS](phase-4-trees-and-graphs/4.4-graph-bfs-dfs.md)
-- [ ] 4.5 Topological sort
+- [ ] [4.5 Topological sort](phase-4-trees-and-graphs/4.5-topological-sort.md)
 - [ ] 4.6 Union-Find
 - [ ] 4.7 Shortest paths & MST
 - [ ] Checkpoint 4
@@ -379,7 +379,7 @@ Follow-ups asked after almost any DSA problem:
 ### Phase 5 - Recursion, DP & Greedy
 
 - [ ] [5.1 Recursion & backtracking](phase-5-recursion-dp-and-greedy/5.1-recursion-and-backtracking.md)
-- [ ] 5.2 DP I: the method and 1D DP
+- [ ] [5.2 DP I: the method and 1D DP](phase-5-recursion-dp-and-greedy/5.2-dp-method-and-1d-dp.md)
 - [ ] 5.3 DP II: grids and strings
 - [ ] 5.4 DP III: knapsack
 - [ ] 5.5 Greedy

@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="280" viewBox="0 0 760 280" font-family="Segoe UI, Arial, sans-serif" font-size="14">
+  <rect x="0" y="0" width="760" height="280" fill="#ffffff"/>
+  <text x="380" y="28" text-anchor="middle" fill="#111" font-size="16" font-weight="700">Why can an older, smaller element be thrown away? (window size k = 3)</text>
+
+  <text x="20" y="62" fill="#374151" font-size="12" font-weight="700">window, named by its last index</text>
+  <g fill="#374151" font-size="12" text-anchor="middle" font-weight="700">
+    <text x="250" y="62">ends at 3</text><text x="340" y="62">ends at 4</text><text x="430" y="62">ends at 5</text><text x="520" y="62">ends at 6</text>
+  </g>
+
+  <rect x="295" y="72" width="180" height="108" fill="#dcfce7" stroke="#15803d" stroke-width="2" stroke-dasharray="6 4"/>
+
+  <text x="20" y="104" fill="#111" font-weight="700" font-size="13">value 1 (index 3)</text>
+  <rect x="205" y="82" width="270" height="40" rx="6" fill="#ffedd5" stroke="#c2410c" stroke-width="2"/>
+  <text x="340" y="107" text-anchor="middle" fill="#111" font-weight="700">1 is in these windows</text>
+
+  <text x="20" y="156" fill="#111" font-weight="700" font-size="13">value 4 (index 4)</text>
+  <rect x="295" y="134" width="270" height="40" rx="6" fill="#dbeafe" stroke="#1d4ed8" stroke-width="2"/>
+  <text x="430" y="159" text-anchor="middle" fill="#111" font-weight="700">4 is in these windows</text>
+
+  <text x="380" y="206" text-anchor="middle" fill="#15803d" font-size="13" font-weight="700">From the moment 4 arrives, every window that holds the 1 also holds the bigger 4.</text>
+  <text x="380" y="228" text-anchor="middle" fill="#111" font-size="13" font-weight="700">So the 1 can never be the maximum again: drop it from the line of candidates.</text>
+  <text x="380" y="256" text-anchor="middle" fill="#374151" font-size="13">The 1 is also older, so it leaves the window first. It can never outlast the 4.</text>
+</svg>

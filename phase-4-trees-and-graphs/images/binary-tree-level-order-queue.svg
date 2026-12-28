@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="740" height="310" viewBox="0 0 740 310" font-family="Segoe UI, Arial, sans-serif" font-size="14">
+  <rect x="0" y="0" width="740" height="310" fill="#ffffff"/>
+  <text x="20" y="28" text-anchor="start" fill="#111" font-weight="700">Level order: the queue holds one level at a time</text>
+  <line x1="130" y1="70" x2="70" y2="140" stroke="#9ca3af" stroke-width="1.5"/>
+  <line x1="130" y1="70" x2="190" y2="140" stroke="#9ca3af" stroke-width="1.5"/>
+  <line x1="190" y1="140" x2="150" y2="210" stroke="#9ca3af" stroke-width="1.5"/>
+  <line x1="190" y1="140" x2="230" y2="210" stroke="#9ca3af" stroke-width="1.5"/>
+  <circle cx="130" cy="70" r="18" fill="#ffedd5" stroke="#c2410c" stroke-width="1.5"/>
+  <text x="130" y="75" text-anchor="middle" fill="#111">3</text>
+  <circle cx="70" cy="140" r="18" fill="#dbeafe" stroke="#1d4ed8" stroke-width="1.5"/>
+  <text x="70" y="145" text-anchor="middle" fill="#111">9</text>
+  <circle cx="190" cy="140" r="18" fill="#dbeafe" stroke="#1d4ed8" stroke-width="1.5"/>
+  <text x="190" y="145" text-anchor="middle" fill="#111">20</text>
+  <circle cx="150" cy="210" r="18" fill="#dcfce7" stroke="#15803d" stroke-width="1.5"/>
+  <text x="150" y="215" text-anchor="middle" fill="#111">15</text>
+  <circle cx="230" cy="210" r="18" fill="#dcfce7" stroke="#15803d" stroke-width="1.5"/>
+  <text x="230" y="215" text-anchor="middle" fill="#111">7</text>
+  <text x="330" y="62" text-anchor="start" fill="#374151" font-size="12" font-weight="700">queue at the start of each pass</text>
+  <text x="330" y="103" text-anchor="start" fill="#374151" font-size="13" font-weight="700">level 0</text>
+  <rect x="410" y="84" width="34" height="28" rx="3" fill="#ffedd5" stroke="#c2410c" stroke-width="1.5"/>
+  <text x="427.0" y="103.0" text-anchor="middle" fill="#111">3</text>
+  <text x="510" y="103" text-anchor="start" fill="#374151" font-size="12">size = 1</text>
+  <text x="600" y="103" text-anchor="start" fill="#374151" font-size="12">output [3]</text>
+  <text x="330" y="163" text-anchor="start" fill="#374151" font-size="13" font-weight="700">level 1</text>
+  <rect x="410" y="144" width="34" height="28" rx="3" fill="#dbeafe" stroke="#1d4ed8" stroke-width="1.5"/>
+  <text x="427.0" y="163.0" text-anchor="middle" fill="#111">9</text>
+  <rect x="450" y="144" width="34" height="28" rx="3" fill="#dbeafe" stroke="#1d4ed8" stroke-width="1.5"/>
+  <text x="467.0" y="163.0" text-anchor="middle" fill="#111">20</text>
+  <text x="510" y="163" text-anchor="start" fill="#374151" font-size="12">size = 2</text>
+  <text x="600" y="163" text-anchor="start" fill="#374151" font-size="12">output [9, 20]</text>
+  <text x="330" y="223" text-anchor="start" fill="#374151" font-size="13" font-weight="700">level 2</text>
+  <rect x="410" y="204" width="34" height="28" rx="3" fill="#dcfce7" stroke="#15803d" stroke-width="1.5"/>
+  <text x="427.0" y="223.0" text-anchor="middle" fill="#111">15</text>
+  <rect x="450" y="204" width="34" height="28" rx="3" fill="#dcfce7" stroke="#15803d" stroke-width="1.5"/>
+  <text x="467.0" y="223.0" text-anchor="middle" fill="#111">7</text>
+  <text x="510" y="223" text-anchor="start" fill="#374151" font-size="12">size = 2</text>
+  <text x="600" y="223" text-anchor="start" fill="#374151" font-size="12">output [15, 7]</text>
+  <text x="20" y="272" text-anchor="start" fill="#374151" font-size="12">Read size = queue.size() first, then pop exactly that many nodes. Their children go to the back and form the next level.</text>
+  <text x="20" y="292" text-anchor="start" fill="#15803d" font-size="13" font-weight="700">Result: [[3], [9, 20], [15, 7]]</text>
+</svg>

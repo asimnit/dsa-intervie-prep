@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="380" viewBox="0 0 760 380" font-family="Segoe UI, Arial, sans-serif" font-size="14">
+  <style>
+    .p { fill: #f3e8ff; stroke: #7e22ce; stroke-width: 1.5; }
+    .q { fill: #dbeafe; stroke: #1d4ed8; stroke-width: 1.5; }
+    .g { fill: #dcfce7; stroke: #15803d; stroke-width: 2; }
+    .v { fill: #111; font-weight: 700; font-size: 14px; text-anchor: middle; }
+    .ix { fill: #6b7280; font-size: 12px; text-anchor: middle; }
+    .h { fill: #374151; font-size: 13px; font-weight: 700; }
+    .t { fill: #374151; font-size: 13px; }
+  </style>
+  <rect x="0" y="0" width="760" height="380" fill="#ffffff"/>
+  <text x="380" y="28" text-anchor="middle" fill="#111" font-size="16" font-weight="700">Shortest Subarray with Sum at least K: nums = [2, -1, 2], K = 3</text>
+
+  <text x="20" y="84" class="h">prefix sums P</text>
+  <text x="196" y="60" class="ix">j = 0</text><text x="266" y="60" class="ix">j = 1</text><text x="336" y="60" class="ix">j = 2</text><text x="406" y="60" class="ix">j = 3</text>
+  <rect x="164" y="66" width="64" height="30" class="p"/><text x="196" y="86" class="v">0</text>
+  <rect x="234" y="66" width="64" height="30" class="p"/><text x="266" y="86" class="v">2</text>
+  <rect x="304" y="66" width="64" height="30" class="p"/><text x="336" y="86" class="v">1</text>
+  <rect x="374" y="66" width="64" height="30" class="p"/><text x="406" y="86" class="v">3</text>
+  <text x="470" y="86" class="t">P[j] - P[i] is the sum of nums[i..j-1]</text>
+
+  <text x="20" y="144" class="h">step</text>
+  <text x="150" y="144" class="h">deque after step: index (P value)</text>
+  <text x="400" y="144" class="h">what happened</text>
+
+  <text x="20" y="182" class="t">j = 0, P = 0</text>
+  <rect x="150" y="162" width="76" height="30" class="q"/><text x="188" y="182" class="v">0 (0)</text>
+  <text x="400" y="182" class="t">push 0</text>
+
+  <text x="20" y="226" class="t">j = 1, P = 2</text>
+  <rect x="150" y="206" width="76" height="30" class="q"/><text x="188" y="226" class="v">0 (0)</text>
+  <rect x="230" y="206" width="76" height="30" class="q"/><text x="268" y="226" class="v">1 (2)</text>
+  <text x="400" y="226" class="t">2 - 0 = 2 &lt; 3. push 1</text>
+
+  <text x="20" y="270" class="t">j = 2, P = 1</text>
+  <rect x="150" y="250" width="76" height="30" class="q"/><text x="188" y="270" class="v">0 (0)</text>
+  <rect x="230" y="250" width="76" height="30" class="q"/><text x="268" y="270" class="v">2 (1)</text>
+  <text x="400" y="270" class="t">1 - 0 = 1 &lt; 3. pop back 1 (2 &gt;= 1), push 2</text>
+
+  <text x="20" y="314" class="t">j = 3, P = 3</text>
+  <rect x="150" y="294" width="76" height="30" class="q"/><text x="188" y="314" class="v">2 (1)</text>
+  <rect x="230" y="294" width="76" height="30" class="q"/><text x="268" y="314" class="v">3 (3)</text>
+  <text x="400" y="314" class="t">3 - 0 = 3 &gt;= 3: length 3. pop front 0, push 3</text>
+
+  <rect x="150" y="338" width="14" height="14" class="g"/>
+  <text x="172" y="350" class="t">answer = 3. A plain sliding window fails here: the -1 makes sums go down.</text>
+</svg>

@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="370" viewBox="0 0 900 370" font-family="Segoe UI, Arial, sans-serif" font-size="14">
+<defs><marker id="a" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#c2410c"/></marker><marker id="b" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#1d4ed8"/></marker></defs>
+<rect width="900" height="370" fill="#fff"/>
+<text x="450.0" y="26" text-anchor="middle" font-size="15" font-weight="700" fill="#111">Climbing Stairs, n = 5: the memo and the table do the same work in the same order</text>
+<text x="20" y="100" text-anchor="start" font-size="12" fill="#6b7280">each state reads</text>
+<text x="20" y="116" text-anchor="start" font-size="12" fill="#6b7280">smaller states</text>
+<path d="M500 138 C 500 88.0, 416 88.0, 416 134" fill="none" stroke="#c2410c" stroke-width="2" marker-end="url(#a)"/>
+<path d="M500 138 C 500 74.0, 332 74.0, 332 134" fill="none" stroke="#1d4ed8" stroke-width="2" marker-end="url(#b)"/>
+<path d="M584 138 C 584 88.0, 500 88.0, 500 134" fill="none" stroke="#c2410c" stroke-width="2" marker-end="url(#a)"/>
+<path d="M584 138 C 584 74.0, 416 74.0, 416 134" fill="none" stroke="#1d4ed8" stroke-width="2" marker-end="url(#b)"/>
+<path d="M668 138 C 668 88.0, 584 88.0, 584 134" fill="none" stroke="#c2410c" stroke-width="2" marker-end="url(#a)"/>
+<path d="M668 138 C 668 74.0, 500 74.0, 500 134" fill="none" stroke="#1d4ed8" stroke-width="2" marker-end="url(#b)"/>
+<rect x="300" y="142" width="64" height="38" rx="5" fill="#e5e7eb" stroke="#6b7280" stroke-width="2"/>
+<text x="332" y="166" text-anchor="middle" font-size="13" font-weight="700" fill="#111">ways(1)</text>
+<rect x="384" y="142" width="64" height="38" rx="5" fill="#e5e7eb" stroke="#6b7280" stroke-width="2"/>
+<text x="416" y="166" text-anchor="middle" font-size="13" font-weight="700" fill="#111">ways(2)</text>
+<rect x="468" y="142" width="64" height="38" rx="5" fill="#bfdbfe" stroke="#1d4ed8" stroke-width="2"/>
+<text x="500" y="166" text-anchor="middle" font-size="13" font-weight="700" fill="#111">ways(3)</text>
+<rect x="552" y="142" width="64" height="38" rx="5" fill="#bfdbfe" stroke="#1d4ed8" stroke-width="2"/>
+<text x="584" y="166" text-anchor="middle" font-size="13" font-weight="700" fill="#111">ways(4)</text>
+<rect x="636" y="142" width="64" height="38" rx="5" fill="#bfdbfe" stroke="#1d4ed8" stroke-width="2"/>
+<text x="668" y="166" text-anchor="middle" font-size="13" font-weight="700" fill="#111">ways(5)</text>
+<text x="20" y="215" text-anchor="start" font-size="13" font-weight="700" fill="#111">Top-down memo:</text>
+<text x="20" y="232" text-anchor="start" font-size="12" fill="#6b7280">answer stored #</text>
+<text x="20" y="262" text-anchor="start" font-size="13" font-weight="700" fill="#111">Bottom-up table:</text>
+<text x="20" y="279" text-anchor="start" font-size="12" fill="#6b7280">cell filled #</text>
+<text x="332" y="226" text-anchor="middle" font-size="13" fill="#6b7280">base</text>
+<text x="332" y="273" text-anchor="middle" font-size="13" fill="#6b7280">preset</text>
+<text x="416" y="226" text-anchor="middle" font-size="13" fill="#6b7280">base</text>
+<text x="416" y="273" text-anchor="middle" font-size="13" fill="#6b7280">preset</text>
+<text x="500" y="228" text-anchor="middle" font-size="16" font-weight="700" fill="#c2410c">1</text>
+<text x="500" y="275" text-anchor="middle" font-size="16" font-weight="700" fill="#15803d">1</text>
+<text x="584" y="228" text-anchor="middle" font-size="16" font-weight="700" fill="#c2410c">2</text>
+<text x="584" y="275" text-anchor="middle" font-size="16" font-weight="700" fill="#15803d">2</text>
+<text x="668" y="228" text-anchor="middle" font-size="16" font-weight="700" fill="#c2410c">3</text>
+<text x="668" y="275" text-anchor="middle" font-size="16" font-weight="700" fill="#15803d">3</text>
+<text x="20" y="318" text-anchor="start" font-size="13" fill="#374151">The recursion starts at ways(5) and dives down to the base cases, but it can only STORE an answer once the smaller ones are stored.</text>
+<text x="20" y="338" text-anchor="start" font-size="13" fill="#374151">So the answers are stored 1, 2, 3 from left to right. The table loop simply does that on purpose: i = 3, 4, 5.</text>
+</svg>

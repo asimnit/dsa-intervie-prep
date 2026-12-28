@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="330" viewBox="0 0 760 330" font-family="Segoe UI, Arial, sans-serif" font-size="14">
+  <defs>
+    <marker id="ag" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#4b5563"/></marker>
+  </defs>
+  <style>
+    .c { fill: #dbeafe; stroke: #1d4ed8; stroke-width: 2; }
+    .d { fill: #ffedd5; stroke: #c2410c; stroke-width: 2; }
+    .v { fill: #111; font-weight: 700; font-size: 16px; text-anchor: middle; }
+    .lab { fill: #111; font-weight: 700; font-size: 15px; }
+    .s { fill: #374151; font-size: 13px; text-anchor: middle; }
+    .ar { stroke: #4b5563; stroke-width: 2; }
+  </style>
+  <rect x="0" y="0" width="760" height="330" fill="#ffffff"/>
+  <text x="380" y="28" text-anchor="middle" fill="#111" font-size="16" font-weight="700">Queue: first in, first out. Deque: add or remove at either end</text>
+
+  <text x="20" y="100" class="lab">queue</text>
+  <rect x="250" y="76" width="70" height="44" class="c"/><text x="285" y="104" class="v">1</text>
+  <rect x="320" y="76" width="70" height="44" class="c"/><text x="355" y="104" class="v">2</text>
+  <rect x="390" y="76" width="70" height="44" class="c"/><text x="425" y="104" class="v">3</text>
+  <line x1="246" y1="104" x2="146" y2="104" class="ar" marker-end="url(#ag)"/>
+  <text x="196" y="92" class="s">pop (leaves)</text>
+  <line x1="574" y1="104" x2="466" y2="104" class="ar" marker-end="url(#ag)"/>
+  <text x="520" y="92" class="s">push (joins)</text>
+  <text x="285" y="142" class="s">front = oldest</text>
+  <text x="425" y="142" class="s">back = newest</text>
+
+  <line x1="20" y1="164" x2="740" y2="164" stroke="#9ca3af" stroke-width="1" stroke-dasharray="6 4"/>
+
+  <text x="20" y="226" class="lab">deque</text>
+  <rect x="250" y="200" width="70" height="44" class="d"/><text x="285" y="228" class="v">4</text>
+  <rect x="320" y="200" width="70" height="44" class="d"/><text x="355" y="228" class="v">5</text>
+  <rect x="390" y="200" width="70" height="44" class="d"/><text x="425" y="228" class="v">6</text>
+
+  <line x1="140" y1="212" x2="246" y2="212" class="ar" marker-end="url(#ag)"/>
+  <text x="193" y="204" class="s">push_front</text>
+  <line x1="246" y1="234" x2="140" y2="234" class="ar" marker-end="url(#ag)"/>
+  <text x="193" y="256" class="s">pop_front</text>
+
+  <line x1="574" y1="212" x2="466" y2="212" class="ar" marker-end="url(#ag)"/>
+  <text x="520" y="204" class="s">push_back</text>
+  <line x1="464" y1="234" x2="572" y2="234" class="ar" marker-end="url(#ag)"/>
+  <text x="520" y="256" class="s">pop_back</text>
+
+  <text x="380" y="298" text-anchor="middle" fill="#111" font-size="13" font-weight="700">Every one of these moves is O(1). A deque is a queue that also lets you remove from the back.</text>
+  <text x="380" y="318" text-anchor="middle" fill="#374151" font-size="13">In C++: queue&lt;int&gt; and deque&lt;int&gt;. A stack is the opposite of a queue: last in, first out.</text>
+</svg>
