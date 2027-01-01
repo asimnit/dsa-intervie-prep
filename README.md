@@ -333,6 +333,10 @@ Follow-ups asked after almost any DSA problem:
 8. How does the solution change if this is called millions of times? (precompute, cache, a better data structure) **[Senior]**
 9. How would you make it thread-safe or parallelise it? **[Senior]**
 
+### Amazon OA practice
+
+- [Q7. Total System Vulnerability](Amazon-OA/07-Total-System-Vulnerability/README.md) — Group subarrays by their maximum and use a monotonic stack to count their total length.
+
 ---
 
 ## Progress tracker
