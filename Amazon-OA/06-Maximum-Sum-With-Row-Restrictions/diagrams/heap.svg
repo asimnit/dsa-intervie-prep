@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 323" width="880" height="323" role="img" aria-labelledby="title desc">
+<title id="title">Why keep a min-heap for the largest two values?</title><desc id="desc">When 1 is inserted, the smallest item rises to the root. Remove it to retain 6 and 7.</desc>
+<g font-family="DejaVu Sans, Arial, sans-serif">
+<rect x="1" y="1" width="878" height="321" rx="16" fill="#fbfcff" stroke="#d4deec" stroke-width="1.5"/>
+<text x="30" y="41" text-anchor="start" font-size="24" font-weight="700" fill="#152943">Why keep a min-heap for the largest two values?</text>
+<text x="150" y="89" text-anchor="middle" font-size="20" font-weight="600" fill="#152943">Keep two</text>
+<path d="M150 139L96 225" stroke="#465e79" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5"/>
+<rect x="65.0" y="201.0" width="62" height="48" rx="7" fill="#ddf6ee" stroke="none" stroke-width="1.5"/>
+<text x="96" y="232.82" text-anchor="middle" font-size="23" font-weight="700" fill="#066655">7</text>
+<rect x="119.0" y="115.0" width="62" height="48" rx="7" fill="#066655" stroke="none" stroke-width="1.5"/>
+<text x="150" y="146.82" text-anchor="middle" font-size="23" font-weight="700" fill="#ffffff">6</text>
+<path d="M252 173L331 173M320.0 179.0L331 173L320.0 167.0" stroke="#1d4ed8" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5"/>
+<text x="440" y="89" text-anchor="middle" font-size="20" font-weight="600" fill="#152943">Insert 1</text>
+<path d="M440 139L386 225" stroke="#465e79" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5"/>
+<rect x="355.0" y="201.0" width="62" height="48" rx="7" fill="#ddf6ee" stroke="none" stroke-width="1.5"/>
+<text x="386" y="232.82" text-anchor="middle" font-size="23" font-weight="700" fill="#066655">7</text>
+<path d="M440 139L494 225" stroke="#465e79" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5"/>
+<rect x="463.0" y="201.0" width="62" height="48" rx="7" fill="#ddf6ee" stroke="none" stroke-width="1.5"/>
+<text x="494" y="232.82" text-anchor="middle" font-size="23" font-weight="700" fill="#066655">6</text>
+<rect x="409.0" y="115.0" width="62" height="48" rx="7" fill="#fff0db" stroke="none" stroke-width="1.5"/>
+<text x="440" y="146.82" text-anchor="middle" font-size="23" font-weight="700" fill="#9d3c11">1</text>
+<path d="M542 173L621 173M610.0 179.0L621 173L610.0 167.0" stroke="#1d4ed8" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5"/>
+<text x="730" y="89" text-anchor="middle" font-size="20" font-weight="600" fill="#152943">Pop the minimum</text>
+<path d="M730 139L676 225" stroke="#465e79" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5"/>
+<rect x="645.0" y="201.0" width="62" height="48" rx="7" fill="#ddf6ee" stroke="none" stroke-width="1.5"/>
+<text x="676" y="232.82" text-anchor="middle" font-size="23" font-weight="700" fill="#066655">7</text>
+<rect x="699.0" y="115.0" width="62" height="48" rx="7" fill="#066655" stroke="none" stroke-width="1.5"/>
+<text x="730" y="146.82" text-anchor="middle" font-size="23" font-weight="700" fill="#ffffff">6</text>
+<text x="440" y="292" text-anchor="middle" font-size="18" font-weight="500" fill="#465e79">Only the root needs to be inspected when the heap exceeds capacity.</text>
+</g>
+</svg>

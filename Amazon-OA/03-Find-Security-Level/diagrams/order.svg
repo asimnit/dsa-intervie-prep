@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 329" width="880" height="329" role="img" aria-labelledby="title desc">
+<title id="title">Order matters at every right boundary</title><desc id="desc">Inserting first would count the empty subarray at every step.</desc>
+<g font-family="DejaVu Sans, Arial, sans-serif">
+<rect x="1" y="1" width="878" height="327" rx="16" fill="#fbfcff" stroke="#d4deec" stroke-width="1.5"/>
+<text x="30" y="41" text-anchor="start" font-size="24" font-weight="700" fill="#152943">Order matters at every right boundary</text>
+<rect x="30.0" y="67.0" width="200" height="50" rx="7" fill="#fff0db" stroke="none" stroke-width="1.5"/>
+<text x="130" y="98.46000000000001" text-anchor="middle" font-size="19" font-weight="700" fill="#9d3c11">1   Expire</text>
+<text x="424" y="99" text-anchor="middle" font-size="19" font-weight="500" fill="#152943">Remove boundary r − k</text>
+<rect x="625.0" y="67.0" width="220" height="50" rx="7" fill="#fff0db" stroke="none" stroke-width="1.5"/>
+<text x="735" y="98.46000000000001" text-anchor="middle" font-size="19" font-weight="700" fill="#9d3c11">Length &lt; k</text>
+<rect x="30.0" y="136.0" width="200" height="50" rx="7" fill="#e6efff" stroke="none" stroke-width="1.5"/>
+<text x="130" y="167.46" text-anchor="middle" font-size="19" font-weight="700" fill="#1d4ed8">2   Count</text>
+<text x="424" y="168" text-anchor="middle" font-size="19" font-weight="500" fill="#152943">Read frequency of key[r]</text>
+<rect x="625.0" y="136.0" width="220" height="50" rx="7" fill="#e6efff" stroke="none" stroke-width="1.5"/>
+<text x="735" y="167.46" text-anchor="middle" font-size="19" font-weight="700" fill="#1d4ed8">Add matches</text>
+<rect x="30.0" y="205.0" width="200" height="50" rx="7" fill="#ddf6ee" stroke="none" stroke-width="1.5"/>
+<text x="130" y="236.46" text-anchor="middle" font-size="19" font-weight="700" fill="#066655">3   Insert</text>
+<text x="424" y="237" text-anchor="middle" font-size="19" font-weight="500" fill="#152943">Save boundary r for later</text>
+<rect x="625.0" y="205.0" width="220" height="50" rx="7" fill="#ddf6ee" stroke="none" stroke-width="1.5"/>
+<text x="735" y="236.46" text-anchor="middle" font-size="19" font-weight="700" fill="#066655">No empty range</text>
+<text x="440" y="301" text-anchor="middle" font-size="18" font-weight="500" fill="#465e79">Inserting first would count the empty subarray at every step.</text>
+</g>
+</svg>

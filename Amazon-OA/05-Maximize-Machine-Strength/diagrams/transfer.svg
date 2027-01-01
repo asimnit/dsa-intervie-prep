@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 346" width="880" height="346" role="img" aria-labelledby="title desc">
+<title id="title">Make one machine receive both small units</title><desc id="desc">Move 1 from A and 2 from C into B. The remaining strengths are 8, 1, 7.</desc>
+<g font-family="DejaVu Sans, Arial, sans-serif">
+<rect x="1" y="1" width="878" height="344" rx="16" fill="#fbfcff" stroke="#d4deec" stroke-width="1.5"/>
+<text x="30" y="41" text-anchor="start" font-size="24" font-weight="700" fill="#152943">Make one machine receive both small units</text>
+<text x="154" y="84" text-anchor="middle" font-size="19" font-weight="600" fill="#152943">Machine A</text>
+<rect x="39.0" y="99.0" width="230" height="48" rx="7" fill="#e6efff" stroke="none" stroke-width="1.5"/>
+<text x="154" y="130.48" text-anchor="middle" font-size="22" font-weight="700" fill="#1d4ed8">1, 8, 10</text>
+<rect x="39.0" y="212.0" width="230" height="48" rx="7" fill="#e6efff" stroke="none" stroke-width="1.5"/>
+<text x="154" y="243.48" text-anchor="middle" font-size="22" font-weight="700" fill="#1d4ed8">8, 10</text>
+<text x="154" y="293" text-anchor="middle" font-size="20" font-weight="700" fill="#1d4ed8">Minimum  8</text>
+<text x="440" y="84" text-anchor="middle" font-size="19" font-weight="600" fill="#152943">Machine B</text>
+<rect x="325.0" y="99.0" width="230" height="48" rx="7" fill="#ddf6ee" stroke="none" stroke-width="1.5"/>
+<text x="440" y="130.48" text-anchor="middle" font-size="22" font-weight="700" fill="#066655">3, 4, 9</text>
+<rect x="325.0" y="212.0" width="230" height="48" rx="7" fill="#ddf6ee" stroke="none" stroke-width="1.5"/>
+<text x="440" y="243.48" text-anchor="middle" font-size="22" font-weight="700" fill="#066655">1, 2, 3, 4, 9</text>
+<text x="440" y="293" text-anchor="middle" font-size="20" font-weight="700" fill="#066655">Minimum  1</text>
+<text x="726" y="84" text-anchor="middle" font-size="19" font-weight="600" fill="#152943">Machine C</text>
+<rect x="611.0" y="99.0" width="230" height="48" rx="7" fill="#f1eafe" stroke="none" stroke-width="1.5"/>
+<text x="726" y="130.48" text-anchor="middle" font-size="22" font-weight="700" fill="#693bb7">2, 7, 11</text>
+<rect x="611.0" y="212.0" width="230" height="48" rx="7" fill="#f1eafe" stroke="none" stroke-width="1.5"/>
+<text x="726" y="243.48" text-anchor="middle" font-size="22" font-weight="700" fill="#693bb7">7, 11</text>
+<text x="726" y="293" text-anchor="middle" font-size="20" font-weight="700" fill="#693bb7">Minimum  7</text>
+<path d="M154 155L334 207M321.7669060718228 209.71134891601835L334 207L325.0973819056721 198.18277872192462" stroke="#1d4ed8" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5"/>
+<path d="M726 155L546 207M554.902618094328 198.18277872192462L546 207L558.2330939281773 209.71134891601835" stroke="#693bb7" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5"/>
+<text x="173" y="205" text-anchor="middle" font-size="17" font-weight="600" fill="#1d4ed8">Send 1</text>
+<text x="703" y="205" text-anchor="middle" font-size="17" font-weight="600" fill="#693bb7">Send 2</text>
+<path d="M440 154L440 206M434.0 195.0L440 206L446.0 195.0" stroke="#066655" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5"/>
+</g>
+</svg>

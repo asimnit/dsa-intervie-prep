@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 314" width="880" height="314" role="img" aria-labelledby="title desc">
+<title id="title">What if every parcel has to ship?</title><desc id="desc">The last 6 needs the earlier 7. Keep the first cut and merge everything after it.</desc>
+<g font-family="DejaVu Sans, Arial, sans-serif">
+<rect x="1" y="1" width="878" height="312" rx="16" fill="#fbfcff" stroke="#d4deec" stroke-width="1.5"/>
+<text x="30" y="41" text-anchor="start" font-size="24" font-weight="700" fill="#152943">What if every parcel has to ship?</text>
+<text x="32" y="99" text-anchor="start" font-size="19" font-weight="600" fill="#152943">Weights</text>
+<rect x="217.0" y="69.0" width="84.85714285714286" height="46" rx="7" fill="#edf2f8" stroke="none" stroke-width="1.5"/>
+<text x="259.42857142857144" y="99.14" text-anchor="middle" font-size="21" font-weight="700" fill="#465e79">9</text>
+<rect x="307.85714285714283" y="69.0" width="84.85714285714286" height="46" rx="7" fill="#edf2f8" stroke="none" stroke-width="1.5"/>
+<text x="350.2857142857143" y="99.14" text-anchor="middle" font-size="21" font-weight="700" fill="#465e79">1</text>
+<rect x="398.7142857142857" y="69.0" width="84.85714285714286" height="46" rx="7" fill="#edf2f8" stroke="none" stroke-width="1.5"/>
+<text x="441.14285714285717" y="99.14" text-anchor="middle" font-size="21" font-weight="700" fill="#465e79">7</text>
+<rect x="489.57142857142856" y="69.0" width="84.85714285714286" height="46" rx="7" fill="#edf2f8" stroke="none" stroke-width="1.5"/>
+<text x="532.0" y="99.14" text-anchor="middle" font-size="21" font-weight="700" fill="#465e79">2</text>
+<rect x="580.4285714285714" y="69.0" width="84.85714285714286" height="46" rx="7" fill="#edf2f8" stroke="none" stroke-width="1.5"/>
+<text x="622.8571428571429" y="99.14" text-anchor="middle" font-size="21" font-weight="700" fill="#465e79">4</text>
+<rect x="671.2857142857143" y="69.0" width="84.85714285714286" height="46" rx="7" fill="#edf2f8" stroke="none" stroke-width="1.5"/>
+<text x="713.7142857142858" y="99.14" text-anchor="middle" font-size="21" font-weight="700" fill="#465e79">3</text>
+<rect x="762.1428571428571" y="69.0" width="84.85714285714286" height="46" rx="7" fill="#edf2f8" stroke="none" stroke-width="1.5"/>
+<text x="804.5714285714286" y="99.14" text-anchor="middle" font-size="21" font-weight="700" fill="#465e79">6</text>
+<text x="32" y="163" text-anchor="start" font-size="19" font-weight="600" fill="#152943">Greedy cuts</text>
+<rect x="217.0" y="133.0" width="84.85714285714286" height="46" rx="7" fill="#e6efff" stroke="none" stroke-width="1.5"/>
+<text x="259.42857142857144" y="163.14" text-anchor="middle" font-size="21" font-weight="700" fill="#1d4ed8">9</text>
+<rect x="307.85714285714283" y="133.0" width="84.85714285714286" height="46" rx="7" fill="#e6efff" stroke="none" stroke-width="1.5"/>
+<text x="350.2857142857143" y="163.14" text-anchor="middle" font-size="21" font-weight="700" fill="#1d4ed8">1</text>
+<rect x="398.7142857142857" y="133.0" width="84.85714285714286" height="46" rx="7" fill="#ddf6ee" stroke="none" stroke-width="1.5"/>
+<text x="441.14285714285717" y="163.14" text-anchor="middle" font-size="21" font-weight="700" fill="#066655">7</text>
+<rect x="489.57142857142856" y="133.0" width="84.85714285714286" height="46" rx="7" fill="#ddf6ee" stroke="none" stroke-width="1.5"/>
+<text x="532.0" y="163.14" text-anchor="middle" font-size="21" font-weight="700" fill="#066655">2</text>
+<rect x="580.4285714285714" y="133.0" width="84.85714285714286" height="46" rx="7" fill="#f1eafe" stroke="none" stroke-width="1.5"/>
+<text x="622.8571428571429" y="163.14" text-anchor="middle" font-size="21" font-weight="700" fill="#693bb7">4</text>
+<rect x="671.2857142857143" y="133.0" width="84.85714285714286" height="46" rx="7" fill="#f1eafe" stroke="none" stroke-width="1.5"/>
+<text x="713.7142857142858" y="163.14" text-anchor="middle" font-size="21" font-weight="700" fill="#693bb7">3</text>
+<rect x="762.1428571428571" y="133.0" width="84.85714285714286" height="46" rx="7" fill="#fff0db" stroke="none" stroke-width="1.5"/>
+<text x="804.5714285714286" y="163.14" text-anchor="middle" font-size="21" font-weight="700" fill="#9d3c11">6</text>
+<text x="32" y="227" text-anchor="start" font-size="19" font-weight="600" fill="#152943">Full coverage</text>
+<rect x="217.0" y="197.0" width="84.85714285714286" height="46" rx="7" fill="#e6efff" stroke="none" stroke-width="1.5"/>
+<text x="259.42857142857144" y="227.14" text-anchor="middle" font-size="21" font-weight="700" fill="#1d4ed8">9</text>
+<rect x="307.85714285714283" y="197.0" width="84.85714285714286" height="46" rx="7" fill="#e6efff" stroke="none" stroke-width="1.5"/>
+<text x="350.2857142857143" y="227.14" text-anchor="middle" font-size="21" font-weight="700" fill="#1d4ed8">1</text>
+<rect x="398.7142857142857" y="197.0" width="84.85714285714286" height="46" rx="7" fill="#066655" stroke="none" stroke-width="1.5"/>
+<text x="441.14285714285717" y="227.14" text-anchor="middle" font-size="21" font-weight="700" fill="#ffffff">7</text>
+<rect x="489.57142857142856" y="197.0" width="84.85714285714286" height="46" rx="7" fill="#066655" stroke="none" stroke-width="1.5"/>
+<text x="532.0" y="227.14" text-anchor="middle" font-size="21" font-weight="700" fill="#ffffff">2</text>
+<rect x="580.4285714285714" y="197.0" width="84.85714285714286" height="46" rx="7" fill="#066655" stroke="none" stroke-width="1.5"/>
+<text x="622.8571428571429" y="227.14" text-anchor="middle" font-size="21" font-weight="700" fill="#ffffff">4</text>
+<rect x="671.2857142857143" y="197.0" width="84.85714285714286" height="46" rx="7" fill="#066655" stroke="none" stroke-width="1.5"/>
+<text x="713.7142857142858" y="227.14" text-anchor="middle" font-size="21" font-weight="700" fill="#ffffff">3</text>
+<rect x="762.1428571428571" y="197.0" width="84.85714285714286" height="46" rx="7" fill="#066655" stroke="none" stroke-width="1.5"/>
+<text x="804.5714285714286" y="227.14" text-anchor="middle" font-size="21" font-weight="700" fill="#ffffff">6</text>
+<text x="440" y="286" text-anchor="middle" font-size="18" font-weight="500" fill="#465e79">The last 6 needs the earlier 7. Keep the first cut and merge everything after it.</text>
+</g>
+</svg>

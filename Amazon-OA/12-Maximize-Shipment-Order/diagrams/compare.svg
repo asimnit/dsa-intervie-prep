@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 314" width="880" height="314" role="img" aria-labelledby="title desc">
+<title id="title">Compare results at the first position that differs</title><desc id="desc">The winner keeps 8, 6, 2, 4 and then places 5 where the baseline placed 1.</desc>
+<g font-family="DejaVu Sans, Arial, sans-serif">
+<rect x="1" y="1" width="878" height="312" rx="16" fill="#fbfcff" stroke="#d4deec" stroke-width="1.5"/>
+<text x="30" y="41" text-anchor="start" font-size="24" font-weight="700" fill="#152943">Compare results at the first position that differs</text>
+<text x="32" y="99" text-anchor="start" font-size="19" font-weight="600" fill="#152943">Start at 4</text>
+<rect x="217.0" y="69.0" width="73.5" height="46" rx="7" fill="#edf2f8" stroke="none" stroke-width="1.5"/>
+<text x="253.75" y="99.14" text-anchor="middle" font-size="21" font-weight="700" fill="#465e79">8</text>
+<rect x="296.5" y="69.0" width="73.5" height="46" rx="7" fill="#edf2f8" stroke="none" stroke-width="1.5"/>
+<text x="333.25" y="99.14" text-anchor="middle" font-size="21" font-weight="700" fill="#465e79">6</text>
+<rect x="376.0" y="69.0" width="73.5" height="46" rx="7" fill="#edf2f8" stroke="none" stroke-width="1.5"/>
+<text x="412.75" y="99.14" text-anchor="middle" font-size="21" font-weight="700" fill="#465e79">2</text>
+<rect x="455.5" y="69.0" width="73.5" height="46" rx="7" fill="#edf2f8" stroke="none" stroke-width="1.5"/>
+<text x="492.25" y="99.14" text-anchor="middle" font-size="21" font-weight="700" fill="#465e79">4</text>
+<rect x="535.0" y="69.0" width="73.5" height="46" rx="7" fill="#fff0db" stroke="none" stroke-width="1.5"/>
+<text x="571.75" y="99.14" text-anchor="middle" font-size="21" font-weight="700" fill="#9d3c11">1</text>
+<rect x="614.5" y="69.0" width="73.5" height="46" rx="7" fill="#edf2f8" stroke="none" stroke-width="1.5"/>
+<text x="651.25" y="99.14" text-anchor="middle" font-size="21" font-weight="700" fill="#465e79">3</text>
+<rect x="694.0" y="69.0" width="73.5" height="46" rx="7" fill="#edf2f8" stroke="none" stroke-width="1.5"/>
+<text x="730.75" y="99.14" text-anchor="middle" font-size="21" font-weight="700" fill="#465e79">5</text>
+<rect x="773.5" y="69.0" width="73.5" height="46" rx="7" fill="#edf2f8" stroke="none" stroke-width="1.5"/>
+<text x="810.25" y="99.14" text-anchor="middle" font-size="21" font-weight="700" fill="#465e79">7</text>
+<text x="32" y="163" text-anchor="start" font-size="19" font-weight="600" fill="#152943">Start at 3</text>
+<rect x="217.0" y="133.0" width="73.5" height="46" rx="7" fill="#edf2f8" stroke="none" stroke-width="1.5"/>
+<text x="253.75" y="163.14" text-anchor="middle" font-size="21" font-weight="700" fill="#465e79">8</text>
+<rect x="296.5" y="133.0" width="73.5" height="46" rx="7" fill="#edf2f8" stroke="none" stroke-width="1.5"/>
+<text x="333.25" y="163.14" text-anchor="middle" font-size="21" font-weight="700" fill="#465e79">6</text>
+<rect x="376.0" y="133.0" width="73.5" height="46" rx="7" fill="#edf2f8" stroke="none" stroke-width="1.5"/>
+<text x="412.75" y="163.14" text-anchor="middle" font-size="21" font-weight="700" fill="#465e79">2</text>
+<rect x="455.5" y="133.0" width="73.5" height="46" rx="7" fill="#9d3c11" stroke="none" stroke-width="1.5"/>
+<text x="492.25" y="163.14" text-anchor="middle" font-size="21" font-weight="700" fill="#ffffff">1</text>
+<rect x="535.0" y="133.0" width="73.5" height="46" rx="7" fill="#edf2f8" stroke="none" stroke-width="1.5"/>
+<text x="571.75" y="163.14" text-anchor="middle" font-size="21" font-weight="700" fill="#465e79">4</text>
+<rect x="614.5" y="133.0" width="73.5" height="46" rx="7" fill="#edf2f8" stroke="none" stroke-width="1.5"/>
+<text x="651.25" y="163.14" text-anchor="middle" font-size="21" font-weight="700" fill="#465e79">5</text>
+<rect x="694.0" y="133.0" width="73.5" height="46" rx="7" fill="#edf2f8" stroke="none" stroke-width="1.5"/>
+<text x="730.75" y="163.14" text-anchor="middle" font-size="21" font-weight="700" fill="#465e79">7</text>
+<rect x="773.5" y="133.0" width="73.5" height="46" rx="7" fill="#edf2f8" stroke="none" stroke-width="1.5"/>
+<text x="810.25" y="163.14" text-anchor="middle" font-size="21" font-weight="700" fill="#465e79">3</text>
+<text x="32" y="227" text-anchor="start" font-size="19" font-weight="600" fill="#152943">Start at 2</text>
+<rect x="217.0" y="197.0" width="73.5" height="46" rx="7" fill="#edf2f8" stroke="none" stroke-width="1.5"/>
+<text x="253.75" y="227.14" text-anchor="middle" font-size="21" font-weight="700" fill="#465e79">8</text>
+<rect x="296.5" y="197.0" width="73.5" height="46" rx="7" fill="#edf2f8" stroke="none" stroke-width="1.5"/>
+<text x="333.25" y="227.14" text-anchor="middle" font-size="21" font-weight="700" fill="#465e79">6</text>
+<rect x="376.0" y="197.0" width="73.5" height="46" rx="7" fill="#edf2f8" stroke="none" stroke-width="1.5"/>
+<text x="412.75" y="227.14" text-anchor="middle" font-size="21" font-weight="700" fill="#465e79">2</text>
+<rect x="455.5" y="197.0" width="73.5" height="46" rx="7" fill="#edf2f8" stroke="none" stroke-width="1.5"/>
+<text x="492.25" y="227.14" text-anchor="middle" font-size="21" font-weight="700" fill="#465e79">4</text>
+<rect x="535.0" y="197.0" width="73.5" height="46" rx="7" fill="#066655" stroke="none" stroke-width="1.5"/>
+<text x="571.75" y="227.14" text-anchor="middle" font-size="21" font-weight="700" fill="#ffffff">5</text>
+<rect x="614.5" y="197.0" width="73.5" height="46" rx="7" fill="#edf2f8" stroke="none" stroke-width="1.5"/>
+<text x="651.25" y="227.14" text-anchor="middle" font-size="21" font-weight="700" fill="#465e79">7</text>
+<rect x="694.0" y="197.0" width="73.5" height="46" rx="7" fill="#edf2f8" stroke="none" stroke-width="1.5"/>
+<text x="730.75" y="227.14" text-anchor="middle" font-size="21" font-weight="700" fill="#465e79">1</text>
+<rect x="773.5" y="197.0" width="73.5" height="46" rx="7" fill="#edf2f8" stroke="none" stroke-width="1.5"/>
+<text x="810.25" y="227.14" text-anchor="middle" font-size="21" font-weight="700" fill="#465e79">3</text>
+<text x="440" y="286" text-anchor="middle" font-size="18" font-weight="500" fill="#465e79">The winner keeps 8, 6, 2, 4 and then places 5 where the baseline placed 1.</text>
+</g>
+</svg>

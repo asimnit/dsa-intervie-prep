@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 329" width="880" height="329" role="img" aria-labelledby="title desc">
+<title id="title">Which second minimum should we give up?</title><desc id="desc">Every option keeps the global minimum 1. Giving up 4 costs the least.</desc>
+<g font-family="DejaVu Sans, Arial, sans-serif">
+<rect x="1" y="1" width="878" height="327" rx="16" fill="#fbfcff" stroke="#d4deec" stroke-width="1.5"/>
+<text x="30" y="41" text-anchor="start" font-size="24" font-weight="700" fill="#152943">Which second minimum should we give up?</text>
+<rect x="30.0" y="67.0" width="200" height="50" rx="7" fill="#fff0db" stroke="none" stroke-width="1.5"/>
+<text x="130" y="98.46000000000001" text-anchor="middle" font-size="19" font-weight="700" fill="#9d3c11">A receives</text>
+<text x="424" y="99" text-anchor="middle" font-size="19" font-weight="500" fill="#152943">1 + 4 + 7</text>
+<rect x="625.0" y="67.0" width="220" height="50" rx="7" fill="#fff0db" stroke="none" stroke-width="1.5"/>
+<text x="735" y="98.46000000000001" text-anchor="middle" font-size="19" font-weight="700" fill="#9d3c11">12</text>
+<rect x="30.0" y="136.0" width="200" height="50" rx="7" fill="#ddf6ee" stroke="none" stroke-width="1.5"/>
+<text x="130" y="167.46" text-anchor="middle" font-size="19" font-weight="700" fill="#066655">B receives</text>
+<text x="424" y="168" text-anchor="middle" font-size="19" font-weight="500" fill="#152943">8 + 1 + 7</text>
+<rect x="625.0" y="136.0" width="220" height="50" rx="7" fill="#ddf6ee" stroke="none" stroke-width="1.5"/>
+<text x="735" y="167.46" text-anchor="middle" font-size="19" font-weight="700" fill="#066655">16</text>
+<rect x="30.0" y="205.0" width="200" height="50" rx="7" fill="#e6efff" stroke="none" stroke-width="1.5"/>
+<text x="130" y="236.46" text-anchor="middle" font-size="19" font-weight="700" fill="#1d4ed8">C receives</text>
+<text x="424" y="237" text-anchor="middle" font-size="19" font-weight="500" fill="#152943">8 + 4 + 1</text>
+<rect x="625.0" y="205.0" width="220" height="50" rx="7" fill="#e6efff" stroke="none" stroke-width="1.5"/>
+<text x="735" y="236.46" text-anchor="middle" font-size="19" font-weight="700" fill="#1d4ed8">13</text>
+<text x="440" y="301" text-anchor="middle" font-size="18" font-weight="500" fill="#465e79">Every option keeps the global minimum 1. Giving up 4 costs the least.</text>
+</g>
+</svg>

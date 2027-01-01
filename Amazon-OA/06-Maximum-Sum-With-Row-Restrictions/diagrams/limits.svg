@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 314" width="880" height="314" role="img" aria-labelledby="title desc">
+<title id="title">Take at most three values in total</title><desc id="desc">The top three raw values are 9, 8 and 7. Taking both 9 and 8 breaks row 0’s limit.</desc>
+<g font-family="DejaVu Sans, Arial, sans-serif">
+<rect x="1" y="1" width="878" height="312" rx="16" fill="#fbfcff" stroke="#d4deec" stroke-width="1.5"/>
+<text x="30" y="41" text-anchor="start" font-size="24" font-weight="700" fill="#152943">Take at most three values in total</text>
+<text x="32" y="99" text-anchor="start" font-size="19" font-weight="600" fill="#152943">Row 0 · limit 1</text>
+<rect x="217.0" y="69.0" width="206.0" height="46" rx="7" fill="#1d4ed8" stroke="none" stroke-width="1.5"/>
+<text x="320.0" y="99.14" text-anchor="middle" font-size="21" font-weight="700" fill="#ffffff">9</text>
+<rect x="429.0" y="69.0" width="206.0" height="46" rx="7" fill="#edf2f8" stroke="none" stroke-width="1.5"/>
+<text x="532.0" y="99.14" text-anchor="middle" font-size="21" font-weight="700" fill="#465e79">8</text>
+<rect x="641.0" y="69.0" width="206.0" height="46" rx="7" fill="#edf2f8" stroke="none" stroke-width="1.5"/>
+<text x="744.0" y="99.14" text-anchor="middle" font-size="21" font-weight="700" fill="#465e79">2</text>
+<text x="32" y="163" text-anchor="start" font-size="19" font-weight="600" fill="#152943">Row 1 · limit 2</text>
+<rect x="217.0" y="133.0" width="206.0" height="46" rx="7" fill="#066655" stroke="none" stroke-width="1.5"/>
+<text x="320.0" y="163.14" text-anchor="middle" font-size="21" font-weight="700" fill="#ffffff">7</text>
+<rect x="429.0" y="133.0" width="206.0" height="46" rx="7" fill="#066655" stroke="none" stroke-width="1.5"/>
+<text x="532.0" y="163.14" text-anchor="middle" font-size="21" font-weight="700" fill="#ffffff">6</text>
+<rect x="641.0" y="133.0" width="206.0" height="46" rx="7" fill="#edf2f8" stroke="none" stroke-width="1.5"/>
+<text x="744.0" y="163.14" text-anchor="middle" font-size="21" font-weight="700" fill="#465e79">1</text>
+<text x="32" y="227" text-anchor="start" font-size="19" font-weight="600" fill="#152943">Row 2 · limit 1</text>
+<rect x="217.0" y="197.0" width="206.0" height="46" rx="7" fill="#f1eafe" stroke="none" stroke-width="1.5"/>
+<text x="320.0" y="227.14" text-anchor="middle" font-size="21" font-weight="700" fill="#693bb7">5</text>
+<rect x="429.0" y="197.0" width="206.0" height="46" rx="7" fill="#edf2f8" stroke="none" stroke-width="1.5"/>
+<text x="532.0" y="227.14" text-anchor="middle" font-size="21" font-weight="700" fill="#465e79">4</text>
+<rect x="641.0" y="197.0" width="206.0" height="46" rx="7" fill="#edf2f8" stroke="none" stroke-width="1.5"/>
+<text x="744.0" y="227.14" text-anchor="middle" font-size="21" font-weight="700" fill="#465e79">3</text>
+<text x="440" y="286" text-anchor="middle" font-size="18" font-weight="500" fill="#465e79">The top three raw values are 9, 8 and 7. Taking both 9 and 8 breaks row 0’s limit.</text>
+</g>
+</svg>

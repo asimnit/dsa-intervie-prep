@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 314" width="880" height="314" role="img" aria-labelledby="title desc">
+<title id="title">Build the smallest segment after fixing the copy count</title><desc id="desc">Three copies of abbcc contain six b letters and six c letters.</desc>
+<g font-family="DejaVu Sans, Arial, sans-serif">
+<rect x="1" y="1" width="878" height="312" rx="16" fill="#fbfcff" stroke="#d4deec" stroke-width="1.5"/>
+<text x="30" y="41" text-anchor="start" font-size="24" font-weight="700" fill="#152943">Build the smallest segment after fixing the copy count</text>
+<text x="32" y="99" text-anchor="start" font-size="19" font-weight="600" fill="#152943">Required slots</text>
+<rect x="217.00000000000003" y="69.0" width="121.2" height="46" rx="7" fill="#e6efff" stroke="none" stroke-width="1.5"/>
+<text x="277.6" y="99.14" text-anchor="middle" font-size="21" font-weight="700" fill="#1d4ed8">b</text>
+<rect x="344.2" y="69.0" width="121.2" height="46" rx="7" fill="#e6efff" stroke="none" stroke-width="1.5"/>
+<text x="404.8" y="99.14" text-anchor="middle" font-size="21" font-weight="700" fill="#1d4ed8">b</text>
+<rect x="471.4" y="69.0" width="121.2" height="46" rx="7" fill="#ddf6ee" stroke="none" stroke-width="1.5"/>
+<text x="532.0" y="99.14" text-anchor="middle" font-size="21" font-weight="700" fill="#066655">c</text>
+<rect x="598.6" y="69.0" width="121.2" height="46" rx="7" fill="#ddf6ee" stroke="none" stroke-width="1.5"/>
+<text x="659.2" y="99.14" text-anchor="middle" font-size="21" font-weight="700" fill="#066655">c</text>
+<rect x="725.8" y="69.0" width="121.2" height="46" rx="7" fill="#edf2f8" stroke="none" stroke-width="1.5"/>
+<text x="786.4" y="99.14" text-anchor="middle" font-size="21" font-weight="700" fill="#465e79">?</text>
+<text x="32" y="163" text-anchor="start" font-size="19" font-weight="600" fill="#152943">Fill the spare</text>
+<rect x="217.00000000000003" y="133.0" width="121.2" height="46" rx="7" fill="#e6efff" stroke="none" stroke-width="1.5"/>
+<text x="277.6" y="163.14" text-anchor="middle" font-size="21" font-weight="700" fill="#1d4ed8">b</text>
+<rect x="344.2" y="133.0" width="121.2" height="46" rx="7" fill="#e6efff" stroke="none" stroke-width="1.5"/>
+<text x="404.8" y="163.14" text-anchor="middle" font-size="21" font-weight="700" fill="#1d4ed8">b</text>
+<rect x="471.4" y="133.0" width="121.2" height="46" rx="7" fill="#ddf6ee" stroke="none" stroke-width="1.5"/>
+<text x="532.0" y="163.14" text-anchor="middle" font-size="21" font-weight="700" fill="#066655">c</text>
+<rect x="598.6" y="133.0" width="121.2" height="46" rx="7" fill="#ddf6ee" stroke="none" stroke-width="1.5"/>
+<text x="659.2" y="163.14" text-anchor="middle" font-size="21" font-weight="700" fill="#066655">c</text>
+<rect x="725.8" y="133.0" width="121.2" height="46" rx="7" fill="#f1eafe" stroke="none" stroke-width="1.5"/>
+<text x="786.4" y="163.14" text-anchor="middle" font-size="21" font-weight="700" fill="#693bb7">a</text>
+<text x="32" y="227" text-anchor="start" font-size="19" font-weight="600" fill="#152943">Smallest order</text>
+<rect x="217.00000000000003" y="197.0" width="121.2" height="46" rx="7" fill="#f1eafe" stroke="none" stroke-width="1.5"/>
+<text x="277.6" y="227.14" text-anchor="middle" font-size="21" font-weight="700" fill="#693bb7">a</text>
+<rect x="344.2" y="197.0" width="121.2" height="46" rx="7" fill="#e6efff" stroke="none" stroke-width="1.5"/>
+<text x="404.8" y="227.14" text-anchor="middle" font-size="21" font-weight="700" fill="#1d4ed8">b</text>
+<rect x="471.4" y="197.0" width="121.2" height="46" rx="7" fill="#e6efff" stroke="none" stroke-width="1.5"/>
+<text x="532.0" y="227.14" text-anchor="middle" font-size="21" font-weight="700" fill="#1d4ed8">b</text>
+<rect x="598.6" y="197.0" width="121.2" height="46" rx="7" fill="#ddf6ee" stroke="none" stroke-width="1.5"/>
+<text x="659.2" y="227.14" text-anchor="middle" font-size="21" font-weight="700" fill="#066655">c</text>
+<rect x="725.8" y="197.0" width="121.2" height="46" rx="7" fill="#ddf6ee" stroke="none" stroke-width="1.5"/>
+<text x="786.4" y="227.14" text-anchor="middle" font-size="21" font-weight="700" fill="#066655">c</text>
+<text x="440" y="286" text-anchor="middle" font-size="18" font-weight="500" fill="#465e79">Three copies of abbcc contain six b letters and six c letters.</text>
+</g>
+</svg>

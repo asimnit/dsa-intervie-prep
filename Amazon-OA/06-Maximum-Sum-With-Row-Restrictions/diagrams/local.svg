@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 329" width="880" height="329" role="img" aria-labelledby="title desc">
+<title id="title">Which values can survive each row limit?</title><desc id="desc">All four candidates are eligible. Only three can enter the answer.</desc>
+<g font-family="DejaVu Sans, Arial, sans-serif">
+<rect x="1" y="1" width="878" height="327" rx="16" fill="#fbfcff" stroke="#d4deec" stroke-width="1.5"/>
+<text x="30" y="41" text-anchor="start" font-size="24" font-weight="700" fill="#152943">Which values can survive each row limit?</text>
+<rect x="30.0" y="67.0" width="200" height="50" rx="7" fill="#e6efff" stroke="none" stroke-width="1.5"/>
+<text x="130" y="98.46000000000001" text-anchor="middle" font-size="19" font-weight="700" fill="#1d4ed8">Row 0</text>
+<text x="424" y="99" text-anchor="middle" font-size="19" font-weight="500" fill="#152943">9, 8, 2    →    keep one</text>
+<rect x="625.0" y="67.0" width="220" height="50" rx="7" fill="#e6efff" stroke="none" stroke-width="1.5"/>
+<text x="735" y="98.46000000000001" text-anchor="middle" font-size="19" font-weight="700" fill="#1d4ed8">9</text>
+<rect x="30.0" y="136.0" width="200" height="50" rx="7" fill="#ddf6ee" stroke="none" stroke-width="1.5"/>
+<text x="130" y="167.46" text-anchor="middle" font-size="19" font-weight="700" fill="#066655">Row 1</text>
+<text x="424" y="168" text-anchor="middle" font-size="19" font-weight="500" fill="#152943">7, 6, 1    →    keep two</text>
+<rect x="625.0" y="136.0" width="220" height="50" rx="7" fill="#ddf6ee" stroke="none" stroke-width="1.5"/>
+<text x="735" y="167.46" text-anchor="middle" font-size="19" font-weight="700" fill="#066655">7, 6</text>
+<rect x="30.0" y="205.0" width="200" height="50" rx="7" fill="#f1eafe" stroke="none" stroke-width="1.5"/>
+<text x="130" y="236.46" text-anchor="middle" font-size="19" font-weight="700" fill="#693bb7">Row 2</text>
+<text x="424" y="237" text-anchor="middle" font-size="19" font-weight="500" fill="#152943">5, 4, 3    →    keep one</text>
+<rect x="625.0" y="205.0" width="220" height="50" rx="7" fill="#f1eafe" stroke="none" stroke-width="1.5"/>
+<text x="735" y="236.46" text-anchor="middle" font-size="19" font-weight="700" fill="#693bb7">5</text>
+<text x="440" y="301" text-anchor="middle" font-size="18" font-weight="500" fill="#465e79">All four candidates are eligible. Only three can enter the answer.</text>
+</g>
+</svg>

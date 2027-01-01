@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 310" width="880" height="310" role="img" aria-labelledby="title desc">
+<title id="title">Why does the straight-line solution fail?</title><desc id="desc">The first and last houses share the red edge and cannot both be selected.</desc>
+<g font-family="DejaVu Sans, Arial, sans-serif">
+<rect x="1" y="1" width="878" height="308" rx="16" fill="#fbfcff" stroke="#d4deec" stroke-width="1.5"/>
+<text x="30" y="41" text-anchor="start" font-size="24" font-weight="700" fill="#152943">Why does the straight-line solution fail?</text>
+<path d="M250 109L630 109" stroke="#465e79" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5"/>
+<path d="M630 109L630 221" stroke="#465e79" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5"/>
+<path d="M630 221L250 221" stroke="#465e79" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5"/>
+<path d="M250 109V221" stroke="#9d3c11" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5"/>
+<rect x="176.0" y="81.0" width="148" height="56" rx="7" fill="#fff0db" stroke="none" stroke-width="1.5"/>
+<text x="250" y="116.14" text-anchor="middle" font-size="21" font-weight="700" fill="#9d3c11">0   ·   $8</text>
+<rect x="556.0" y="81.0" width="148" height="56" rx="7" fill="#e6efff" stroke="none" stroke-width="1.5"/>
+<text x="630" y="116.14" text-anchor="middle" font-size="21" font-weight="700" fill="#1d4ed8">1   ·   $2</text>
+<rect x="556.0" y="193.0" width="148" height="56" rx="7" fill="#e6efff" stroke="none" stroke-width="1.5"/>
+<text x="630" y="228.14" text-anchor="middle" font-size="21" font-weight="700" fill="#1d4ed8">2   ·   $4</text>
+<rect x="176.0" y="193.0" width="148" height="56" rx="7" fill="#fff0db" stroke="none" stroke-width="1.5"/>
+<text x="250" y="228.14" text-anchor="middle" font-size="21" font-weight="700" fill="#9d3c11">3   ·   $9</text>
+<text x="142" y="171" text-anchor="middle" font-size="18" font-weight="700" fill="#9d3c11">Adjacent</text>
+<text x="440" y="170" text-anchor="middle" font-size="18" font-weight="500" fill="#465e79">Index · value</text>
+<text x="440" y="285" text-anchor="middle" font-size="18" font-weight="500" fill="#465e79">The edge from house 3 back to house 0 makes 8 + 9 illegal.</text>
+</g>
+</svg>

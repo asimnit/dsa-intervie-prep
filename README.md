@@ -335,7 +335,22 @@ Follow-ups asked after almost any DSA problem:
 
 ### Amazon OA practice
 
-- [Q7. Total System Vulnerability](Amazon-OA/07-Total-System-Vulnerability/README.md) — Group subarrays by their maximum and use a monotonic stack to count their total length.
+[Open the 12-question practice set](Amazon-OA/README.md) for step-by-step explanations, diagrams and C++17 solutions.
+
+| Question | Pattern | C++17 |
+|---|---|---|
+| [Q01. Lexicographically Largest Identifier](Amazon-OA/01-Largest-Identifier/README.md) | Greedy · recursive ranges | [Code](Amazon-OA/01-Largest-Identifier/solution.cpp) |
+| [Q02. Lexicographically Smallest Negated Permutation](Amazon-OA/02-Lexicographically-Smallest-Negated-Permutation/README.md) | Greedy · parity · two pointers | [Code](Amazon-OA/02-Lexicographically-Smallest-Negated-Permutation/solution.cpp) |
+| [Q03. Find Security Level](Amazon-OA/03-Find-Security-Level/README.md) | Prefix sums · modular arithmetic · sliding window | [Code](Amazon-OA/03-Find-Security-Level/solution.cpp) |
+| [Q04. Maximum Balanced Shipments](Amazon-OA/04-Maximum-Balanced-Shipments/README.md) | Greedy · earliest finish · full-coverage follow-up | [Code](Amazon-OA/04-Maximum-Balanced-Shipments/solution.cpp) |
+| [Q05. Maximize Machine Strength](Amazon-OA/05-Maximize-Machine-Strength/README.md) | Greedy · two smallest values | [Code](Amazon-OA/05-Maximize-Machine-Strength/solution.cpp) |
+| [Q06. Maximum Sum With Row Restrictions](Amazon-OA/06-Maximum-Sum-With-Row-Restrictions/README.md) | Two bounded min-heaps | [Code](Amazon-OA/06-Maximum-Sum-With-Row-Restrictions/solution.cpp) |
+| [Q07. Total System Vulnerability](Amazon-OA/07-Total-System-Vulnerability/README.md) | Monotonic stack · contribution counting | [Code](Amazon-OA/07-Total-System-Vulnerability/solution.cpp) |
+| [Q08. Maximum Coins From K Consecutive Bags](Amazon-OA/08-Maximum-Coins/README.md) | Sparse intervals · prefix sums · binary search | [Code](Amazon-OA/08-Maximum-Coins/solution.cpp) |
+| [Q09. Smallest Base Segment](Amazon-OA/09-Smallest-Base-Segment/README.md) | Binary search on the answer · frequencies | [Code](Amazon-OA/09-Smallest-Base-Segment/solution.cpp) |
+| [Q10. Minimum Grid Inconvenience](Amazon-OA/10-Minimum-Grid-Inconvenience/README.md) | Multi-source BFS · binary search · bounding box | [Code](Amazon-OA/10-Minimum-Grid-Inconvenience/solution.cpp) |
+| [Q11. House Robber II](Amazon-OA/11-House-Robber-II/README.md) | Dynamic programming · circular adjacency | [Code](Amazon-OA/11-House-Robber-II/solution.cpp) |
+| [Q12. Maximize Shipment Order](Amazon-OA/12-Maximize-Shipment-Order/README.md) | Lexicographic order · fixed-length window | [Code](Amazon-OA/12-Maximize-Shipment-Order/solution.cpp) |
 
 ---
 

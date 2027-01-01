@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 330" width="880" height="330" role="img" aria-labelledby="title desc">
+<title id="title">Why does prefix index 0 leave the window?</title><desc id="desc">At right boundary 3 and k equal to 3, only indices 1 and 2 are eligible.</desc>
+<g font-family="DejaVu Sans, Arial, sans-serif">
+<rect x="1" y="1" width="878" height="328" rx="16" fill="#fbfcff" stroke="#d4deec" stroke-width="1.5"/>
+<text x="30" y="41" text-anchor="start" font-size="24" font-weight="700" fill="#152943">Why does prefix index 0 leave the window?</text>
+<text x="114" y="174" text-anchor="middle" font-size="19" font-weight="600" fill="#465e79">i = 0</text>
+<rect x="48.0" y="187.0" width="132" height="46" rx="7" fill="#fff0db" stroke="none" stroke-width="1.5"/>
+<text x="114" y="216.46" text-anchor="middle" font-size="19" font-weight="700" fill="#9d3c11">Key 0</text>
+<text x="114" y="267" text-anchor="middle" font-size="18" font-weight="600" fill="#9d3c11">Expired</text>
+<text x="276" y="174" text-anchor="middle" font-size="19" font-weight="600" fill="#465e79">i = 1</text>
+<rect x="210.0" y="187.0" width="132" height="46" rx="7" fill="#066655" stroke="none" stroke-width="1.5"/>
+<text x="276" y="216.46" text-anchor="middle" font-size="19" font-weight="700" fill="#ffffff">Key 0</text>
+<text x="276" y="267" text-anchor="middle" font-size="18" font-weight="600" fill="#066655">Match</text>
+<text x="438" y="174" text-anchor="middle" font-size="19" font-weight="600" fill="#465e79">i = 2</text>
+<rect x="372.0" y="187.0" width="132" height="46" rx="7" fill="#ddf6ee" stroke="none" stroke-width="1.5"/>
+<text x="438" y="216.46" text-anchor="middle" font-size="19" font-weight="700" fill="#066655">Key 1</text>
+<text x="438" y="267" text-anchor="middle" font-size="18" font-weight="600" fill="#066655">Other key</text>
+<text x="600" y="174" text-anchor="middle" font-size="19" font-weight="600" fill="#465e79">i = 3</text>
+<rect x="534.0" y="187.0" width="132" height="46" rx="7" fill="#1d4ed8" stroke="none" stroke-width="1.5"/>
+<text x="600" y="216.46" text-anchor="middle" font-size="19" font-weight="700" fill="#ffffff">Key 0</text>
+<text x="600" y="267" text-anchor="middle" font-size="18" font-weight="600" fill="#1d4ed8">Current</text>
+<text x="762" y="174" text-anchor="middle" font-size="19" font-weight="600" fill="#465e79">i = 4</text>
+<rect x="696.0" y="187.0" width="132" height="46" rx="7" fill="#edf2f8" stroke="none" stroke-width="1.5"/>
+<text x="762" y="216.46" text-anchor="middle" font-size="19" font-weight="700" fill="#465e79">Key 0</text>
+<text x="762" y="267" text-anchor="middle" font-size="18" font-weight="600" fill="#465e79">Later</text>
+<path d="M114 77v-12H600v12" stroke="#9d3c11" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5"/>
+<rect x="289.5" y="52.0" width="135" height="26" rx="7" fill="#fff0db" stroke="none" stroke-width="1.5"/>
+<text x="357.0" y="70.44" text-anchor="middle" font-size="16" font-weight="700" fill="#9d3c11">Length 3</text>
+<path d="M276 111v-12H600v12" stroke="#066655" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5"/>
+<rect x="370.5" y="86.0" width="135" height="26" rx="7" fill="#ddf6ee" stroke="none" stroke-width="1.5"/>
+<text x="438.0" y="104.44" text-anchor="middle" font-size="16" font-weight="700" fill="#066655">Length 2</text>
+<path d="M438 145v-12H600v12" stroke="#066655" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5"/>
+<rect x="451.5" y="120.0" width="135" height="26" rx="7" fill="#ddf6ee" stroke="none" stroke-width="1.5"/>
+<text x="519.0" y="138.44" text-anchor="middle" font-size="16" font-weight="700" fill="#066655">Length 1</text>
+<text x="440" y="306" text-anchor="middle" font-size="18" font-weight="500" fill="#465e79">An equal key three positions away is too far when k = 3.</text>
+</g>
+</svg>
